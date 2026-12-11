@@ -13,13 +13,18 @@ namespace JuegoCriminal.UI
 
         private void Awake()
         {
-            Bootstrapper app = Bootstrapper.Instance;
-            _economy = app != null ? app.EconomyService : null;
-
-            if (_economy == null)
-                _economy = FindAnyObjectByType<EconomyService>();
+            _economy = JuegoCriminal.Player.PlayerContext.EconomyFor(this);
             if (_economy != null)
                 _economy.OnMoneyChanged += UpdateText;
+        }
+        private void LateUpdate()
+        {
+            var owner = JuegoCriminal.Player.PlayerContext.For(this) ?? JuegoCriminal.Player.PlayerContext.Local;
+            var service = owner ? owner.Economy : null;
+            if (service == _economy) return;
+            if (_economy) _economy.OnMoneyChanged -= UpdateText;
+            _economy = service;
+            if (_economy) { _economy.OnMoneyChanged += UpdateText; UpdateText(_economy.Money); }
         }
 
         private void Start()

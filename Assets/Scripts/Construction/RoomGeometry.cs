@@ -24,12 +24,13 @@ namespace JuegoCriminal.Construction
         {public GeometryLimitException():base("Room geometry exceeded its safe calculation budget.") {}}
         sealed class Budget
         {
-            readonly System.Diagnostics.Stopwatch clock=System.Diagnostics.Stopwatch.StartNew();
             int work;
             public void Spend(int amount)
             {
                 work+=amount;
-                if(work>1000000 || clock.ElapsedMilliseconds>1000)throw new GeometryLimitException();
+                // Count operations, not wall time: an incremental calculation may
+                // legitimately spend seconds waiting for subsequent frames.
+                if(work>1000000)throw new GeometryLimitException();
             }
         }
         public static List<Vector2> Clean(IList<Vector2> source)
@@ -60,8 +61,15 @@ namespace JuegoCriminal.Construction
             {
                 get
                 {
+                    Vector2 result=default;
+                    foreach(var step in InteriorPointSteps(value=>result=value)){}
+                    return result;
+                }
+            }
+            public IEnumerable<int> InteriorPointSteps(Action<Vector2> complete)
+            {
                     var center=(min+max)*.5f;
-                    if(Contains(center))return center;
+                    if(Contains(center)){complete(center);yield break;}
                     // Try wide interior slices first; a concave room's AABB centre
                     // can be outside it. Never capture in an adjacent room.
                     var xs=outline.Concat(holes.SelectMany(h=>h)).Select(p=>p.x).Distinct().OrderBy(x=>x).ToArray();
@@ -69,19 +77,20 @@ namespace JuegoCriminal.Construction
                     float best=0;Vector2 result=outline[0];
                     for(int x=1;x<xs.Length;x++)for(int z=1;z<zs.Length;z++)
                     {
+                        yield return 0;
                         var p=new Vector2((xs[x]+xs[x-1])*.5f,(zs[z]+zs[z-1])*.5f);
                         float width=Mathf.Min(xs[x]-xs[x-1],zs[z]-zs[z-1]);
                         if(width>best && Contains(p)){best=width;result=p;}
                     }
-                    if(best>0)return result;
+                    if(best>0){complete(result);yield break;}
                     for(int i=0;i<outline.Count;i++)
                     {
+                        yield return 0;
                         var a=outline[i];var b=outline[(i+1)%outline.Count];var d=(b-a).normalized;
                         var p=(a+b)*.5f+new Vector2(-d.y,d.x)*.1f;
-                        if(Contains(p))return p;
+                        if(Contains(p)){complete(p);yield break;}
                     }
-                    return result;
-                }
+                    complete(result);
             }
             public string Key=>string.Join(";",outline.Select(p=>new Vector2Int(Mathf.RoundToInt(p.x*1000),Mathf.RoundToInt(p.y*1000)))
                 .OrderBy(p=>p.x).ThenBy(p=>p.y).Select(p=>p.x+","+p.y));
@@ -101,18 +110,33 @@ namespace JuegoCriminal.Construction
         }
         public static List<Region> Find(IEnumerable<Edge> source)
         {
+            var result=new List<Region>();
+            foreach(var step in FindSteps(source,result)){}
+            return result;
+        }
+        public static IEnumerable<int> FindSteps(IEnumerable<Edge> source,List<Region> result)
+        {
             var edges=source.Select(e=>new Edge(Snap(e.a),Snap(e.b))).Where(e=>(e.b-e.a).sqrMagnitude>Epsilon*Epsilon).ToArray();
+            if(edges.Length>4096)throw new GeometryLimitException();
+            var budget=new Budget();
             var points=new List<Vector2>();var neighbours=new Dictionary<int,HashSet<int>>();
+            var vertices=new Dictionary<Vector2Int,List<int>>();
             int Vertex(Vector2 p)
             {
-                for(int i=0;i<points.Count;i++)if((points[i]-p).sqrMagnitude<Epsilon*Epsilon)return i;
-                int index=points.Count;points.Add(p);neighbours[index]=new HashSet<int>();return index;
+                var cell=new Vector2Int(Mathf.FloorToInt(p.x/Epsilon),Mathf.FloorToInt(p.y/Epsilon));
+                for(int x=-1;x<=1;x++)for(int y=-1;y<=1;y++)
+                    if(vertices.TryGetValue(cell+new Vector2Int(x,y),out var nearby))
+                        foreach(int i in nearby)if((points[i]-p).sqrMagnitude<Epsilon*Epsilon)return i;
+                int index=points.Count;points.Add(p);neighbours[index]=new HashSet<int>();
+                if(!vertices.TryGetValue(cell,out var bucket))vertices[cell]=bucket=new List<int>();
+                bucket.Add(index);return index;
             }
             foreach(var edge in edges)
             {
                 var d=edge.b-edge.a;var cuts=new List<float>{0,1};
                 foreach(var other in edges)
                 {
+                    budget.Spend(1);yield return 0;
                     foreach(var p in new[]{other.a,other.b})
                     {
                         float t=Vector2.Dot(p-edge.a,d)/d.sqrMagnitude;
@@ -126,18 +150,22 @@ namespace JuegoCriminal.Construction
                 cuts.Sort();
                 for(int i=1;i<cuts.Count;i++)
                 {
+                    yield return 0;
                     int a=Vertex(edge.a+cuts[i-1]*d),b=Vertex(edge.a+cuts[i]*d);
                     if(a==b)continue;neighbours[a].Add(b);neighbours[b].Add(a);
                 }
             }
-            var ordered=neighbours.ToDictionary(k=>k.Key,k=>k.Value.OrderBy(v=>Mathf.Atan2(points[v].y-points[k.Key].y,points[v].x-points[k.Key].x)).ToArray());
-            var visited=new HashSet<(int,int)>();var result=new List<Region>();
+            var ordered=new Dictionary<int,int[]>();
+            foreach(var pair in neighbours)
+            {ordered[pair.Key]=pair.Value.OrderBy(v=>Mathf.Atan2(points[v].y-points[pair.Key].y,points[v].x-points[pair.Key].x)).ToArray();yield return 0;}
+            var visited=new HashSet<(int,int)>();
             foreach(var pair in ordered)foreach(int end in pair.Value)
             {
                 if(visited.Contains((pair.Key,end)))continue;
                 int a=pair.Key,b=end;var polygon=new List<Vector2>();bool closed=false;
                 for(int steps=0;steps<=edges.Length*edges.Length*4+4;steps++)
                 {
+                    budget.Spend(1);yield return 0;
                     if(!visited.Add((a,b))){closed=a==pair.Key && b==end;break;}
                     polygon.Add(points[a]);var next=ordered[b];int incoming=Array.IndexOf(next,a);
                     int c=next[(incoming+next.Length-1)%next.Length];a=b;b=c;
@@ -148,8 +176,11 @@ namespace JuegoCriminal.Construction
                 {
                     changed=false;
                     for(int i=0;i<polygon.Count;i++)
+                    {
+                        budget.Spend(1);yield return 0;
                         if(Vector2.Distance(polygon[(i+polygon.Count-1)%polygon.Count],polygon[(i+1)%polygon.Count])<Epsilon)
                         {polygon.RemoveAt(i);polygon.RemoveAt(i%polygon.Count);changed=true;break;}
+                    }
                 }
                 if(!closed || polygon.Count<3 || SignedArea(polygon)<.01f)continue;
                 result.Add(new Region{outline=polygon,min=new Vector2(polygon.Min(p=>p.x),polygon.Min(p=>p.y)),max=new Vector2(polygon.Max(p=>p.x),polygon.Max(p=>p.y))});
@@ -158,11 +189,20 @@ namespace JuegoCriminal.Construction
             // Subtract only immediate children, not the same hole repeatedly.
             foreach(var child in result)
             {
-                var parent=result.Where(r=>r!=child && SignedArea(r.outline)>SignedArea(child.outline)+Epsilon && Inside(r.outline,child.InteriorPoint))
-                    .OrderBy(r=>SignedArea(r.outline)).FirstOrDefault();
+                Vector2 point=default;
+                foreach(var step in child.InteriorPointSteps(value=>point=value))yield return step;
+                Region parent=null;float area=SignedArea(child.outline),best=float.MaxValue;
+                foreach(var candidate in result)
+                {
+                    yield return 0;
+                    if(candidate==child)continue;
+                    float candidateArea=SignedArea(candidate.outline);
+                    if(candidateArea>area+Epsilon && candidateArea<best && Inside(candidate.outline,point))
+                    {parent=candidate;best=candidateArea;}
+                }
                 if(parent!=null)parent.holes.Add(child.outline);
+                yield return 0;
             }
-            return result;
         }
         // Clip against each rectangular slab partition. A missing narrow strip or
         // a corner of a diagonal room must not pass a few point samples.
@@ -232,20 +272,24 @@ namespace JuegoCriminal.Construction
             return Clean(output);
         }
         public static List<List<Vector2>> Subtract(List<List<Vector2>> source,IList<Vector2> convex)
-            =>Subtract(source,convex,new Budget());
-        static List<List<Vector2>> Subtract(List<List<Vector2>> source,IList<Vector2> convex,Budget budget)
+        {
+            var result=new List<List<Vector2>>();
+            foreach(var step in SubtractSteps(source,convex,new Budget(),result)){}
+            return result;
+        }
+        static IEnumerable<int> SubtractSteps(List<List<Vector2>> source,IList<Vector2> convex,Budget budget,List<List<Vector2>> result)
         {
             budget.Spend(convex.Count);
             if(source.Count>4096 || convex.Count>4096)throw new GeometryLimitException();
             var cutter=Clean(convex);float area=SignedArea(cutter);
             // Old saves can contain collapsed fan triangles. They remove no
             // surface, so must never participate in polygon subtraction.
-            if(cutter.Count<3 || Mathf.Abs(area)<=MinimumArea)return source;
+            if(cutter.Count<3 || Mathf.Abs(area)<=MinimumArea){result.AddRange(source);yield break;}
             if(area<0)cutter.Reverse();convex=cutter;
             float minX=cutter.Min(p=>p.x),maxX=cutter.Max(p=>p.x),minY=cutter.Min(p=>p.y),maxY=cutter.Max(p=>p.y);
-            var result=new List<List<Vector2>>();
             foreach(var polygon in source)
             {
+                yield return 0;
                 budget.Spend(polygon.Count);
                 if(polygon.Count<3 || Mathf.Abs(SignedArea(polygon))<=MinimumArea)continue;
                 if(polygon.Max(p=>p.x)<=minX || polygon.Min(p=>p.x)>=maxX ||
@@ -254,6 +298,7 @@ namespace JuegoCriminal.Construction
                 var remainder=polygon;
                 for(int i=0;i<convex.Count && remainder.Count>=3;i++)
                 {
+                    yield return 0;
                     var a=convex[i];var b=convex[(i+1)%convex.Count];
                     budget.Spend(remainder.Count);
                     var outside=Clip(remainder,a,b,false);
@@ -262,44 +307,77 @@ namespace JuegoCriminal.Construction
                     remainder=Clip(remainder,a,b);
                 }
             }
-            return result;
         }
         public static List<List<Vector2>> Triangulate(IList<Vector2> source)
         {
+            var result=new List<List<Vector2>>();
+            foreach(var step in TriangulateSteps(source,result)){}
+            return result;
+        }
+        static IEnumerable<int> TriangulateSteps(IList<Vector2> source,List<List<Vector2>> result)
+        {
             if(source.Count>4096)throw new GeometryLimitException();
-            var polygon=Clean(source);var result=new List<List<Vector2>>();
-            if(polygon.Count<3 || Mathf.Abs(SignedArea(polygon))<=MinimumArea)return result;
+            var budget=new Budget();var polygon=Clean(source);
+            if(polygon.Count<3 || Mathf.Abs(SignedArea(polygon))<=MinimumArea)yield break;
             if(SignedArea(polygon)<0)polygon.Reverse();
             // Collinear graph splits are useful for connectivity, not for ears.
             for(int i=polygon.Count-1;i>=0 && polygon.Count>3;i--)
+            {
+                yield return 0;
                 if(Mathf.Abs(Cross(polygon[i]-polygon[(i+polygon.Count-1)%polygon.Count],polygon[(i+1)%polygon.Count]-polygon[i]))<.00001f)polygon.RemoveAt(i);
+            }
             while(polygon.Count>3)
             {
                 bool found=false;
                 for(int i=0;i<polygon.Count;i++)
                 {
+                    budget.Spend(1);yield return 0;
                     int prev=(i+polygon.Count-1)%polygon.Count,next=(i+1)%polygon.Count;
                     var a=polygon[prev];var b=polygon[i];var c=polygon[next];
                     if(Cross(b-a,c-b)<=.00001f)continue;
                     bool occupied=false;
                     for(int j=0;j<polygon.Count;j++)
+                    {
+                        budget.Spend(1);yield return 0;
                         if(j!=prev && j!=i && j!=next && Cross(b-a,polygon[j]-a)>=-.00001f && Cross(c-b,polygon[j]-b)>=-.00001f && Cross(a-c,polygon[j]-c)>=-.00001f){occupied=true;break;}
+                    }
                     if(occupied)continue;
                     result.Add(new List<Vector2>{a,b,c});polygon.RemoveAt(i);found=true;break;
                 }
                 if(!found)throw new InvalidOperationException("Non-simple room outline; refusing to create an overlapping floor.");
             }
             if(polygon.Count==3)result.Add(polygon);
-            return result;
         }
         public static List<List<Vector2>> Missing(Region region,IEnumerable<List<Vector2>> existing)
         {
+            var result=new List<List<Vector2>>();
+            foreach(var step in MissingSteps(region,existing,result)){}
+            return result;
+        }
+        public static IEnumerable<int> MissingSteps(Region region,IEnumerable<List<Vector2>> existing,List<List<Vector2>> result)
+        {
             var budget=new Budget();
-            var parts=Triangulate(region.outline);
-            foreach(var hole in region.holes)foreach(var triangle in Triangulate(hole))parts=Subtract(parts,triangle,budget);
+            var parts=new List<List<Vector2>>();
+            foreach(var step in TriangulateSteps(region.outline,parts))yield return step;
+            foreach(var hole in region.holes)
+            {
+                var triangles=new List<List<Vector2>>();
+                foreach(var step in TriangulateSteps(hole,triangles))yield return step;
+                foreach(var triangle in triangles)
+                {
+                    var remaining=new List<List<Vector2>>();
+                    foreach(var step in SubtractSteps(parts,triangle,budget,remaining))yield return step;
+                    parts=remaining;
+                }
+            }
             foreach(var polygon in existing)
-            {if(parts.Count==0)break;parts=Subtract(parts,polygon,budget);}
-            return parts;
+            {
+                if(parts.Count==0)break;
+                var remaining=new List<List<Vector2>>();
+                foreach(var step in SubtractSteps(parts,polygon,budget,remaining))yield return step;
+                parts=remaining;
+            }
+            result.AddRange(parts);
         }
     }
 }

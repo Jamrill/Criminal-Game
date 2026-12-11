@@ -68,6 +68,16 @@ namespace JuegoCriminal.Construction
         {
             target.gameObject.layer=2;
             var sourceRenderer=source.GetComponent<Renderer>();
+            // Ghosts have no LODGroup: copy only LOD0, never draw both meshes.
+            foreach(var group in source.GetComponentsInParent<LODGroup>(true))
+            {
+                if(!sourceRenderer)continue;
+                var lods=group.GetLODs();
+                bool lower=false,highest=false;
+                for(int i=0;i<lods.Length;i++)foreach(var r in lods[i].renderers)
+                    if(r==sourceRenderer){if(i==0)highest=true;else lower=true;}
+                if(lower&&!highest)return;
+            }
             if(sourceRenderer && sourceRenderer.shadowCastingMode==ShadowCastingMode.ShadowsOnly)return;
             var mesh=source.GetComponent<MeshFilter>();
             if(mesh && mesh.sharedMesh)

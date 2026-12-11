@@ -170,20 +170,7 @@ namespace JuegoCriminal.Scenes
 
         private void OpenCoop()
         {
-            if (newGamePanel == null) return;
-
-            if (optionsPanel != null)
-                optionsPanel.SetActive(false);
-
-            if (transitions != null)
-                transitions.TransitionToNewGame(coop: true);
-            else
-            {
-                if (mainButtonsPanel != null)
-                    mainButtonsPanel.SetActive(false);
-
-                newGamePanel.Open(coop: true);
-            }
+            JuegoCriminal.Networking.CoopMenuUI.Open();
         }
 
         private void OpenLoadGame()

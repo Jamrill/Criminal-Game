@@ -1,0 +1,11 @@
+PASS Runtime ATM enables nearby player interaction
+PASS ATM Spanish prompt includes deposit action
+PASS Cash readout initialized and localized
+PASS Actual interaction listener transfers balance in Play
+PASS Tablet refreshes bank balance after deposit
+PASS ATM confirms completed deposit
+PASS Empty wallet prevents duplicate interaction
+PASS Cash and bank update language live
+PASS ATM re-enables when cash is earned
+PASS Death integration hook leaves bank intact in Play
+PASS Dot hidden while cursor belongs to menus

@@ -69,6 +69,7 @@ namespace JuegoCriminal.Player
 
         private void Start()
         {
+            if (!PlayerContext.AcceptsLocalInput(this)) return;
             FindCameraReferencesIfNeeded();
 
             // Normal gameplay captures the cursor only when GameStateMachine
@@ -97,6 +98,7 @@ namespace JuegoCriminal.Player
 
         private bool CanReceiveInput()
         {
+            if (!PlayerContext.AcceptsLocalInput(this)) return false;
             if (Time.timeScale == 0f)
                 return false;
 
@@ -124,7 +126,7 @@ namespace JuegoCriminal.Player
             _pitch -= my;
             _pitch = Mathf.Clamp(_pitch, minPitch, maxPitch);
 
-            if (cameraPivot != null)
+            if (cameraPivot != null && PlayerContext.AcceptsLocalInput(this))
                 cameraPivot.localRotation = Quaternion.Euler(_pitch, 0f, 0f);
         }
 
@@ -257,6 +259,14 @@ namespace JuegoCriminal.Player
 
         private void FindCameraReferencesIfNeeded()
         {
+            var context = PlayerContext.For(this);
+            if (context)
+            {
+                if (!context.IsLocal || !context.ViewCamera) return;
+                cameraPivot = context.ViewCamera.transform.parent;
+                cameraRig = cameraPivot && cameraPivot.parent ? cameraPivot.parent : context.ViewCamera.transform;
+                return;
+            }
             if (cameraRig == null)
             {
                 GameObject rig = GameObject.Find("CameraRig");

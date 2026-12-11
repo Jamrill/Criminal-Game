@@ -8,7 +8,7 @@ namespace JuegoCriminal.Construction
     public sealed class WallBuildStroke
     {
         readonly HashSet<int> placed=new();
-        Vector3 origin,step,up;
+        Vector3 origin,step,up,spanStart;
         public bool Active {get;private set;}
         public BuildPlot Plot {get;private set;}
         public void Reset(){Active=false;Plot=null;placed.Clear();}
@@ -19,12 +19,21 @@ namespace JuegoCriminal.Construction
             if(spans.Count!=1)return false;
             step=rotation*Vector3.Scale(spans[0].b-spans[0].a,entry.prefab.transform.localScale);
             if(step.sqrMagnitude<.01f)return false;
-            origin=position;up=plot.Grid.up;placed.Add(0);Plot=plot;Active=true;return true;
+            origin=position;spanStart=position+rotation*Vector3.Scale(spans[0].a,entry.prefab.transform.localScale);
+            up=plot.Grid.up;placed.Add(0);Plot=plot;Active=true;return true;
         }
         public Vector3 Aim(Ray ray,Vector3 fallback)
         {
             if(new Plane(up,origin).Raycast(ray,out float distance) && distance<=100)return ray.GetPoint(distance);
             return fallback-up*Vector3.Dot(fallback-origin,up);
+        }
+        public Vector3 Target(Vector3 aim)
+        {
+            // Select the span underneath the pointer, not the nearest prefab
+            // pivot. Rounding pivots omitted half the last cell in reverse drags.
+            float along=Vector3.Dot(aim-spanStart,step)/step.sqrMagnitude;
+            int index=Mathf.Clamp(Mathf.FloorToInt(along+.0001f),-4096,4096);
+            return origin+step*index;
         }
         public bool Next(Vector3 desired,out Vector3 position,out int index)
         {

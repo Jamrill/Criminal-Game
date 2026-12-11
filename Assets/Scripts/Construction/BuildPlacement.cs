@@ -3,13 +3,65 @@ namespace JuegoCriminal.Construction
 {
     public static class BuildPlacement
     {
+        static readonly RaycastHit[] supportHits=new RaycastHit[64];
+        public static bool HasWallSupport(BuildEntry entry,BuildPlot plot,Vector3 position,Quaternion rotation,PlacedBuildObject ignored=null)
+        {
+            var wall=entry?.prefab?entry.prefab.GetComponent<WallTopology>():null;if(!wall)return true;
+            foreach(var span in WallGeometry.At(wall,position,rotation,entry.prefab.transform.localScale))
+            {
+                int steps=Mathf.Max(1,Mathf.CeilToInt(span.Length/.5f));
+                for(int i=0;i<=steps;i++)
+                {
+                    var point=Vector3.Lerp(span.a,span.b,Mathf.Clamp((float)i/steps,.001f,.999f));
+                    float height=plot.Grid.InverseTransformPoint(point).y;
+                    if(Mathf.Abs(height-plot.foundationHeight)<.06f)continue;
+                    bool supported=false;
+                    // A wall on a slab edge can be supported from either side.
+                    var side=Vector3.Cross(plot.Grid.up,(span.b-span.a).normalized)*.04f;
+                    for(int offset=-1;offset<=1&&!supported;offset++)
+                    {
+                        int count=Physics.RaycastNonAlloc(point+side*offset+plot.Grid.up*.08f,-plot.Grid.up,supportHits,.16f,Physics.DefaultRaycastLayers,QueryTriggerInteraction.Ignore);
+                        if(count==supportHits.Length)return false;
+                        for(int h=0;h<count;h++)
+                        {
+                            var hit=supportHits[h];var owner=hit.collider.GetComponentInParent<PlacedBuildObject>();
+                            if(owner&&(owner==ignored||owner.deleted))continue;
+                            if(hit.collider.GetComponentInParent<BuildPlot>()!=plot)continue;
+                            var supportWall=hit.collider.GetComponentInParent<WallTopology>();
+                            var floor=hit.collider.GetComponentInParent<BuildFloorCoverage>();
+                            if(!supportWall&&!floor)continue;
+                            if(Vector3.Dot(hit.normal,plot.Grid.up)<.7f)continue;
+                            if(supportWall && Mathf.Abs(plot.Grid.InverseTransformPoint(supportWall.Bottom+supportWall.transform.up*supportWall.WorldHeight).y-height)>.06f)continue;
+                            supported=true;break;
+                        }
+                    }
+                    if(!supported)return false;
+                }
+            }
+            return true;
+        }
         public static bool FitsPlot(BuildEntry entry,BuildPlot plot,Vector3 position,Quaternion rotation)
         {
+            if(!entry?.prefab || !plot)return false;
+            float rooftop=plot.RooftopHeight;
+            if(StairConstruction.IsStairs(entry))
+            {
+                var record=new BuildRecord{definitionId=entry.id,position=position,rotation=rotation,scale=entry.prefab.transform.localScale};
+                if(!StairConstruction.Passage(plot.catalog,plot,record,out _,out float top)||top>rooftop+.06f)return false;
+                if(!StairConstruction.Landing(plot.catalog,plot,record,out var landing,out _))return false;
+                foreach(float x in new[]{landing.xMin,landing.xMax})foreach(float z in new[]{landing.yMin,landing.yMax})
+                    if(!plot.Contains(plot.Grid.TransformPoint(new Vector3(x,top+plot.rooftopClearance,z))))return false;
+            }
+            else if(plot.IsRooftop(position) && !FloorEditing.IsFloor(entry) && (entry.prefab.GetComponent<WallTopology>() || !entry.allowedOnRooftop))return false;
             var b=StairConstruction.IsStairs(entry)?StairConstruction.PlacementBounds(entry):entry.bounds;
             var wall=entry.prefab?entry.prefab.GetComponent<WallTopology>():null;
             if(wall && plot.Grid.InverseTransformPoint(position+rotation*Vector3.Scale(wall.bottomCenter,entry.prefab.transform.localScale)).y<plot.foundationHeight-.02f)return false;
             foreach(float x in new[]{b.min.x,b.max.x})foreach(float y in new[]{b.min.y+.02f,b.max.y})foreach(float z in new[]{b.min.z,b.max.z})
-                if(!plot.Contains(position+rotation*new Vector3(x,y,z)))return false;
+                // Imported bounds and quarter-turns can overshoot an exact edge
+                // by a few float ULPs (especially at world coordinates ~500).
+                // A stroke's packed end corner must use the same seam tolerance
+                // as the room graph, not require a separate clamped click.
+                if(!plot.Contains(position+rotation*new Vector3(x,y,z),.001f))return false;
             return true;
         }
         public static Vector3 ClampToPlot(BuildEntry entry,BuildPlot plot,Vector3 position,Quaternion rotation)
@@ -47,7 +99,7 @@ namespace JuegoCriminal.Construction
             var up=plot.Grid.up;
             var support=hasHit?hit.collider.GetComponentInParent<WallTopology>():null;
             var stair=hasHit?hit.collider.GetComponentInParent<PlacedBuildObject>():null;
-            if(FloorEditing.IsFloor(entry) && stair && plot.catalog && StairConstruction.Passage(plot.catalog,plot,stair.Capture(),out _,out float upper))
+            if((FloorEditing.IsFloor(entry) || StairConstruction.IsStairs(entry)) && stair && plot.catalog && StairConstruction.Passage(plot.catalog,plot,stair.Capture(),out _,out float upper))
             {
                 // A ramp is not a storey: do not place slabs at arbitrary tread
                 // heights. Aiming at its upper flight selects the upper floor.
@@ -167,6 +219,7 @@ namespace JuegoCriminal.Construction
         public static bool IsValid(BuildEntry entry, BuildPlot plot, Vector3 position, Quaternion rotation, Vector3 cellCenter, System.Collections.Generic.ICollection<Collider> blockers=null)
         {
             if (!entry.prefab || !plot) return false;
+            if(!HasWallSupport(entry,plot,position,rotation))return false;
             if(StairConstruction.IsStairs(entry) && !StairConstruction.SpaceAvailable(plot.catalog,plot,
                 new BuildRecord{definitionId=entry.id,position=position,rotation=rotation,scale=entry.prefab.transform.localScale},blockers))return false;
             bool constraintsValid=(!FloorEditing.IsFloor(entry) || FloorEditing.CanPlace(entry,plot,position,rotation)) &&
@@ -191,7 +244,9 @@ namespace JuegoCriminal.Construction
                 var root=entry.prefab.transform;
                 foreach(var box in entry.prefab.GetComponentsInChildren<BoxCollider>(true))
                 {
-                    if(!box.enabled || box.isTrigger) continue;
+                    // Prefab authoring/preview state must not erase its occupied
+                    // volume. Restored construction enables these physical boxes.
+                    if(box.isTrigger) continue;
                     var center=Quaternion.Inverse(root.rotation)*(box.transform.TransformPoint(box.center)-root.position);
                     var extents=Vector3.Scale(box.size*.5f,box.transform.lossyScale);
                     extents=Vector3.Max(new Vector3(Mathf.Abs(extents.x),Mathf.Abs(extents.y),Mathf.Abs(extents.z))-Vector3.one*.02f,Vector3.one*.005f);
@@ -251,6 +306,16 @@ namespace JuegoCriminal.Construction
                 // A staircase opens the intervening slab transactionally. It must
                 // still be blocked by walls/furniture, not by that removable ceiling.
                 var owner=hit.GetComponentInParent<PlacedBuildObject>();
+                if(StairConstruction.IsStairs(entry) && owner && plot.catalog && StairConstruction.IsStairs(plot.catalog.Find(owner.definitionId)) &&
+                    StairConstruction.Passage(plot.catalog,plot,owner.Capture(),out _,out float lowerTop) &&
+                    Mathf.Abs(plot.Grid.InverseTransformPoint(position).y-lowerTop)<.06f)
+                {
+                    // SpaceAvailable already rejected overlapping storeys. Only
+                    // tolerate the lower stair's small top tread/collider seam.
+                    var up=plot.Grid.up;var bounds=hit.bounds;
+                    float highest=Vector3.Dot(bounds.center-position,up)+Vector3.Dot(bounds.extents,new Vector3(Mathf.Abs(up.x),Mathf.Abs(up.y),Mathf.Abs(up.z)));
+                    if(highest<=.3f)continue;
+                }
                 if(StairConstruction.IsStairs(entry) && hit.GetComponentInParent<BuildFloorCoverage>() &&
                     (!owner || !plot.catalog || !StairConstruction.IsStairs(plot.catalog.Find(owner.definitionId))) &&
                     Vector3.Dot(hit.bounds.center-(position+rotation*new Vector3(0,b.min.y,0)),plot.Grid.up)>1)continue;

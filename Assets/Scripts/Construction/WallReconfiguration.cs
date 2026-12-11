@@ -374,7 +374,19 @@ namespace JuegoCriminal.Construction
             section=selected[0];spans.RemoveAt(0);plan.removed.Add(target);
             if(!Pack(catalog,plot,spans,target.transform.rotation,target.finish,plan.added))
                 plan.error=T("No prefabs to preserve the rest of the wall","No hay prefabs para conservar el resto de la pared");
+            StructuralDemolition.Expand(plan,catalog);
             return plan;
+        }
+
+        static bool PreservesExistingSpan(WallChangePlan plan,BuildCatalog catalog,BuildRecord record)
+        {
+            var entry=catalog.Find(record.definitionId);if(!WallGeometry.Solid(entry))return false;
+            var wall=entry.prefab.GetComponent<WallTopology>();
+            var spans=WallGeometry.At(wall,record.position,record.rotation,record.scale);
+            var old=plan.removed.Where(p=>WallGeometry.Solid(catalog.Find(p.definitionId)))
+                .Select(p=>p.GetComponent<WallTopology>()).Where(w=>Mathf.Abs(w.WorldHeight-wall.height*Mathf.Abs(record.scale.y))<.01f)
+                .SelectMany(WallGeometry.World).ToArray();
+            return spans.Count>0 && spans.All(s=>old.Any(o=>o.Distance3D(s.a)<.01f&&o.Distance3D(s.b)<.01f));
         }
 
         public static bool Validate(WallChangePlan plan,BuildCatalog catalog,out string reason,ICollection<Collider> blockers=null)
@@ -412,7 +424,7 @@ namespace JuegoCriminal.Construction
                 foreach(var c in colliders)c.enabled=false;
                 Physics.SyncTransforms();
                 foreach(var record in plan.added)
-                    if(!BuildPlacement.IsValid(catalog.Find(record.definitionId),plan.plot,record.position,record.rotation,record.cellCenter,blockers))
+                    if(!PreservesExistingSpan(plan,catalog,record) && !BuildPlacement.IsValid(catalog.Find(record.definitionId),plan.plot,record.position,record.rotation,record.cellCenter,blockers))
                     {reason=T("Cannot replace: occupied or outside the plot","No se puede sustituir: espacio ocupado o fuera del solar");return false;}
                 return true;
             }
@@ -420,9 +432,14 @@ namespace JuegoCriminal.Construction
         }
         public static bool Apply(WallChangePlan plan,BuildCatalog catalog,EconomyService money,out string reason)
         {
+            StructuralDemolition.Expand(plan,catalog);
+            if(JuegoCriminal.Networking.SteamCoopSession.IsGuest)
+            {reason="";return plan!=null&&JuegoCriminal.Networking.CoopWorldCommands.Send(new(){operation="wallplan",plot=plan.plot.propertyId,records=plan.added.ToArray(),removed=plan.removed.Where(p=>p.GetComponent<WallTopology>()).Select(p=>p.persistentId).ToArray()});}
             if(!Validate(plan,catalog,out reason))return false;
             var properties=money?money.GetComponent<PropertyService>():null;
             if(!properties || !plan.plot.CanBuild(properties)){reason=T("You need a buildable plot you own","Necesitas un solar propio y construible");return false;}
+            if(plan.removed.Any(i=>!ConstructionPermissions.CanEdit(i,properties))||plan.added.Any(r=>!ConstructionPermissions.CanEdit(plan.plot,r,properties)))
+            {reason=T("This change affects common areas or another property","El cambio afecta a zonas comunes u otra propiedad");return false;}
             int delta=plan.Difference(catalog);
             if(delta>0 && !money.TrySpend(delta)){reason=T("Insufficient funds","Saldo insuficiente");return false;}
             var spawned=new List<PlacedBuildObject>();
@@ -444,9 +461,10 @@ namespace JuegoCriminal.Construction
             }
             // Keep tombstones even for authored scene objects: loading the original
             // scene must not resurrect the T/+ after it has been split into pieces.
-            foreach(var item in plan.removed)item.Demolish();
+            // Stairs must go first so their protected access slabs can be removed.
+            foreach(var item in plan.removed.OrderBy(p=>p.ProtectedFloor?1:0))item.Demolish(item.ProtectedFloor);
             if(delta<0)money.AddMoney(-delta);
-            WallTopology.RefreshScene(plan.plot.gameObject.scene);
+            WallTopology.MarkDirty();
             return true;
         }
         static void Destroy(GameObject go){if(Application.isPlaying)Object.Destroy(go);else Object.DestroyImmediate(go);}

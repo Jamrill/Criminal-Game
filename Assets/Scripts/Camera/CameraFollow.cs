@@ -19,21 +19,18 @@ namespace JuegoCriminal.CameraSystem
 
         private void LateUpdate()
         {
+            var local = JuegoCriminal.Player.PlayerContext.Local;
+            if (local && target != local.transform) { target = local.transform; _snapped = false; }
             if (target == null)
             {
-                var p0 = GameObject.Find("Player_0");
-                if (p0 != null) target = p0.transform;
-                else
-                {
-                    var p = GameObject.FindGameObjectWithTag("Player");
-                    if (p != null) target = p.transform;
-                }
+                var marker = FindAnyObjectByType<JuegoCriminal.Player.LocalPlayerMarker>();
+                if (marker) target = marker.transform;
                 if (target == null) return;
             }
 
             bool firstPerson = (_boom != null && _boom.CurrentDistance <= 0.35f);
 
-            // Snap al entrar (1 frame) — mejor que respete el modo actual
+            // Snap al entrar (1 frame) â€” mejor que respete el modo actual
             if (!_snapped)
             {
                 transform.position = target.position;
@@ -42,21 +39,21 @@ namespace JuegoCriminal.CameraSystem
                 transform.rotation = Quaternion.Euler(0f, yaw, 0f);
 
                 _snapped = true;
-                // no return: dejamos que aplique la lógica de este frame también
+                // no return: dejamos que aplique la lÃ³gica de este frame tambiÃ©n
             }
 
-            // 1) Posición
+            // 1) PosiciÃ³n
             if (firstPerson)
                 transform.position = target.position; // pegado, sin delay
             else
                 transform.position = Vector3.Lerp(transform.position, target.position, followSpeed * Time.deltaTime);
 
-            // 2) Rotación (yaw)
+            // 2) RotaciÃ³n (yaw)
             float targetYaw = target.eulerAngles.y;
 
             if (firstPerson)
             {
-                // En 1ª persona: sin suavizado, para que no "se adelante" el cuerpo/cámara
+                // En 1Âª persona: sin suavizado, para que no "se adelante" el cuerpo/cÃ¡mara
                 transform.rotation = Quaternion.Euler(0f, targetYaw, 0f);
             }
             else

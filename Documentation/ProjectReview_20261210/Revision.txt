@@ -1,0 +1,331 @@
+REVISION DEL PROYECTO — 10/12/2026
+
+RESULTADO Y ALCANCE
+
+Se han modificado los acabados de los materiales; NO se han aplicado las
+refactorizaciones de lógica propuestas abajo ni fusionado componentes.
+No se han guardado escenas ni leído/escrito partidas del jugador en las pruebas.
+
+Cobertura: inventario y pasada estática sobre los 283 .cs presentes en Assets al
+final de la revisión: 128 de ejecución del proyecto, 118 herramientas del editor
+(incluida la nueva herramienta de auditoría) y 37 de terceros/ejemplos. El proyecto
+tenía 282 antes de añadir la auditoría. ScriptInventory.csv identifica cada archivo,
+su hash, tamaño, callbacks, búsquedas globales y otras señales para revisión.
+Los recuentos se obtienen del texto completo: pueden incluir comentarios y llamadas
+fuera de Update; NO constituyen mediciones de coste ni errores por sí mismos.
+
+Se ha profundizado manualmente en las rutas de construcción/venta, geometría,
+persistencia, mercado, identidad del jugador, inventario, red, reflejos, UI y carga.
+No es una certificación exhaustiva línea por línea de todos los ejemplos y herramientas,
+ni una prueba completa de todos los comportamientos. Packages/Library son dependencias,
+no se han auditado internamente; sí participan en la compilación.
+
+PRUEBAS REALIZADAS
+
+- Compilación del editor y de los scripts de Windows Standalone: correcta.
+- Prefabs de Assets/Prefabs y Assets/Resources: sin componentes de script ausentes.
+- Valores finales de los materiales modificados y remapeos de importación comprobados.
+- Sin referencias antiguas a los acabados incrustados seleccionados en renderers
+  de esos prefabs, incluido el empleado NPC y el jugador.
+- Comparación renderizada antes/después de mostrador, expositor y sofá con cámara,
+  iluminación y cubemap fijos. No equivale a comparar todas las horas del mundo.
+- Logs: Documentation/ProjectReviewFinalValidation.log y
+  Documentation/ImportedFinishesSetup.log, ambos terminados con código 0.
+- Advertencia preexistente: PlayerLocomotionAnimation.diagonalBodyAngle no se utiliza.
+
+No se ha medido una mejora de FPS: el trabajo de lógica de este turno es una revisión,
+no una optimización aplicada. Tampoco se ha probado una sesión Steam con dos equipos.
+
+MATERIALES APLICADOS
+
+Diez materiales existentes ajustados (detalle y valores anteriores en MaterialChanges.csv):
+- Metal_Grafito_Satinado: metálico 0, acabado satinado .22. Se interpreta como
+  recubrimiento/pintura grafito de caja registradora y mobiliario, no metal desnudo.
+- Tela .08, piel .25, pelo .28, cuero .22: reducir aspecto húmedo/plástico.
+- Madera_Miel .12 y Wood .20: madera de acabado poco brillante/satinado.
+- Plastic_2 .30 y Metal_Container .22: plástico y chapa pintada respectivamente.
+- ATM_Shell .20: carcasa del prototipo, conservada por compatibilidad si se reutiliza.
+
+Además, 20 materiales incrustados en FBX se han extraído como copias externas en
+Assets/Materials/ImportedFinishes. Se conservan mapas, colores, emisión y shader;
+se cambian únicamente parámetros de acabado y referencias de materiales.
+- Personaje y NPC: tela, piel y pelo. Los archivos homónimos de Materials no eran
+  los que utilizaba el modelo, por eso hacía falta enlazar los materiales reales.
+- Escalera: grafito pintado .22 y roble .18 (antes .70 y .58).
+- Lámpara: grafito pintado .22 (antes .70); lino y pantalla luminosa conservados.
+- Ventanas: madera .20. Puerta de cristal: material Bordillo .15.
+- Cartel de venta: papel .06 y madera .18.
+- ATM real: superficies .22, pantalla .35. Colores de Blender preservados.
+- Impresora: carcasa .25; su pantalla conserva su brillo deliberado.
+- Mueble del lavabo .22. Herrajes del lavabo/bañera: metal real 1, satinado .45;
+  también el LOD de la bañera, para no cambiar de acabado al alejarse.
+
+No se ha vuelto mate todo indiscriminadamente: acero, pomos, cristal, cerámica,
+ojos y emisivos mantienen su tratamiento. No se han alterado normales, mallas,
+colliders, LODs, exposición ni la intensidad de los reflejos para ocultar el problema.
+Los materiales con nombres genéricos no permiten identificar siempre el acabado:
+el armario de cocina todavía usa el Lit por defecto; conviene darle material propio
+cuando se defina si será madera, laminado o pintura. No se ha modificado el Lit del
+paquete porque también lo usan ojos y piezas de impresora.
+
+Los remapeos quedan en los .fbx.meta y sobreviven a reimportar mientras Blender
+conserve los nombres de material. Cambiar esos nombres requerirá revisar el mapeo.
+Los .fbx binarios no se han editado. Copias de prefabs/metadatos anteriores en
+MaterialReferenceBackup; el CSV permite recuperar los diez valores originales.
+
+HALLAZGOS PRIORITARIOS: RENDIMIENTO
+
+R1 — ALTA: los cálculos de habitaciones aún pueden monopolizar el hilo principal.
+  Evidencia: RoomConstruction.cs:47,98,115; RoomGeometry.cs:25,102,267,295.
+  RebuildGeometry es síncrono. Find compara aristas entre sí y Vertex recorre una
+  lista; no usa el presupuesto de Subtract. Missing crea un presupuesto por llamada,
+  con hasta 1000 ms, no un presupuesto de pocos milisegundos para el fotograma.
+  El límite evita trabajo descontrolado en parte del algoritmo, no evita un tirón.
+  RefreshForEditing también puede ejecutar Rebuild desde una consulta de UI/edición.
+  Propuesta: cola por solar/planta, captura geométrica inmutable y trabajo por pasos,
+  con límite global por fotograma. Publicar habitaciones completas al terminar,
+  conservar el último resultado válido y revalidar la transacción antes de cobrar.
+  El estado de habitaciones no debería quedar parcialmente publicado si falla
+  triangulación: hoy rooms.Clear() precede a todo el cálculo.
+  Validación: cerrar/abrir una sala grande, venta en cascada, salas cóncavas, huecos,
+  ventas seguidas mientras hay un cálculo pendiente; comparar resultados geométricos.
+
+R2 — ALTA: el presupuesto de WallTopology no limita todo el trabajo.
+  Evidencia: WallTopology.cs:48,82,102; BuildFloorCoverage.cs:31,57.
+  El reloj de 2 ms se consulta después de MoveNext. Crear los índices, capturar
+  todos los suelos y recalcular una pared completa ocurre antes del siguiente yield.
+  Una sola operación cara puede exceder ampliamente esos 2 ms.
+  Propuesta: repartir también preparación y cobertura; cachear superficies por planta
+  y consultar vecinos afectados. No quitar los remates ni simplificar su exactitud.
+  Las revisiones estáticas globales de habitaciones/topología invalidan solares que
+  no se han tocado. Separar revisión geométrica, mobiliario y propiedad por solar.
+
+R3 — ALTA: restauración de construcción con búsquedas globales por registro.
+  Evidencia: ConstructionPersistence.cs:32-35,72-76,92-96.
+  Por cada BuildRecord se obtiene de nuevo la colección de PlacedBuildObject de la
+  escena; los padres y bajas también buscan solares globalmente. Crece como registros
+  por objetos y afecta a carga y deltas cooperativos grandes.
+  Propuesta: índice temporal (escena,id)->lista de objetos y (escena,propertyId)->solar,
+  construido una vez al restaurar y actualizado durante altas/bajas. Conservar la
+  detección de IDs duplicados, tombstones y reparación de huecos inicial.
+
+R4 — ALTA: cooperativo captura y serializa todo el mundo periódicamente.
+  Evidencia: SteamCoopSession.cs:219-229,258,300,311-331;
+  WorldSaveService.cs:15; CoopSnapshotAssembler.cs:17.
+  Cada 5 s se captura el mundo incluso si el anfitrión está solo; con invitados,
+  JSON y compresión se repiten por destinatario. Una orden adelanta otro snapshot.
+  Aplicarlos vuelve a normalizar datos, compara JSON por pieza y sincroniza servicios.
+  PlayerPrefs.Save también se ejecuta en cada snapshot aunque no cambie la sesión.
+  Propuesta: no capturar para una lista vacía de invitados, snapshot inicial único,
+  deltas con revisión, serializar/comprimir una vez y reutilizar bytes. Persistir
+  última sesión solo cuando cambia. Si se usan tareas, pasar DTO/bytes inmutables:
+  NO acceder a GameObject/Transform/AssetDatabase desde un hilo de trabajo.
+  Probar orden, pérdida, reconexión y coherencia de dinero antes de migrar el protocolo.
+
+R5 — MEDIA/ALTA: precios de la tablet recalculados mediante recorridos del edificio.
+  Evidencia: BuildPlot.cs:21-29; PropertyMarket.cs:25-33,43-50,71-92;
+  PropertyListView.cs:39-75; TabletView.cs:157.
+  TotalValue recorre objetos. Quote y BasePrice lo consultan repetidas veces para
+  cada unidad; la lista refresca cada .5 s y también ante cada carácter del buscador.
+  Propuesta: caché de valor/área por revisión de edificio; índice de listings por ID;
+  buscar sobre datos ya calculados y refrescar vistas solo ante cambios relevantes.
+  Debe invalidarse al vender, construir, cambiar catálogo o delimitar unidades.
+
+R6 — MEDIA: la previsualización de venta reconstruye trabajo estando quieta.
+  Evidencia: ConstructionEditing.cs:18,52,89; ConstructionController.cs:192,328;
+  WallReconfiguration.cs:Validate; WallChangePreview.cs:18.
+  Clear restaura materiales/visibilidad cada fotograma; la consulta vuelve a lanzar
+  rayos y calcular planes. Validate desactiva colliders y sincroniza Physics dos veces.
+  El bucle de arrastre admite hasta 1024 intentos en un único Update.
+  Propuesta: cachear por objetivo, tramo/celda, rotación, revisión y saldo; modificar
+  el resaltado solo al cambiar el conjunto y revalidar en el clic. Presupuesto de
+  pasos para arrastres largos, sin perder el extremo apuntado al soltar.
+
+R7 — MEDIA: asignaciones evitables en movimiento, interacción e interfaz.
+  Evidencia: InteractorRaycast.cs:170; PlayerFootGrounding.cs:67,84;
+  PlayerStatusHUD.cs:20; TabletView.cs:98,147; InventoryMenuUI.cs:Refresh.
+  OverlapSphere/SphereCastAll/RaycastAll crean arrays; el inventario destruye y
+  reconstruye todas las celdas al refrescar; saldos/hora/notificaciones se formatean
+  por fotograma. IncomingOffers además crea un array al consultarse.
+  Propuesta: consultas NonAlloc con tratamiento explícito de buffer lleno, refresco
+  de candidatos a frecuencia acotada, pool de celdas y actualización por eventos.
+  No sustituir por buffers fijos que silenciosamente pierdan colisiones.
+
+R8 — MEDIA: reflexiones aún tienen coste de búsqueda/ordenación y primera captura.
+  Evidencia: ReflectionQualityController.cs:54-125; BlendedReflectionCapture.cs:25,108;
+  RoomConstruction.cs:SyncReflections.
+  Cada .2 s se buscan zonas; cada LateUpdate ordena y materializa enumeraciones.
+  Hay tres cubemaps HDR por captura; la GPU depende de resolución y zonas activas.
+  El código ya limita capturas simultáneas y prioriza estancias adyacentes: conservarlo.
+  Propuesta: registro de zonas y listas reutilizables; medir CPU y GPU por separado.
+  No aumentar radios/presupuestos a ciegas. El volumen AABB de una sala cóncava puede
+  invadir otra: probar habitaciones en L antes de dar por correcto el reflejo.
+
+HALLAZGOS PRIORITARIOS: FUNCIONALIDAD Y CONSISTENCIA
+
+F1 — ALTA: pintar no pasa por la autoridad del anfitrión.
+  Evidencia: ConstructionController.cs:251-262; CoopWorldCommands.cs:Execute.
+  La rama de pintura llama directamente a surface.Apply y marker.finish; no hay
+  comando paint. Un invitado puede ver un acabado que el host no recibe ni guarda.
+  Propuesta: orden por ID de pieza/acabado, permisos en host, réplica del resultado.
+
+F2 — ALTA: sustitución directa no revalida colocación en la transacción.
+  Evidencia: ConstructionEconomy.cs:109-134; CoopWorldCommands.cs, caso replace.
+  Se comprueban permisos y dinero, pero no FitsPlot/IsValid ni compatibilidad de
+  categoría antes de crear next. El comando de red solo identifica objetivo/definición.
+  Aunque la UI normal use planes de pared, esta API pública sigue accesible.
+  Propuesta: llevar sustitución por el mismo plan/validador que la construcción y
+  comprobar reglas tanto en host como en single player. Probar cambios por un
+  prefab mayor, escaleras, fuera del límite y objetos superpuestos; sin cobrar al fallar.
+
+F3 — ALTA para continuidad: reloj visual no persistido/sincronizado con el mundo.
+  Evidencia: DayNightCycle.cs:55,65,81-94; SaveData; SteamCoopSession.ApplySnapshot.
+  El reloj de iluminación arranca en startHour. Se guarda propertyMarketHours, pero
+  no se restaura _currentHour a partir de él ni de una hora de mundo. Cada cliente
+  avanza el ciclo localmente: quien entra tarde puede tener otra hora/luz.
+  Propuesta: tiempo de mundo autoritativo guardado por el host, con ajuste suave
+  del cliente, sin resembrar el mercado diario al recargar.
+
+F4 — MEDIA: el suelo todavía confirma el puntero del fotograma anterior.
+  Evidencia: ConstructionController.cs:217-223 frente a rama de paredes:345.
+  FloorConstruction.Build recalcula geometría, pero recibe preview.first/last
+  antes de procesar el raycast del fotograma en el que se soltó el botón.
+  Propuesta: actualizar también el extremo de suelo antes de confirmar, como paredes.
+  Probar movimiento y liberación simultáneos, retracción y cancelación prioritaria.
+
+F5 — MEDIA/ALTA: un objeto de inventario no resuelto puede perderse al cargar.
+  Evidencia: PlayerInventory.cs:155-166,171.
+  LoadFromSave omite IDs cuyo catálogo no resuelve y, fuera de red, CommitChange
+  escribe la lista filtrada en memoria. Al guardar después se pierde el registro.
+  Propuesta: conservar entradas desconocidas en cuarentena/placeholder; migrar IDs
+  explícitamente. Probar quitar temporalmente un asset y recuperarlo sin perder objetos.
+  TryEquip tampoco comprueba por sí mismo posesión; el comando de red sí lo hace.
+  Conviene que la API de inventario sea consistente incluso desde otros scripts.
+
+F6 — MEDIA: límites de validación remota desiguales.
+  Evidencia: SteamCoopSession.cs:289-296; BankATM.cs:CanReach;
+  CoopPrinterCommands.cs:20-24; CoopWorldCommands.cs:29-36.
+  deposit valida saldo pero no cajero/distancia en host, a diferencia de impresora.
+  Rotaciones de construcción se validan como finitas, no como quaternion normalizado
+  y orientación modular permitida. Poses remotas solo tienen límites muy amplios.
+  Propuesta: comandos semánticos, validación de alcance y rotación canónica en host.
+  No es acceso a cuentas Steam ajenas; es coherencia/antitrampas dentro de la partida.
+
+F7 — MEDIA: movimiento remoto directo y fiable a 10 Hz.
+  Evidencia: SteamCoopSession.cs:Send,265-272,345-352.
+  Todas las poses viajan por canal fiable y se aplican sin interpolación temporal.
+  Con latencia pueden verse saltos o acumularse poses antiguas detrás de datos grandes.
+  Propuesta: secuencia/tiempo e interpolación, separar poses descartables de órdenes
+  fiables; no tocar aún sin prueba real con pérdida y latencia entre dos equipos.
+
+F8 — MEDIA: fallos de carga no terminan siempre en un estado recuperable.
+  Evidencia: SceneLoader.cs:82-171; GameStateMachine.cs:115-125.
+  LoadSceneAsync puede lanzar excepción sin un finally que limpie IsLoading.
+  El timeout del loader no cancela WaitForWorldReady, que puede seguir esperando
+  indefinidamente jugador/cámara. No se ha reproducido un fallo en esta ejecución.
+  Propuesta: estado Failed/Cancel, limpieza garantizada, retorno seguro a menú y
+  timeout compartido por ambas fases. Prueba de escena ausente y spawner sin prefab.
+
+F9 — MEDIA: algunos límites son decisiones de diseño que conviene hacer explícitas.
+  - StructuralDemolition.Expand calcula soporte por planta de TODO el solar, no por
+    edificio conectado. Dos bloques en un solar pueden afectar la regla de derrumbe.
+  - BuildingUnits.Refresh conecta habitaciones por puertas interiores, no por escaleras;
+    una vivienda dúplex necesitará conexiones verticales y exclusión de zonas comunes.
+  - InteractorRaycast filtra interactuables sin una comprobación general de oclusión;
+    BankATM sí comprueba paredes, pero no lo hacen todos los objetos por esa ruta.
+  - Los controles de construcción todavía usan Mouse.current directamente para colocar;
+    para mando/remapeo completo conviene una acción BuildConfirm en GameInput.
+  Propuesta: mantener las reglas actuales hasta definir estos casos y añadir tests
+  que distingan una limitación deliberada de un fallo.
+
+ORGANIZACION: QUE COMPARTIR, QUE NO FUSIONAR
+
+1. MoneyHUD + datos de GameplayHUD/PlayerStatusHUD/TabletView:
+   compartir un presentador de lecturas por PlayerContext (efectivo, banco, minuto,
+   notificaciones) y eventos. Las vistas deben seguir separadas: pausa/tablet/HUD
+   no tienen la misma visibilidad ni todas las cifras representan el mismo saldo.
+   Se puede retirar MoneyHUD solo tras comprobar sus referencias de prefab/escena.
+
+2. ButtonTextStateColors + UIHoverFX:
+   candidato a un componente de respuesta visual del botón, con estado hover/press/
+   focus y animación acotada. Evitar varios Update siempre activos por botón.
+   UIButtonAudio debe poder usarse independientemente; no forzar sonido y estilo
+   a compartir componente. Migrar campos/GUIDs con validación de SlotRow/Coop/tablet.
+
+3. WallChangePreview + StairChangePreview:
+   ya comparten MeshPreview. Compartir además gestión/pool de colecciones visuales
+   si se mide churn; NO mezclar reglas de huecos de escaleras con empaquetado de paredes.
+
+4. Herramientas de validación:
+   unificar ejecutor, fixtures, copias de seguridad y utilidades de assertions,
+   manteniendo pruebas por dominio. Hay 118 scripts de editor, no 118 sistemas
+   adicionales corriendo en el juego exportado. No eliminarlos por contar archivos.
+   Algunas migraciones antiguas dependen de informes .done/.txt para no repetirse
+   (por ejemplo FurnitureBasicSetup): sustituir automatismos por ejecución explícita
+   versionada antes de limpiar Documentation o preparar el repositorio para otro PC.
+
+5. Hacer lo contrario de compactar en las clases con demasiadas responsabilidades:
+   SaveService (1131 líneas): separar almacenamiento atómico, migraciones y datos de
+   sesión/banco. Conservar nombres/campos de DTO y el punto de entrada para compatibilidad.
+   SteamCoopSession: separar transporte, lobby y réplica sin perder autoridad del host.
+   MenuTransitionController (871): extraer primitivas de transición/fade reutilizables.
+   ConstructionController (552): separar modo de herramienta/entrada y presentación;
+   conservar transacciones centralizadas y evitar validadores paralelos divergentes.
+   Printer3DController (624): separar máquina/estado y selección UI/cámara local.
+
+No fusionar por tener pocos renglones: BuildGeometry, BuildFootprint, BuildMounting,
+FloorEditing, InventoryGrid, RoomUseAnalysis, PropertyMarket y contextos del jugador
+tienen responsabilidades y pruebas distintas. Un archivo grande no reduce el coste
+del algoritmo; los callbacks ejecutados, las asignaciones y las búsquedas sí importan.
+
+PASADA POR SUBSISTEMAS
+
+- Core/States/Scenes: buena base de arranque único y dueño local antes de Awake;
+  revisar cancelación/errores de carga y centralizar arbitraje del cursor por tokens
+  para que pausa, inventario, tablet e impresora no restauren estados antiguos.
+- Construction: reutilización positiva de planes/economía, tombstones, MeshPreview
+  y huecos compartidos; prioridades R1/R2/R3/R6 y F1/F2/F4/F9.
+- Services: banco/propiedad por identidad y organización; escritura temporal+backup
+  ya implementada. SaveSlot serializa/escribe de forma síncrona: medir partida grande
+  y preparar instantánea antes de escritura asíncrona, manteniendo reemplazo atómico.
+  Rechazar importes negativos en vez de Math.Abs en AddMoney/TrySpendMoney ayudaría
+  a detectar llamadas erróneas; actualmente los precios del catálogo se limitan a >=0.
+- Networking: límite de lobby, identificación del emisor, límites de paquetes y
+  compresión ya presentes. Prioridades R4, F1/F2/F3/F6/F7; no equivale a multiplayer
+  validado en Internet ni a sincronización de todas las futuras mecánicas.
+- Environment: preservar copia runtime de URP y capturas serializadas; R8/F3.
+- Player/Camera/Interaction: costes de consultas físicas, recuperación de cámara y
+  alcance/oclusiones; probar clipping de cámara en primera persona (rutina de seguridad
+  existe, pero su llamada está comentada). Culling/LOD/IK por distancia antes de muchos NPC.
+- Inventory/Printing: cuadrícula separada y comandos de host útiles; F5 y pooling UI.
+  Al añadir máquinas, limitar materiales de preview, redibujado y consultas al guardar.
+- UI/Localization: mantener texto dinámico ligado al idioma, agrupar fuentes de datos
+  por jugador y refrescar por cambios. La localización está repartida entre diccionarios,
+  pares T(en,es) y componentes; unas claves/tablas comunes facilitarán idiomas futuros.
+- Audio: fuente de UI única, cooldowns y música con silencios/fade son apropiados;
+  evitar reconstruir sistemas. Mixer/volúmenes configurables como siguiente mejora.
+- Editor/Tests: guards de editor y compilación Windows comprobados. Convertir las
+  validaciones ad hoc a suites seleccionables/CI y conservar regresiones de partidas.
+- Terceros: ejemplos TMP no justifican una caída de FPS si no se instancian. El CSV
+  cuenta referencias también en escenas de ejemplo/recuperación, NO prueba uso en mundo.
+  WaterReflection.Validate puede marcar isReady por tener cámara de reflejo aunque
+  falte mainCamera/reflectionPlane; corregir solo si se integra en escenas del juego.
+  No se han editado ni borrado dependencias o ejemplos.
+
+ORDEN PROPUESTO Y CRITERIOS DE ACEPTACION
+
+1. Corregir autoridad de pintura/sustitución y conservación de inventario (F1/F2/F5).
+2. Registro por solar e invalidación local; presupuesto real de geometría R1/R2/R3.
+3. Caché de precios/UI y previews; consultas físicas sin asignaciones repetidas.
+4. Snapshots incrementales, reloj de mundo e interpolación de red con dos equipos.
+5. Consolidación de presentadores/efectos y separación de clases monolíticas.
+
+Medir build de desarrollo, misma cámara/calidad/hora y mismo solar, tras calentamiento:
+- reposo, recorrido interior, tablet con muchas unidades, venta simple/cascada,
+  arrastre largo, cargar partida y anfitrión solo/con 3 invitados;
+- tiempo CPU main thread, GC Alloc, máximo y percentiles de fotograma, GPU por separado;
+- usar ProfilerMarkers por fase, no atribuir todo a una media de FPS.
+Objetivo inicial propuesto: trabajo de geometría repartido alrededor de 2 ms/frame,
+sin prometer FPS absolutos ni aceptar resultados incompletos/solapados para alcanzarlo.
+Las pruebas deben preservar coste/reembolso, soporte estructural, 3x3 de escalera,
+permisos por unidad, saldos compartidos e identidad después de guardar/cargar.

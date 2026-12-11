@@ -33,12 +33,13 @@ namespace JuegoCriminal.Player
 
         private void Awake()
         {
-            _cameraBoom = FindAnyObjectByType<CameraBoomCollision>();
-            _cam = Camera.main;
+            _cam = JuegoCriminal.Player.PlayerContext.CameraFor(this);
+            _cameraBoom = _cam ? _cam.GetComponentInParent<CameraBoomCollision>() : null;
         }
 
         private void Update()
         {
+            if (!PlayerContext.AcceptsLocalInput(this)) { HidePrompt(); return; }
             if (Time.timeScale == 0f || Cursor.lockState != CursorLockMode.Locked)
             {
                 HidePrompt();
@@ -77,11 +78,11 @@ namespace JuegoCriminal.Player
 
         private void RefreshReferences()
         {
-            if (_cameraBoom == null)
-                _cameraBoom = FindAnyObjectByType<CameraBoomCollision>();
+            if (_cameraBoom == null && _cam)
+                _cameraBoom = _cam.GetComponentInParent<CameraBoomCollision>();
 
             if (_cam == null)
-                _cam = Camera.main;
+                _cam = JuegoCriminal.Player.PlayerContext.CameraFor(this);
         }
 
         private void UpdateFirstPersonInteraction()

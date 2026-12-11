@@ -3,7 +3,17 @@ guid: 19e092ca651a41b45b9b6346e6db9fad
 ModelImporter:
   serializedVersion: 24200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: CM_Metal_grafito
+    second: {fileID: 2100000, guid: 89529f591e7e1004fab4d8d922f2ad88, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: CM_Roble_canto
+    second: {fileID: 2100000, guid: 10fa8620d618db14b9ed77c81f5b776d, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

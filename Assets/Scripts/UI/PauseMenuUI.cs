@@ -66,6 +66,7 @@ namespace JuegoCriminal.UI
             if (_worldSave == null) _worldSave = FindAnyObjectByType<WorldSaveService>();
 
             if (panel != null) panel.SetActive(false);
+            JuegoCriminal.Networking.CoopPauseCode.Attach(panel?panel.transform:null);
 
             Canvas pauseCanvas = panel != null ? panel.GetComponentInParent<Canvas>() : GetComponentInParent<Canvas>();
             if (pauseCanvas != null)
@@ -117,9 +118,12 @@ namespace JuegoCriminal.UI
             bool show = !panel.activeSelf;
             panel.SetActive(show);
 
-            Time.timeScale = show ? 0f : 1f;
+            Time.timeScale = JuegoCriminal.Networking.SteamCoopSession.Instance&&JuegoCriminal.Networking.SteamCoopSession.Instance.Active?1f:(show ? 0f : 1f);
+            if(saveButton)saveButton.interactable=!JuegoCriminal.Networking.SteamCoopSession.IsGuest;
+            if(loadButton)loadButton.interactable=!(JuegoCriminal.Networking.SteamCoopSession.Instance&&JuegoCriminal.Networking.SteamCoopSession.Instance.Active);
 
-            InventoryMenuUI inventoryMenu = FindAnyObjectByType<InventoryMenuUI>();
+            var localPlayer = JuegoCriminal.Player.PlayerContext.Local;
+            InventoryMenuUI inventoryMenu = localPlayer ? localPlayer.GetComponent<InventoryMenuUI>() : null;
             if (inventoryMenu != null && inventoryMenu.IsOpen)
                 inventoryMenu.SetInteractionBlocked(show);
             bool inventoryRemainsOpen = !show && inventoryMenu != null && inventoryMenu.IsOpen;
@@ -505,6 +509,8 @@ namespace JuegoCriminal.UI
 
         private void QuitToMenu()
         {
+            if(JuegoCriminal.Networking.SteamCoopSession.Instance&&JuegoCriminal.Networking.SteamCoopSession.Instance.Active)
+            {JuegoCriminal.Networking.SteamCoopSession.Instance.Leave();return;}
             Time.timeScale = 1f;
             if (_loader != null)
                 _loader.LoadScene("01_MainMenu");

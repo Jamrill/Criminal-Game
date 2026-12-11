@@ -48,6 +48,7 @@ namespace JuegoCriminal.Inventory
 
         private void Awake()
         {
+            if (!PlayerContext.AcceptsLocalInput(this)) return;
             if (inventory == null) inventory = GetComponent<PlayerInventory>();
             if ((panelRoot == null || gridRoot == null) && uiPrefab != null)
                 CreateUIFromPrefab();
@@ -72,6 +73,7 @@ namespace JuegoCriminal.Inventory
 
         private void Update()
         {
+            if (!PlayerContext.AcceptsLocalInput(this)) return;
             if (GameInput.InventoryPressed && (_open || Cursor.lockState == CursorLockMode.Locked)) Toggle();
         }
 
@@ -82,6 +84,7 @@ namespace JuegoCriminal.Inventory
 
         public void Open()
         {
+            if (!PlayerContext.AcceptsLocalInput(this)) return;
             if (inventory == null) return;
             _open = true;
             _previousCursorVisible = Cursor.visible;
@@ -288,7 +291,8 @@ namespace JuegoCriminal.Inventory
         {
             if (_movement == null) _movement = GetComponent<ThirdPersonController>();
             if (_interactor == null) _interactor = GetComponent<InteractorRaycast>();
-            if (_cameraBoom == null) _cameraBoom = FindAnyObjectByType<CameraBoomCollision>();
+            var camera = PlayerContext.CameraFor(this);
+            if (_cameraBoom == null && camera) _cameraBoom = camera.GetComponentInParent<CameraBoomCollision>();
             if (!enabled)
             {
                 if (_movement != null) { _movementWasEnabled = _movement.enabled; _movement.enabled = false; }

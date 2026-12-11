@@ -31,7 +31,16 @@ namespace JuegoCriminal.Construction
             foreach(var plot in FindObjectsByType<BuildPlot>(FindObjectsInactive.Include,FindObjectsSortMode.None).Where(p=>p.gameObject.scene==scene))BuildDeletionLedger.Migrate(plot);
             foreach(var record in (data.buildings ?? System.Array.Empty<BuildRecord>()).Where(r=>r!=null && r.sceneName==scene.name))
             {
-                var existing=FindObjectsByType<PlacedBuildObject>(FindObjectsInactive.Include,FindObjectsSortMode.None).FirstOrDefault(p=>!p.deleted && p.gameObject.scene==scene && p.persistentId==record.id);
+                var matches=FindObjectsByType<PlacedBuildObject>(FindObjectsInactive.Include,FindObjectsSortMode.None)
+                    .Where(p=>!p.deleted && p.gameObject.scene==scene && !string.IsNullOrEmpty(record.id) && p.persistentId==record.id).ToArray();
+                var existing=matches.FirstOrDefault();
+                // One saved identity represents one object. Legacy duplicate
+                // instances must not leave invisible colliders after a sale.
+                foreach(var duplicate in matches.Skip(1))
+                {
+                    duplicate.persistentId=string.Empty;duplicate.deleted=true;duplicate.gameObject.SetActive(false);
+                    if(Application.isPlaying)Destroy(duplicate.gameObject);else DestroyImmediate(duplicate.gameObject);
+                }
                 if(record.deleted)
                 {
                     RememberDeletion(record,scene);
@@ -53,6 +62,11 @@ namespace JuegoCriminal.Construction
                     Spawn(catalog,record,true,scene);
                 }
             }
+            // Repair legacy stair ceilings once after the complete world is in
+            // place, not on every cooperative delta or construction transaction.
+            if(!Restored.ContainsKey(scene.handle))
+                foreach(var plot in FindObjectsByType<BuildPlot>(FindObjectsInactive.Include,FindObjectsSortMode.None).Where(p=>p.gameObject.scene==scene))
+                    StairConstruction.RefreshExistingOpenings(plot);
             Restored[scene.handle]=data;
         }
         public static void ParentToPlot(PlacedBuildObject marker)

@@ -25,8 +25,9 @@ namespace JuegoCriminal.UI
             if (Time.unscaledTime >= nextSearch)
             {
                 if (!clock) clock = FindAnyObjectByType<DayNightCycle>();
-                if (!economy) economy = FindAnyObjectByType<EconomyService>();
-                if (!inventory) inventory = FindAnyObjectByType<InventoryMenuUI>();
+                var local = JuegoCriminal.Player.PlayerContext.Local;
+                economy = local ? local.Economy : null;
+                inventory = local ? local.GetComponent<InventoryMenuUI>() : null;
                 if (!pause) pause = FindAnyObjectByType<PauseMenuUI>();
                 nextSearch = Time.unscaledTime + .5f;
             }

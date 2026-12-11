@@ -67,18 +67,31 @@ namespace JuegoCriminal.Construction
             if(name.StartsWith("wall_door_hole"))return "doorway";
             return Solid(entry)?"solid":name;
         }
-        public static bool CoveredAbove(WallTopology wall,IEnumerable<WallTopology> walls)
+        public static bool CoveredAbove(WallTopology wall,IEnumerable<WallTopology> walls,bool below=false)
         {
-            var above=walls.Where(w=>w && w.isActiveAndEnabled && w!=wall && w.gameObject.scene==wall.gameObject.scene &&
-                Mathf.Abs(Vector3.Dot(w.Bottom-wall.Bottom,wall.transform.up)-wall.WorldHeight)<.06f).SelectMany(World).ToArray();
+            bool result=false;
+            foreach(var step in CoveredAboveSteps(wall,walls,below,value=>result=value)){}
+            return result;
+        }
+        public static IEnumerable<int> CoveredAboveSteps(WallTopology wall,IEnumerable<WallTopology> walls,bool below,System.Action<bool> result)
+        {
+            var above=new List<Span>();
+            foreach(var w in walls)
+            {
+                yield return 0;
+                if(w && w.isActiveAndEnabled && w!=wall && w.gameObject.scene==wall.gameObject.scene &&
+                    Mathf.Abs(Vector3.Dot(w.Bottom-wall.Bottom,wall.transform.up)-(below?-w.WorldHeight:wall.WorldHeight))<.06f)
+                    foreach(var s in World(w))above.Add(below?new Span(s.a+w.transform.up*w.WorldHeight,s.b+w.transform.up*w.WorldHeight):s);
+            }
             var spans=World(wall);
-            if(spans.Count==0)return false;
+            if(spans.Count==0){result(false);yield break;}
             foreach(var span in spans)
             {
-                Vector3 a=span.a+wall.transform.up*wall.WorldHeight, direction=(span.b-span.a).normalized;
+                Vector3 a=span.a+wall.transform.up*(below?0:wall.WorldHeight), direction=(span.b-span.a).normalized;
                 var intervals=new List<Vector2>();
                 foreach(var cover in above)
                 {
+                    yield return 0;
                     if(Vector3.Cross(cover.a-a,direction).magnitude>.06f || Vector3.Cross(cover.b-a,direction).magnitude>.06f)continue;
                     float t0=Vector3.Dot(cover.a-a,direction),t1=Vector3.Dot(cover.b-a,direction);
                     intervals.Add(new Vector2(Mathf.Min(t0,t1),Mathf.Max(t0,t1)));
@@ -89,9 +102,9 @@ namespace JuegoCriminal.Construction
                     if(interval.x>end+.06f)break;
                     end=Mathf.Max(end,interval.y);
                 }
-                if(end<span.Length-.06f)return false;
+                if(end<span.Length-.06f){result(false);yield break;}
             }
-            return true;
+            result(true);
         }
     }
 }

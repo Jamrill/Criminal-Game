@@ -31,7 +31,8 @@ namespace JuegoCriminal.Player
         {
             if (!animator || !animator.isHuman || !movement || !locomotion) return;
             if (Time.timeScale <= 0) return;
-            var camera = Camera.main;
+            if (!PlayerContext.AcceptsLocalInput(this)) return;
+            var camera = PlayerContext.CameraFor(this);
             bool active = (aimTarget || camera) && movement.enabled && Time.timeScale > 0 &&
                 !locomotion.IsJumping && !locomotion.IsCrouched && !locomotion.BlocksMovement &&
                 Cursor.lockState == CursorLockMode.Locked;

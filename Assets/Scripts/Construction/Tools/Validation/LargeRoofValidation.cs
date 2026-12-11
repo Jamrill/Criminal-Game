@@ -41,6 +41,9 @@ public static class LargeRoofValidation
         foreach(Component target in new Component[]{money,properties})target.GetType().GetField("_save",BindingFlags.Instance|BindingFlags.NonPublic).SetValue(target,save);
         var data=new SaveData{slotId=1,money=10000000,ownedProperties=new[]{996,997}};
         typeof(SaveService).GetProperty("Current").GetSetMethod(true).Invoke(save,new object[]{data});
+        // Fixtures bypass normal save loading, so initialise the per-player data
+        // explicitly instead of relying on legacy root-field migration.
+        save.GetPlayerData().money=data.money;save.GetPlayerData().ownedProperties=data.ownedProperties;
         var plot=new GameObject("Whole plot closure 44x44").AddComponent<BuildPlot>();plot.propertyId=996;plot.buildable=true;plot.catalog=catalog;plot.fitFurnitureGridToPlot=true;plot.Volume.size=new Vector3(44.5f,28,44.5f);
         var manager=plot.gameObject.AddComponent<RoomConstruction>();
         var walls=new List<WallTopology>();
@@ -100,6 +103,7 @@ public static class LargeRoofValidation
         var services=new GameObject("Read-only source scene roof test");var save=services.AddComponent<SaveService>();var money=services.AddComponent<EconomyService>();var properties=services.AddComponent<PropertyService>();
         foreach(Component target in new Component[]{money,properties})target.GetType().GetField("_save",BindingFlags.Instance|BindingFlags.NonPublic).SetValue(target,save);
         typeof(SaveService).GetProperty("Current").GetSetMethod(true).Invoke(save,new object[]{new SaveData{slotId=1,money=100000000,ownedProperties=new[]{plot.propertyId}}});
+        save.GetPlayerData().money=100000000;save.GetPlayerData().ownedProperties=new[]{plot.propertyId};
         var offset=plot.FurnitureGridOffset;plot.TryFurnitureGridLayout(out _,out var cells);
         var boundary=new[]{offset,offset+new Vector2(cells.x*4,0),offset+new Vector2(cells.x*4,cells.y*4),offset+new Vector2(0,cells.y*4)};
         for(int side=0;side<4;side++)

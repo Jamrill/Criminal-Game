@@ -24,6 +24,10 @@ MonoBehaviour:
     price: 70
     mount: 0
     footprintCells: {x: 1, y: 1}
+    guideFrontYaw: 0
+    guideAccessSides: 1
+    roomUse: 0
+    roomUseWeight: 1
     doorway:
       m_Center: {x: 0, y: 0, z: 0}
       m_Extent: {x: 0, y: 0, z: 0}
@@ -38,6 +42,10 @@ MonoBehaviour:
     price: 50
     mount: 0
     footprintCells: {x: 1, y: 1}
+    guideFrontYaw: 0
+    guideAccessSides: 1
+    roomUse: 0
+    roomUseWeight: 1
     doorway:
       m_Center: {x: 0, y: 0, z: 0}
       m_Extent: {x: 0, y: 0, z: 0}
@@ -52,6 +60,10 @@ MonoBehaviour:
     price: 90
     mount: 0
     footprintCells: {x: 1, y: 1}
+    guideFrontYaw: 0
+    guideAccessSides: 1
+    roomUse: 0
+    roomUseWeight: 1
     doorway:
       m_Center: {x: 0, y: 0, z: 0}
       m_Extent: {x: 0, y: 0, z: 0}
@@ -66,6 +78,10 @@ MonoBehaviour:
     price: 120
     mount: 0
     footprintCells: {x: 1, y: 1}
+    guideFrontYaw: 0
+    guideAccessSides: 1
+    roomUse: 0
+    roomUseWeight: 1
     doorway:
       m_Center: {x: 0, y: 0, z: 0}
       m_Extent: {x: 0, y: 0, z: 0}
@@ -80,6 +96,10 @@ MonoBehaviour:
     price: 50
     mount: 0
     footprintCells: {x: 1, y: 1}
+    guideFrontYaw: 0
+    guideAccessSides: 1
+    roomUse: 0
+    roomUseWeight: 1
     doorway:
       m_Center: {x: 0, y: 0, z: 0}
       m_Extent: {x: 0, y: 0, z: 0}
@@ -94,6 +114,10 @@ MonoBehaviour:
     price: 200
     mount: 0
     footprintCells: {x: 1, y: 1}
+    guideFrontYaw: 0
+    guideAccessSides: 1
+    roomUse: 0
+    roomUseWeight: 1
     doorway:
       m_Center: {x: 1.9999999, y: 2.4, z: 0}
       m_Extent: {x: 1.1999999, y: 2.4, z: 0.25}
@@ -108,6 +132,10 @@ MonoBehaviour:
     price: 100
     mount: 0
     footprintCells: {x: 1, y: 1}
+    guideFrontYaw: 0
+    guideAccessSides: 1
+    roomUse: 0
+    roomUseWeight: 1
     doorway:
       m_Center: {x: 0, y: 0, z: 0}
       m_Extent: {x: 0, y: 0, z: 0}
@@ -122,6 +150,10 @@ MonoBehaviour:
     price: 70
     mount: 0
     footprintCells: {x: 1, y: 1}
+    guideFrontYaw: 0
+    guideAccessSides: 1
+    roomUse: 0
+    roomUseWeight: 1
     doorway:
       m_Center: {x: 0, y: 0, z: 0}
       m_Extent: {x: 0, y: 0, z: 0}
@@ -136,6 +168,10 @@ MonoBehaviour:
     price: 50
     mount: 0
     footprintCells: {x: 1, y: 1}
+    guideFrontYaw: 0
+    guideAccessSides: 1
+    roomUse: 0
+    roomUseWeight: 1
     doorway:
       m_Center: {x: 0, y: 0, z: 0}
       m_Extent: {x: 0, y: 0, z: 0}
@@ -150,6 +186,10 @@ MonoBehaviour:
     price: 200
     mount: 0
     footprintCells: {x: 1, y: 1}
+    guideFrontYaw: 0
+    guideAccessSides: 1
+    roomUse: 0
+    roomUseWeight: 1
     doorway:
       m_Center: {x: 0, y: 0, z: 0}
       m_Extent: {x: 0, y: 0, z: 0}
@@ -164,6 +204,10 @@ MonoBehaviour:
     price: 90
     mount: 0
     footprintCells: {x: 1, y: 1}
+    guideFrontYaw: 0
+    guideAccessSides: 1
+    roomUse: 0
+    roomUseWeight: 1
     doorway:
       m_Center: {x: 0, y: 0, z: 0}
       m_Extent: {x: 0, y: 0, z: 0}
@@ -178,6 +222,10 @@ MonoBehaviour:
     price: 120
     mount: 0
     footprintCells: {x: 1, y: 1}
+    guideFrontYaw: 0
+    guideAccessSides: 1
+    roomUse: 0
+    roomUseWeight: 1
     doorway:
       m_Center: {x: 0, y: 0, z: 0}
       m_Extent: {x: 0, y: 0, z: 0}
@@ -192,6 +240,10 @@ MonoBehaviour:
     price: 200
     mount: 0
     footprintCells: {x: 1, y: 1}
+    guideFrontYaw: 0
+    guideAccessSides: 1
+    roomUse: 0
+    roomUseWeight: 1
     doorway:
       m_Center: {x: 1.9999999, y: 2.4, z: 0}
       m_Extent: {x: 1.1999999, y: 2.4, z: 0.25}
@@ -206,6 +258,10 @@ MonoBehaviour:
     price: 50
     mount: 0
     footprintCells: {x: 1, y: 1}
+    guideFrontYaw: 0
+    guideAccessSides: 1
+    roomUse: 0
+    roomUseWeight: 1
     doorway:
       m_Center: {x: 0, y: 0, z: 0}
       m_Extent: {x: 0, y: 0, z: 0}
@@ -220,6 +276,10 @@ MonoBehaviour:
     price: 100
     mount: 0
     footprintCells: {x: 1, y: 1}
+    guideFrontYaw: 0
+    guideAccessSides: 1
+    roomUse: 0
+    roomUseWeight: 1
     doorway:
       m_Center: {x: 0, y: 0, z: 0}
       m_Extent: {x: 0, y: 0, z: 0}
@@ -234,7 +294,10 @@ MonoBehaviour:
     price: 180
     mount: 0
     footprintCells: {x: 2, y: 1}
+    guideFrontYaw: 0
     guideAccessSides: 3
+    roomUse: 2
+    roomUseWeight: 4
     doorway:
       m_Center: {x: 0, y: 0, z: 0}
       m_Extent: {x: 0, y: 0, z: 0}
@@ -249,7 +312,10 @@ MonoBehaviour:
     price: 130
     mount: 0
     footprintCells: {x: 2, y: 1}
+    guideFrontYaw: 0
     guideAccessSides: 3
+    roomUse: 32
+    roomUseWeight: 2
     doorway:
       m_Center: {x: 0, y: 0, z: 0}
       m_Extent: {x: 0, y: 0, z: 0}
@@ -264,6 +330,10 @@ MonoBehaviour:
     price: 35
     mount: 0
     footprintCells: {x: 1, y: 1}
+    guideFrontYaw: 0
+    guideAccessSides: 1
+    roomUse: 0
+    roomUseWeight: 1
     doorway:
       m_Center: {x: 0, y: 0, z: 0}
       m_Extent: {x: 0, y: 0, z: 0}
@@ -278,6 +348,10 @@ MonoBehaviour:
     price: 140
     mount: 0
     footprintCells: {x: 2, y: 1}
+    guideFrontYaw: 0
+    guideAccessSides: 1
+    roomUse: 32
+    roomUseWeight: 4
     doorway:
       m_Center: {x: 0, y: 0, z: 0}
       m_Extent: {x: 0, y: 0, z: 0}
@@ -292,6 +366,10 @@ MonoBehaviour:
     price: 110
     mount: 0
     footprintCells: {x: 2, y: 1}
+    guideFrontYaw: 0
+    guideAccessSides: 1
+    roomUse: 32
+    roomUseWeight: 1
     doorway:
       m_Center: {x: 0, y: 0, z: 0}
       m_Extent: {x: 0, y: 0, z: 0}
@@ -306,6 +384,10 @@ MonoBehaviour:
     price: 45
     mount: 0
     footprintCells: {x: 1, y: 1}
+    guideFrontYaw: 0
+    guideAccessSides: 1
+    roomUse: 0
+    roomUseWeight: 1
     doorway:
       m_Center: {x: 0, y: 0, z: 0}
       m_Extent: {x: 0, y: 0, z: 0}
@@ -320,6 +402,10 @@ MonoBehaviour:
     price: 160
     mount: 0
     footprintCells: {x: 1, y: 1}
+    guideFrontYaw: 0
+    guideAccessSides: 1
+    roomUse: 16
+    roomUseWeight: 2
     doorway:
       m_Center: {x: 0, y: 0, z: 0}
       m_Extent: {x: 0, y: 0, z: 0}
@@ -334,6 +420,10 @@ MonoBehaviour:
     price: 30
     mount: 2
     footprintCells: {x: 1, y: 1}
+    guideFrontYaw: 0
+    guideAccessSides: 1
+    roomUse: 0
+    roomUseWeight: 1
     doorway:
       m_Center: {x: 0, y: 0, z: 0}
       m_Extent: {x: 0, y: 0, z: 0}
@@ -348,6 +438,10 @@ MonoBehaviour:
     price: 30
     mount: 2
     footprintCells: {x: 1, y: 1}
+    guideFrontYaw: 0
+    guideAccessSides: 1
+    roomUse: 0
+    roomUseWeight: 1
     doorway:
       m_Center: {x: 0, y: 0, z: 0}
       m_Extent: {x: 0, y: 0, z: 0}
@@ -362,6 +456,10 @@ MonoBehaviour:
     price: 220
     mount: 0
     footprintCells: {x: 2, y: 1}
+    guideFrontYaw: 0
+    guideAccessSides: 1
+    roomUse: 4
+    roomUseWeight: 4
     doorway:
       m_Center: {x: 0, y: 0, z: 0}
       m_Extent: {x: 0, y: 0, z: 0}
@@ -376,7 +474,10 @@ MonoBehaviour:
     price: 90
     mount: 0
     footprintCells: {x: 2, y: 1}
+    guideFrontYaw: 0
     guideAccessSides: 3
+    roomUse: 8
+    roomUseWeight: 4
     doorway:
       m_Center: {x: 0, y: 0, z: 0}
       m_Extent: {x: 0, y: 0, z: 0}
@@ -391,6 +492,10 @@ MonoBehaviour:
     price: 100
     mount: 0
     footprintCells: {x: 1, y: 1}
+    guideFrontYaw: 0
+    guideAccessSides: 1
+    roomUse: 1
+    roomUseWeight: 4
     doorway:
       m_Center: {x: 0, y: 0, z: 0}
       m_Extent: {x: 0, y: 0, z: 0}
@@ -405,6 +510,10 @@ MonoBehaviour:
     price: 150
     mount: 0
     footprintCells: {x: 1, y: 1}
+    guideFrontYaw: 0
+    guideAccessSides: 1
+    roomUse: 0
+    roomUseWeight: 1
     doorway:
       m_Center: {x: 0, y: 0, z: 0}
       m_Extent: {x: 0, y: 0, z: 0}
@@ -419,6 +528,10 @@ MonoBehaviour:
     price: 150
     mount: 0
     footprintCells: {x: 1, y: 1}
+    guideFrontYaw: 0
+    guideAccessSides: 1
+    roomUse: 0
+    roomUseWeight: 1
     doorway:
       m_Center: {x: 0, y: 0, z: 0}
       m_Extent: {x: 0, y: 0, z: 0}
@@ -433,6 +546,10 @@ MonoBehaviour:
     price: 150
     mount: 0
     footprintCells: {x: 1, y: 1}
+    guideFrontYaw: 0
+    guideAccessSides: 1
+    roomUse: 0
+    roomUseWeight: 1
     doorway:
       m_Center: {x: 0, y: 0, z: 0}
       m_Extent: {x: 0, y: 0, z: 0}
@@ -447,6 +564,10 @@ MonoBehaviour:
     price: 70
     mount: 0
     footprintCells: {x: 1, y: 1}
+    guideFrontYaw: 0
+    guideAccessSides: 1
+    roomUse: 0
+    roomUseWeight: 1
     doorway:
       m_Center: {x: 0, y: 0, z: 0}
       m_Extent: {x: 0, y: 0, z: 0}
@@ -461,6 +582,10 @@ MonoBehaviour:
     price: 50
     mount: 0
     footprintCells: {x: 1, y: 1}
+    guideFrontYaw: 0
+    guideAccessSides: 1
+    roomUse: 0
+    roomUseWeight: 1
     doorway:
       m_Center: {x: 0, y: 0, z: 0}
       m_Extent: {x: 0, y: 0, z: 0}
@@ -475,6 +600,10 @@ MonoBehaviour:
     price: 90
     mount: 0
     footprintCells: {x: 1, y: 1}
+    guideFrontYaw: 0
+    guideAccessSides: 1
+    roomUse: 0
+    roomUseWeight: 1
     doorway:
       m_Center: {x: 0, y: 0, z: 0}
       m_Extent: {x: 0, y: 0, z: 0}
@@ -489,6 +618,10 @@ MonoBehaviour:
     price: 200
     mount: 0
     footprintCells: {x: 1, y: 1}
+    guideFrontYaw: 0
+    guideAccessSides: 1
+    roomUse: 0
+    roomUseWeight: 1
     doorway:
       m_Center: {x: 0, y: 0, z: 0}
       m_Extent: {x: 0, y: 0, z: 0}
@@ -503,6 +636,10 @@ MonoBehaviour:
     price: 200
     mount: 0
     footprintCells: {x: 1, y: 1}
+    guideFrontYaw: 0
+    guideAccessSides: 1
+    roomUse: 0
+    roomUseWeight: 1
     doorway:
       m_Center: {x: 0, y: 0, z: 0}
       m_Extent: {x: 0, y: 0, z: 0}
@@ -517,6 +654,10 @@ MonoBehaviour:
     price: 120
     mount: 0
     footprintCells: {x: 1, y: 1}
+    guideFrontYaw: 0
+    guideAccessSides: 1
+    roomUse: 0
+    roomUseWeight: 1
     doorway:
       m_Center: {x: 0, y: 0, z: 0}
       m_Extent: {x: 0, y: 0, z: 0}
@@ -531,6 +672,10 @@ MonoBehaviour:
     price: 50
     mount: 0
     footprintCells: {x: 1, y: 1}
+    guideFrontYaw: 0
+    guideAccessSides: 1
+    roomUse: 0
+    roomUseWeight: 1
     doorway:
       m_Center: {x: 0, y: 0, z: 0}
       m_Extent: {x: 0, y: 0, z: 0}
@@ -545,6 +690,10 @@ MonoBehaviour:
     price: 200
     mount: 0
     footprintCells: {x: 1, y: 1}
+    guideFrontYaw: 0
+    guideAccessSides: 1
+    roomUse: 0
+    roomUseWeight: 1
     doorway:
       m_Center: {x: 1.9999999, y: 2.4, z: 0}
       m_Extent: {x: 1.1999999, y: 2.4, z: 0.25}
@@ -559,6 +708,10 @@ MonoBehaviour:
     price: 100
     mount: 0
     footprintCells: {x: 1, y: 1}
+    guideFrontYaw: 0
+    guideAccessSides: 1
+    roomUse: 0
+    roomUseWeight: 1
     doorway:
       m_Center: {x: 0, y: 0, z: 0}
       m_Extent: {x: 0, y: 0, z: 0}
@@ -573,6 +726,10 @@ MonoBehaviour:
     price: 20
     mount: 0
     footprintCells: {x: 1, y: 1}
+    guideFrontYaw: 0
+    guideAccessSides: 1
+    roomUse: 0
+    roomUseWeight: 1
     doorway:
       m_Center: {x: 0, y: 0, z: 0}
       m_Extent: {x: 0, y: 0, z: 0}
@@ -587,6 +744,10 @@ MonoBehaviour:
     price: 80
     mount: 0
     footprintCells: {x: 1, y: 1}
+    guideFrontYaw: 0
+    guideAccessSides: 1
+    roomUse: 0
+    roomUseWeight: 1
     doorway:
       m_Center: {x: 0, y: 0, z: 0}
       m_Extent: {x: 0, y: 0, z: 0}
@@ -601,6 +762,10 @@ MonoBehaviour:
     price: 60
     mount: 1
     footprintCells: {x: 1, y: 1}
+    guideFrontYaw: 0
+    guideAccessSides: 1
+    roomUse: 0
+    roomUseWeight: 1
     doorway:
       m_Center: {x: 0, y: 0, z: 0}
       m_Extent: {x: 0, y: 0, z: 0}
@@ -615,6 +780,82 @@ MonoBehaviour:
     price: 500
     mount: 0
     footprintCells: {x: 1, y: 1}
+    guideFrontYaw: 0
+    guideAccessSides: 1
+    roomUse: 0
+    roomUseWeight: 1
+    doorway:
+      m_Center: {x: 0, y: 0, z: 0}
+      m_Extent: {x: 0, y: 0, z: 0}
+  - id: 9cf6061a5b9129649a1b492ec9cc4904
+    title: Main_Door_Housing
+    category: 0
+    prefab: {fileID: 3009681109568810738, guid: 9cf6061a5b9129649a1b492ec9cc4904, type: 3}
+    bounds:
+      m_Center: {x: 1.9999999, y: 2.403806, z: 0.00000017881393}
+      m_Extent: {x: 1.1999999, y: 2.3999999, z: 0.3}
+    hiddenInMenu: 0
+    price: 60
+    mount: 1
+    footprintCells: {x: 1, y: 1}
+    guideFrontYaw: 0
+    guideAccessSides: 1
+    roomUse: 0
+    roomUseWeight: 1
+    doorway:
+      m_Center: {x: 0, y: 0, z: 0}
+      m_Extent: {x: 0, y: 0, z: 0}
+  - id: fc3495bfa0881a64ebb1f26853b06b2b
+    title: Main_Door_Commercial
+    category: 0
+    prefab: {fileID: 848628526007535835, guid: fc3495bfa0881a64ebb1f26853b06b2b, type: 3}
+    bounds:
+      m_Center: {x: 1.9999999, y: 2.403806, z: 0.00000017881393}
+      m_Extent: {x: 1.1999999, y: 2.3999999, z: 0.3}
+    hiddenInMenu: 0
+    price: 60
+    mount: 1
+    footprintCells: {x: 1, y: 1}
+    guideFrontYaw: 0
+    guideAccessSides: 1
+    roomUse: 0
+    roomUseWeight: 1
+    doorway:
+      m_Center: {x: 0, y: 0, z: 0}
+      m_Extent: {x: 0, y: 0, z: 0}
+  - id: 79f5a19a3071f71468866210575f7410
+    title: Sink
+    category: 1
+    prefab: {fileID: 577265865066070222, guid: 79f5a19a3071f71468866210575f7410, type: 3}
+    bounds:
+      m_Center: {x: 1.9999999, y: 1.6097664, z: 1.4018492}
+      m_Extent: {x: 1.7524835, y: 1.2397665, z: 1.1543332}
+    hiddenInMenu: 0
+    price: 150
+    mount: 0
+    footprintCells: {x: 1, y: 1}
+    guideFrontYaw: 0
+    guideAccessSides: 1
+    roomUse: 1
+    roomUseWeight: 1
+    doorway:
+      m_Center: {x: 0, y: 0, z: 0}
+      m_Extent: {x: 0, y: 0, z: 0}
+  - id: 1ae48a29825a5f84485307b745b0bbdf
+    title: Bathtub
+    category: 1
+    prefab: {fileID: 7346159983940500464, guid: 1ae48a29825a5f84485307b745b0bbdf, type: 3}
+    bounds:
+      m_Center: {x: 4.0049095, y: 0.8727748, z: 1.9999994}
+      m_Extent: {x: 3.6999998, y: 0.88166386, z: 1.7000002}
+    hiddenInMenu: 0
+    price: 300
+    mount: 0
+    footprintCells: {x: 2, y: 1}
+    guideFrontYaw: 0
+    guideAccessSides: 1
+    roomUse: 1
+    roomUseWeight: 1
     doorway:
       m_Center: {x: 0, y: 0, z: 0}
       m_Extent: {x: 0, y: 0, z: 0}

@@ -295,6 +295,10 @@ PrefabInstance:
       value: FixedVisual
       objectReference: {fileID: 0}
     - target: {fileID: 2005229715816757442, guid: 5e6a46e53c16e314db609d28e4d55233, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 80dc5632a0ab9254185702d717eb002f, type: 2}
+    - target: {fileID: 2005229715816757442, guid: 5e6a46e53c16e314db609d28e4d55233, type: 3}
       propertyPath: 'm_Materials.Array.data[1]'
       value: 
       objectReference: {fileID: 2100000, guid: c20bc2edbd93de84cadf81cba5a8bc43, type: 2}

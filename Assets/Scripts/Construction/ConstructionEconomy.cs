@@ -19,7 +19,9 @@ namespace JuegoCriminal.Construction
         // A wall drag is one transaction. Previews never mutate the world or balance.
         public static bool BuildWalls(BuildCatalog catalog,System.Collections.Generic.IReadOnlyList<BuildRecord> records,BuildPlot plot,EconomyService money)
         {
+            if(JuegoCriminal.Networking.SteamCoopSession.IsGuest)return JuegoCriminal.Networking.CoopWorldCommands.Send(new(){operation="walls",plot=plot.propertyId,records=records.ToArray()});
             if(records.Count==0 || !Owns(plot,money))return false;
+            if(records.Any(r=>!ConstructionPermissions.CanEdit(plot,r,money.GetComponent<PropertyService>())))return false;
             var joined=WallReconfiguration.Stroke(catalog,plot,records);
             if(joined!=null)return WallReconfiguration.Apply(joined,catalog,money,out _);
             long total=0;
@@ -62,8 +64,10 @@ namespace JuegoCriminal.Construction
 
         public static PlacedBuildObject Build(BuildCatalog catalog, BuildRecord record, BuildPlot plot, EconomyService money)
         {
+            if(JuegoCriminal.Networking.SteamCoopSession.IsGuest){JuegoCriminal.Networking.CoopWorldCommands.Send(new(){operation="build",plot=plot.propertyId,records=new[]{record}});return null;}
             var entry=catalog.Find(record.definitionId);
             if(entry==null || !Owns(plot,money) || record.propertyId!=plot.propertyId)return null;
+            if(!ConstructionPermissions.CanEdit(plot,record,money.GetComponent<PropertyService>()))return null;
             if(!BuildPlacement.FitsPlot(entry,plot,record.position,record.rotation))return null;
             if(StairConstruction.IsStairs(entry))return StairConstruction.Build(catalog,plot,record,money);
             if(entry.prefab.GetComponent<WallTopology>())
@@ -76,6 +80,7 @@ namespace JuegoCriminal.Construction
                 }
                 if(!BuildPlacement.IsValid(entry,plot,record.position,record.rotation,record.cellCenter))return null;
             }
+            else if(!BuildPlacement.IsValid(entry,plot,record.position,record.rotation,record.cellCenter))return null;
             int cost=catalog.Cost(entry);
             if(!money.TrySpend(cost))return null;
             var placed=ConstructionPersistence.Spawn(catalog,record,true,plot.gameObject.scene);
@@ -85,9 +90,16 @@ namespace JuegoCriminal.Construction
 
         public static bool Sell(BuildCatalog catalog, PlacedBuildObject item, EconomyService money)
         {
+            if(JuegoCriminal.Networking.SteamCoopSession.IsGuest)return item&&JuegoCriminal.Networking.CoopWorldCommands.Send(new(){operation="sell",plot=item.propertyId,target=item.persistentId});
             if(!item || item.deleted || (item.ProtectedFloor && !FloorEditing.CanRemove(item)) || !Owns(item.GetComponentInParent<BuildPlot>(),money))return false;
             var entry=catalog.Find(item.definitionId);
             if(entry==null)return false;
+            if(!ConstructionPermissions.CanEdit(item,money.GetComponent<PropertyService>()))return false;
+            if(item.GetComponent<WallTopology>())
+            {
+                var plan=new WallChangePlan{plot=item.GetComponentInParent<BuildPlot>()};plan.removed.Add(item);
+                return WallReconfiguration.Apply(plan,catalog,money,out _);
+            }
             // Mark deleted first: a second click can never pay twice.
             item.Demolish();
             money.AddMoney(catalog.Cost(entry));
@@ -96,9 +108,13 @@ namespace JuegoCriminal.Construction
 
         public static bool Replace(BuildCatalog catalog, PlacedBuildObject item, BuildEntry next, EconomyService money)
         {
+            if(JuegoCriminal.Networking.SteamCoopSession.IsGuest)return item&&next!=null&&JuegoCriminal.Networking.CoopWorldCommands.Send(new(){operation="replace",plot=item.propertyId,target=item.persistentId,definition=next.id});
             if(!item || item.deleted || item.ProtectedFloor || next==null || !Owns(item.GetComponentInParent<BuildPlot>(),money))return false;
             var old=catalog.Find(item.definitionId);
             if(old==null)return false;
+            if(!ConstructionPermissions.CanEdit(item,money.GetComponent<PropertyService>()))return false;
+            var proposed=item.Capture();proposed.definitionId=next.id;
+            if(!ConstructionPermissions.CanEdit(item.GetComponentInParent<BuildPlot>(),proposed,money.GetComponent<PropertyService>()))return false;
             int difference=catalog.Cost(next)-catalog.Cost(old);
             if(difference>0 && !money.TrySpend(difference))return false;
             var record=item.Capture();record.definitionId=next.id;

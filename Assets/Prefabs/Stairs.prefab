@@ -278,6 +278,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 19e092ca651a41b45b9b6346e6db9fad, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 89529f591e7e1004fab4d8d922f2ad88, type: 2}
+    - target: {fileID: -7511558181221131132, guid: 19e092ca651a41b45b9b6346e6db9fad, type: 3}
+      propertyPath: 'm_Materials.Array.data[1]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 10fa8620d618db14b9ed77c81f5b776d, type: 2}
     - target: {fileID: 919132149155446097, guid: 19e092ca651a41b45b9b6346e6db9fad, type: 3}
       propertyPath: m_Name
       value: Stairs_up
@@ -653,6 +661,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 19e092ca651a41b45b9b6346e6db9fad, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 89529f591e7e1004fab4d8d922f2ad88, type: 2}
+    - target: {fileID: -7511558181221131132, guid: 19e092ca651a41b45b9b6346e6db9fad, type: 3}
+      propertyPath: 'm_Materials.Array.data[1]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 10fa8620d618db14b9ed77c81f5b776d, type: 2}
     - target: {fileID: 919132149155446097, guid: 19e092ca651a41b45b9b6346e6db9fad, type: 3}
       propertyPath: m_Name
       value: Stairs

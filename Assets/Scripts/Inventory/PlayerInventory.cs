@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using JuegoCriminal.Core;
 using JuegoCriminal.Services;
+using JuegoCriminal.Networking;
 using UnityEngine;
 
 namespace JuegoCriminal.Inventory
@@ -18,6 +19,8 @@ namespace JuegoCriminal.Inventory
         private readonly List<InventoryPlacement> _placements = new();
         private readonly Dictionary<string, InventoryItemDefinition> _sessionDefinitions = new();
         private SaveService _save;
+        private string _networkState;
+        private string PlayerId => JuegoCriminal.Player.PlayerContext.For(this)?.PlayerId;
 
         public InventoryGrid Grid { get; private set; }
         public int Capacity => CalculateCapacity();
@@ -37,6 +40,7 @@ namespace JuegoCriminal.Inventory
 
         public bool TryAdd(InventoryItemDefinition item)
         {
+            if (SteamCoopSession.IsGuest) return false; // Pickups must be granted by the host.
             if (item == null) return false;
             _sessionDefinitions[item.Id] = item;
             if (!Grid.TryAdd(item, out _)) return false;
@@ -46,6 +50,7 @@ namespace JuegoCriminal.Inventory
 
         public bool TryMove(string instanceId, int x, int y, int rotated)
         {
+            if (SteamCoopSession.IsGuest) return CoopInventoryCommands.Send(this, new CoopInventoryCommand { operation="move", item=instanceId, x=x, y=y, rotation=rotated });
             if (!Grid.TryMove(instanceId, x, y, rotated)) return false;
             CommitChange();
             return true;
@@ -53,6 +58,7 @@ namespace JuegoCriminal.Inventory
 
         public bool Remove(string instanceId)
         {
+            if (SteamCoopSession.IsGuest) return CoopInventoryCommands.Send(this, new CoopInventoryCommand { operation="remove", item=instanceId });
             if (!Grid.Remove(instanceId)) return false;
             CommitChange();
             return true;
@@ -61,6 +67,7 @@ namespace JuegoCriminal.Inventory
         public bool TryEquip(InventoryItemDefinition item)
         {
             if (item == null || item.EquipmentSlot == EquipmentSlot.None) return false;
+            if (SteamCoopSession.IsGuest) return CoopInventoryCommands.Send(this, new CoopInventoryCommand { operation="equip", item=item.Id });
             var equipped = new List<InventoryItemDefinition>(equippedItems ?? Array.Empty<InventoryItemDefinition>());
             int existingIndex = equipped.FindIndex(e => e != null && e.EquipmentSlot == item.EquipmentSlot);
             if (existingIndex >= 0) equipped[existingIndex] = item; else equipped.Add(item);
@@ -74,6 +81,7 @@ namespace JuegoCriminal.Inventory
 
         public bool TryUnequip(EquipmentSlot slot)
         {
+            if (SteamCoopSession.IsGuest) return CoopInventoryCommands.Send(this, new CoopInventoryCommand { operation="unequip", slot=(int)slot });
             var equipped = new List<InventoryItemDefinition>(equippedItems ?? Array.Empty<InventoryItemDefinition>());
             if (equipped.RemoveAll(e => e != null && e.EquipmentSlot == slot) == 0) return false;
             int proposedCapacity = CalculateCapacity(equipped);
@@ -104,9 +112,29 @@ namespace JuegoCriminal.Inventory
             return Mathf.Clamp(result, 0, InventoryGrid.MaxCapacity);
         }
 
-        private void LoadFromSave()
+        public void SyncFromNetwork()
         {
-            IReadOnlyList<string> equippedIds = _save?.GetEquippedItemIds();
+            if (!_save || _save.Current == null) return;
+            var data = _save.GetPlayerData(PlayerId);
+            string signature = JsonUtility.ToJson(new InventoryNetworkState { items=data.inventoryItems, equipped=data.equippedItemIds, columns=data.inventoryColumns });
+            if (signature == _networkState) return;
+            _networkState = signature;
+            LoadFromSave(true);
+            Changed?.Invoke();
+        }
+
+        [Serializable] private sealed class InventoryNetworkState
+        {
+            public InventoryPlacement[] items;
+            public string[] equipped;
+            public int columns;
+        }
+
+        private void LoadFromSave(bool network = false)
+        {
+            network |= SteamCoopSession.IsGuest;
+            IReadOnlyList<string> equippedIds = _save?.GetEquippedItemIds(PlayerId);
+            if (network) equippedItems = Array.Empty<InventoryItemDefinition>();
             if (equippedIds != null && equippedIds.Count > 0)
             {
                 var loadedEquipment = new List<InventoryItemDefinition>();
@@ -119,7 +147,7 @@ namespace JuegoCriminal.Inventory
             }
 
             _placements.Clear();
-            IReadOnlyList<InventoryPlacement> saved = _save?.GetInventoryPlacements();
+            IReadOnlyList<InventoryPlacement> saved = _save?.GetInventoryPlacements(PlayerId);
             if (saved != null)
                 for (int i = 0; i < saved.Count; i++)
                 {
@@ -130,9 +158,10 @@ namespace JuegoCriminal.Inventory
                         itemId = p.itemId, x = p.x, y = p.y, rotated = p.rotated, rotation = p.Rotation
                     });
                 }
-            int savedColumns = _save?.Current != null ? _save.Current.inventoryColumns : columns;
+            int savedColumns = _save?.GetPlayerData(PlayerId)?.inventoryColumns ?? columns;
             if (savedColumns <= 0) savedColumns = InventoryGrid.Width;
             Grid = new InventoryGrid(Capacity, _placements, Resolve, savedColumns);
+            if (network) return; // Do not repack or write authoritative snapshots back into the save.
             if (Grid.TrySetColumns(columns))
                 CommitChange();
             else
@@ -141,13 +170,13 @@ namespace JuegoCriminal.Inventory
 
         private void CommitChange()
         {
-            _save?.UpdateInventoryPlacements(Grid.Placements);
-            if (_save?.Current != null) _save.Current.inventoryColumns = Grid.Columns;
+            _save?.UpdateInventoryPlacements(Grid.Placements, PlayerId);
+            if (_save?.Current != null) _save.GetPlayerData(PlayerId).inventoryColumns = Grid.Columns;
             var equippedIds = new List<string>();
             if (equippedItems != null)
                 for (int i = 0; i < equippedItems.Length; i++)
                     if (equippedItems[i] != null) equippedIds.Add(equippedItems[i].Id);
-            _save?.UpdateEquippedItemIds(equippedIds);
+            _save?.UpdateEquippedItemIds(equippedIds, PlayerId);
             Changed?.Invoke();
         }
     }

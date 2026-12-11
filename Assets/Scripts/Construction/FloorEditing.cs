@@ -7,7 +7,7 @@ namespace JuegoCriminal.Construction
     public static class FloorEditing
     {
         public static bool IsFloor(BuildEntry entry)=>entry?.prefab && entry.prefab.GetComponent<BuildFloorCoverage>();
-        public static string RemovalWarning=>T("Foundation floors cannot be removed","El suelo de los cimientos no se puede quitar");
+        public static string RemovalWarning=>T("Foundation or stair access: remove the staircase first","Cimientos o acceso de escalera: vende primero la escalera");
         static float Top(PlacedBuildObject item,BuildPlot plot)
         {
             var patch=item.GetComponent<RoomFloorPatch>();
@@ -20,7 +20,7 @@ namespace JuegoCriminal.Construction
             if(!item || item.deleted)return false;if(!item.ProtectedFloor)return true;
             var plot=item.GetComponentInParent<BuildPlot>();if(!plot)return false;
             float height=Top(item,plot);
-            return !float.IsNaN(height) && Mathf.Abs(height-plot.foundationHeight)>.06f;
+            return !float.IsNaN(height) && Mathf.Abs(height-plot.foundationHeight)>.06f && !StairConstruction.SupportsAccess(item);
         }
         // Only saved data is needed to preserve intentional holes.
         public static RoomGeometry.Region WithRemovedFloors(RoomGeometry.Region source,BuildPlot plot,float height)
@@ -28,11 +28,12 @@ namespace JuegoCriminal.Construction
             if(!plot.catalog || Mathf.Abs(height-plot.foundationHeight)<.06f)return source;
             foreach(var record in BuildDeletionLedger.Deleted(plot))
             {
+                if(record.allowAutomaticRebuild)continue;
                 var entry=plot.catalog.Find(record.definitionId);if(!IsFloor(entry))continue;
                 var matrix=plot.Grid.worldToLocalMatrix*Matrix4x4.TRS(record.position,record.rotation,record.scale);
-                if(record.floorTriangles!=null && record.floorTriangles.Length>=3)
+                if(record.hasFloorPatch || record.floorTriangles!=null && record.floorTriangles.Length>=3)
                 {
-                    for(int i=0;i+2<record.floorTriangles.Length;i+=3)
+                    for(int i=0;record.floorTriangles!=null && i+2<record.floorTriangles.Length;i+=3)
                     {
                         if(Mathf.Abs(matrix.MultiplyPoint3x4(record.floorTriangles[i]).y-height)>.06f)continue;
                         var polygon=new[]{record.floorTriangles[i],record.floorTriangles[i+1],record.floorTriangles[i+2]}.Select(p=>matrix.MultiplyPoint3x4(p)).Select(p=>RoomGeometry.Snap(new Vector2(p.x,p.z))).ToList();
@@ -58,10 +59,8 @@ namespace JuegoCriminal.Construction
                 .Select(p=>plot.Grid.InverseTransformPoint(position+rotation*p)).ToArray();
             var polygon=corners.Select(p=>new Vector2(p.x,p.z)).ToList();if(RoomGeometry.SignedArea(polygon)<0)polygon.Reverse();
             var region=new RoomGeometry.Region{outline=polygon,min=new Vector2(polygon.Min(p=>p.x),polygon.Min(p=>p.y)),max=new Vector2(polygon.Max(p=>p.x),polygon.Max(p=>p.y))};
-            foreach(var item in plot.GetComponentsInChildren<PlacedBuildObject>())
-                if(!item.deleted && StairConstruction.Passage(plot.catalog,plot,item.Capture(),out var hole,out float height) && Mathf.Abs(height-corners[0].y)<.06f &&
-                    RoomGeometry.AreaInRectangle(region,hole.min,hole.max)>.00001f)return false;
-            return true;
+            var allowed=StairConstruction.WithPassages(region,plot,corners[0].y,false);
+            return RoomGeometry.Missing(allowed,System.Array.Empty<System.Collections.Generic.List<Vector2>>()).Sum(p=>Mathf.Abs(RoomGeometry.SignedArea(p)))>=region.Area-.00001f;
         }
     }
 }

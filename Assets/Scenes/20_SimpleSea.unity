@@ -155,7 +155,9 @@ MonoBehaviour:
   moon: {fileID: 2100616071}
   clockText: {fileID: 1145289624}
   sunIntensity: 1.15
-  moonIntensity: 0.16
+  moonIntensity: 0.025
+  dayAmbientFill: 0.35
+  nightAmbientFill: 0.12
 --- !u!4 &4837179
 Transform:
   m_ObjectHideFlags: 0

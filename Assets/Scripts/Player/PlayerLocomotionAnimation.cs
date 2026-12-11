@@ -87,6 +87,7 @@ namespace JuegoCriminal.Player
             movement.enabled && Time.timeScale > 0 && Cursor.lockState == CursorLockMode.Locked;
         private void Update()
         {
+            if (!PlayerContext.AcceptsLocalInput(this)) return;
             if (!CanUpdate)
             {
                 // Freeze action time and animation together while menus capture input.

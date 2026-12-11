@@ -54,6 +54,36 @@ public static class RoomConstructionValidation
         Check(RoomGeometry.Missing(big,tiles).Count==0,"Large tiled floor with internal room has no numerical gaps");
     }
     static void Bind(Component target,SaveService save)=>target.GetType().GetField("_save",BindingFlags.NonPublic|BindingFlags.Instance).SetValue(target,save);
+    public static void FoundationCoverage()
+    {
+        report.Clear();
+        var scene=EditorSceneManager.OpenScene("Assets/Scenes/10_World_City.unity");
+        var parcel=scene.GetRootGameObjects().SelectMany(g=>g.GetComponentsInChildren<BuildPlot>()).Single(p=>p.propertyId==1);
+        int before=parcel.GetComponentsInChildren<PlacedBuildObject>().Length;
+        var manager=parcel.GetComponent<RoomConstruction>();manager.Rebuild();
+        Check(manager.rooms.Count>0 && manager.rooms.All(r=>r.floorComplete && r.ceilingComplete),"Actual building recognises all floors and ceilings, including foundations and stair openings");
+        Check(before==parcel.GetComponentsInChildren<PlacedBuildObject>().Length,"Coverage repair does not add duplicate floor objects");
+        Debug.Log($"FOUNDATION_COVERAGE rooms={manager.rooms.Count} missingFloor={manager.rooms.Sum(r=>r.missingFloorArea)} missingRoof={manager.rooms.Sum(r=>r.missingCeilingArea)}");
+        EditorSceneManager.NewScene(NewSceneSetup.EmptyScene,NewSceneMode.Single);
+        var plot=new GameObject("Foundation fixture").AddComponent<BuildPlot>();plot.foundationHeight=3;
+        var go=new GameObject("Authored tile");go.transform.SetParent(plot.transform,false);go.transform.localPosition=new Vector3(10,3,-8);
+        go.transform.localRotation=Quaternion.Euler(0,90,0);
+        go.AddComponent<BuildFloorCoverage>();var box=go.GetComponent<BoxCollider>();box.center=new Vector3(2,0,2);box.size=new Vector3(4,.02f,4);
+        var marker=go.AddComponent<PlacedBuildObject>();var patch=go.AddComponent<RoomFloorPatch>();
+        patch.triangles=Array.Empty<Vector3>();patch.Rebuild();
+        Check(patch.triangles.Length==6 && Mathf.Abs(patch.PlanarPieces(plot.Grid).Sum(p=>RoomGeometry.SignedArea(p))-16)<.001f,"Empty protected foundation recovers the authored footprint at a nonzero storey datum");
+        Check(go.transform.localPosition==new Vector3(10,3,-8) && Mathf.Abs(patch.SurfacePoint.y-3.01f)<.001f,"Recovery preserves Blender origin, rotation and surface height");
+        Physics.SyncTransforms();
+        var center=go.transform.TransformPoint(box.center);
+        Check(Physics.Raycast(center+Vector3.up,Vector3.down,out var hit,2) && hit.collider.GetComponentInParent<RoomFloorPatch>()==patch,"Recovered foundation has a walkable collision surface");
+        go.transform.localPosition+=Vector3.up*7;patch.triangles=Array.Empty<Vector3>();patch.Rebuild();
+        Check(patch.triangles.Length==0 && !patch.PlanarPieces(plot.Grid).Any() && !box.enabled,"Empty upper floor remains an opening instead of restoring a whole tile");
+        go.transform.localPosition-=Vector3.up*7;marker.deleted=true;patch.Rebuild();
+        Check(patch.triangles.Length==0,"Deleted foundation records are not resurrected");
+        marker.deleted=false;patch.triangles=new[]{new Vector3(0,.01f,0),new Vector3(2,.01f,0),new Vector3(0,.01f,2)};patch.Rebuild();
+        Check(patch.triangles.Length==3,"Valid partial floor keeps its authored cutout");
+        Debug.Log("FOUNDATION_COVERAGE_OK");
+    }
     public static void Run()
     {
         Geometry();

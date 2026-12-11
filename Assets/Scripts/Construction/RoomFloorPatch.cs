@@ -38,6 +38,11 @@ namespace JuegoCriminal.Construction
                 valid.Add(a);valid.Add(area<0?c:b);valid.Add(area<0?b:c);
             }
             triangles=valid.ToArray();
+            // Legacy records can carry an empty patch on a protected foundation
+            // tile. Restore its authored collider footprint, not an invented grid
+            // rectangle. Empty upper-storey patches remain intentional holes.
+            if(triangles.Length==0 && TryRestoreFoundation(out var foundation))
+            {triangles=foundation;WallTopology.MarkDirty();}
             foreach(var renderer in GetComponentsInChildren<Renderer>(true))renderer.enabled=false;
             foreach(var collider in GetComponentsInChildren<Collider>(true))collider.enabled=false;
             if(triangles.Length==0)return;
@@ -49,6 +54,21 @@ namespace JuegoCriminal.Construction
             rendererNew.sharedMaterials=new[]{materials!=null && materials.Length>0?materials[0]:null,materials!=null && materials.Length>1?materials[1]:materials!=null && materials.Length>0?materials[0]:null};
             rendererNew.shadowCastingMode=ShadowCastingMode.TwoSided;
             visual.AddComponent<MeshCollider>().sharedMesh=mesh;
+        }
+        bool TryRestoreFoundation(out Vector3[] restored)
+        {
+            restored=null;
+            var plot=GetComponentInParent<BuildPlot>();
+            var item=GetComponent<PlacedBuildObject>();
+            var box=GetComponent<BoxCollider>();
+            if(!plot || !item || item.deleted || !GetComponent<BuildFloorCoverage>() || !box || box.isTrigger)return false;
+            var low=box.center-box.size*.5f;var high=box.center+box.size*.5f;
+            var a=new Vector3(low.x,high.y,low.z);var b=new Vector3(high.x,high.y,low.z);
+            var c=new Vector3(high.x,high.y,high.z);var d=new Vector3(low.x,high.y,high.z);
+            foreach(var point in new[]{a,b,c,d})
+                if(Mathf.Abs(plot.Grid.InverseTransformPoint(transform.TransformPoint(point)).y-plot.foundationHeight)>.06f)return false;
+            if(!RoomGeometry.HasTriangleSurface(new Vector2(a.x,a.z),new Vector2(b.x,b.z),new Vector2(c.x,c.z)))return false;
+            restored=new[]{a,b,c,a,c,d};return true;
         }
         internal static Mesh CreateMesh(Vector3[] triangles)
         {

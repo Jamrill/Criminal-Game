@@ -1,0 +1,11 @@
+Material,OldMetallic,OldSmoothness,Metallic,Smoothness,Purpose
+"Furniture/Metal_Grafito_Satinado",0.8,0.22,0,0.22,"Powder-coated graphite furniture/register housing, not bare metal"
+"cloth",0,0.5,0,0.08,"Dry woven upholstery and bedding"
+"Skin",0,0.5,0,0.25,"Dry stylized skin"
+"Pelo",0,0.5,0,0.28,"Hair with restrained sheen"
+"Leather",0,0.3,0,0.22,"Soft leather, not patent leather"
+"Furniture/Madera_Miel",0,0.18,0,0.12,"Low-sheen honey wood shelves and counter"
+"Wood",0,0.28,0,0.2,"Satin wooden door"
+"Plastic_2",0,0.42,0,0.3,"Satin molded plastic"
+"Metal_Container",0,0.35,0,0.22,"Painted container shell"
+"ATM/ATM_Shell",0,0.3,0,0.2,"Painted prototype ATM housing (kept consistent if reused)"

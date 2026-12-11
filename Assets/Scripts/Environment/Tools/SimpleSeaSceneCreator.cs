@@ -280,7 +280,8 @@ namespace JuegoCriminal.EditorTools
             Light moon = moonObject.GetComponent<Light>();
             moon.type = LightType.Directional;
             moon.color = new Color(0.38f, 0.48f, 0.78f);
-            moon.intensity = 0.16f;
+            moon.intensity = 0.025f;
+            moon.shadows = LightShadows.Hard;
             EnsureCelestialVisual(moon, "Moon Visual", MoonMaterialPath, new Color(0.72f, 0.82f, 1f), 10f);
             return moon;
         }

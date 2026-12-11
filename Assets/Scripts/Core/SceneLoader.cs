@@ -71,6 +71,9 @@ namespace JuegoCriminal.Core
         public void LoadScene(string sceneName)
         {
             if (IsLoading) return;
+            var save=GetComponent<SaveService>();
+            if(sceneName=="10_World_City"&&save&&save.Current?.gameMode=="Coop"&&!(JuegoCriminal.Networking.SteamCoopSession.Instance&&JuegoCriminal.Networking.SteamCoopSession.Instance.InWorld))
+            {JuegoCriminal.Networking.CoopMenuUI.Open(true);return;}
 
             Debug.Log("[SceneLoader] Loading: " + sceneName);
             StartCoroutine(LoadRoutine(sceneName));

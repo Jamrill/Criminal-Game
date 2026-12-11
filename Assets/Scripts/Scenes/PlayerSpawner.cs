@@ -26,14 +26,39 @@ namespace JuegoCriminal.Scenes
             int index,
             bool restoreLookRotation = false,
             float playerYaw = 0f,
-            float cameraPitch = 0f)
+            float cameraPitch = 0f,
+            string playerId = null)
         {
-            var go = Instantiate(playerPrefab, pos, rot);
+            // Bind identity before any inventory/UI Awake can read player data.
+            var staging = new GameObject("PlayerInitialization");
+            staging.SetActive(false);
+            var go = Instantiate(playerPrefab, pos, rot, staging.transform);
+            go.SetActive(false);
+            playerId = string.IsNullOrEmpty(playerId) ? SaveService.LegacyPlayerId(index) : playerId;
+            var save = Bootstrapper.Instance ? Bootstrapper.Instance.SaveService : FindAnyObjectByType<SaveService>();
+            bool local = playerId == (save ? save.LocalPlayerId : SaveService.HostPlayerId);
+            var context = go.GetComponent<JuegoCriminal.Player.PlayerContext>() ?? go.AddComponent<JuegoCriminal.Player.PlayerContext>();
+            context.Initialize(playerId, local, local ? Camera.main : null);
+            go.transform.SetParent(null, true);
+            Destroy(staging);
             go.name = $"Player_{index}";
             _players.Add(go);
 
-            if (index == 0)
+            if (local)
                 go.AddComponent<JuegoCriminal.Player.LocalPlayerMarker>();
+
+            if (!local)
+            {
+                foreach(var camera in go.GetComponentsInChildren<Camera>(true))camera.enabled=false;
+                foreach(var listener in go.GetComponentsInChildren<AudioListener>(true))listener.enabled=false;
+                if(go.TryGetComponent<JuegoCriminal.Player.PlayerLocomotionAnimation>(out var animation))animation.enabled=false;
+                foreach (var canvas in go.GetComponentsInChildren<Canvas>(true)) canvas.gameObject.SetActive(false);
+                if (go.TryGetComponent<JuegoCriminal.Player.ThirdPersonController>(out var movement)) movement.enabled = false;
+                if (go.TryGetComponent<JuegoCriminal.Player.InteractorRaycast>(out var interactor)) interactor.enabled = false;
+                if (go.TryGetComponent<JuegoCriminal.Inventory.InventoryMenuUI>(out var inventoryUI)) inventoryUI.enabled = false;
+                if (go.TryGetComponent<JuegoCriminal.Construction.ConstructionController>(out var construction)) construction.enabled = false;
+            }
+            go.SetActive(true);
 
             if (restoreLookRotation)
             {
@@ -79,14 +104,18 @@ namespace JuegoCriminal.Scenes
                         state.Index,
                         state.HasLookRotation,
                         state.Yaw,
-                        state.Pitch
+                        state.Pitch,
+                        state.PlayerId
                     );
                     spawnedCount++;
                 }
 
                 if (spawnedCount > 0)
                 {
-                    EnsureLocalPlayerMarker();
+                    var localSave = Bootstrapper.Instance ? Bootstrapper.Instance.SaveService : FindAnyObjectByType<SaveService>();
+                    string localId = localSave ? localSave.LocalPlayerId : SaveService.HostPlayerId;
+                    if (!_players.Exists(p => p.GetComponent<JuegoCriminal.Player.PlayerContext>().IsLocal))
+                        SpawnOne(ctx, ctx.playerSpawn.position, ctx.playerSpawn.rotation, 0, playerId: localId);
                     Debug.Log("[PlayerSpawner] Spawned from save. Count: " + spawnedCount);
                     return;
                 }
@@ -95,17 +124,11 @@ namespace JuegoCriminal.Scenes
             }
 
             // Fallback: spawnear 1 en playerSpawn
-            SpawnOne(ctx, ctx.playerSpawn.position, ctx.playerSpawn.rotation, 0);
+            var currentSave = Bootstrapper.Instance ? Bootstrapper.Instance.SaveService : FindAnyObjectByType<SaveService>();
+            SpawnOne(ctx, ctx.playerSpawn.position, ctx.playerSpawn.rotation, 0,
+                playerId: currentSave ? currentSave.LocalPlayerId : SaveService.HostPlayerId);
             Debug.Log("[PlayerSpawner] Spawned default player at playerSpawn.");
         }
 
-        private void EnsureLocalPlayerMarker()
-        {
-            if (_players.Count == 0 || _players[0] == null)
-                return;
-
-            if (_players[0].GetComponent<JuegoCriminal.Player.LocalPlayerMarker>() == null)
-                _players[0].AddComponent<JuegoCriminal.Player.LocalPlayerMarker>();
-        }
     }
 }

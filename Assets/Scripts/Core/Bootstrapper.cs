@@ -47,6 +47,14 @@ namespace JuegoCriminal.Core
             // El flujo real lo gestiona la GameStateMachine.
         }
 
+        private void OnEnable()
+        {
+            // Rebind non-serialized service references after an editor script reload.
+            if (Instance != null && Instance != this) return;
+            Instance = this;
+            CacheServices();
+        }
+
         private void Start()
         {
             if (Instance != this)

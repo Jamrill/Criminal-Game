@@ -194,6 +194,8 @@ public static class DevelopmentEconomyTools
     public static bool SetBalance(EconomyService economy,int target)
     {
         var save=economy?economy.GetComponent<SaveService>():null;
+        if(!save)save=JuegoCriminal.Player.PlayerContext.For(economy)?.Save;
+        if(JuegoCriminal.Networking.SteamCoopSession.IsGuest)return false;
         if(!save || !save.HasCurrentGame)return false;
         target=Mathf.Max(0,target);
         if(economy.Money<target)economy.AddMoney(target-economy.Money);
@@ -204,7 +206,8 @@ public static class DevelopmentEconomyTools
     public static void GrantTestBalance()
     {
         if(!EditorApplication.isPlaying)return;
-        if(SetBalance(Object.FindAnyObjectByType<EconomyService>(),TestBalance))
+        var local=JuegoCriminal.Player.PlayerContext.Local;
+        if(SetBalance(local?local.Economy:Object.FindAnyObjectByType<EconomyService>(),TestBalance))
             Debug.Log("Development balance set to $5,000,000. Save the game normally only if you want to keep this balance.");
         else Debug.LogWarning("Start or load a game before setting the test balance.");
     }
@@ -212,8 +215,9 @@ public static class DevelopmentEconomyTools
     static bool CanGrant()
     {
         if(!EditorApplication.isPlaying)return false;
-        var economy=Object.FindAnyObjectByType<EconomyService>();var save=economy?economy.GetComponent<SaveService>():null;
-        return save && save.HasCurrentGame;
+        var local=JuegoCriminal.Player.PlayerContext.Local;
+        var economy=local?local.Economy:Object.FindAnyObjectByType<EconomyService>();var save=local?local.Save:economy?economy.GetComponent<SaveService>():null;
+        return save && save.HasCurrentGame && !JuegoCriminal.Networking.SteamCoopSession.IsGuest;
     }
 }
 #endif

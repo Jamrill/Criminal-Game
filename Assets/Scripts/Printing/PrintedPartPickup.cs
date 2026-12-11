@@ -12,15 +12,17 @@ namespace JuegoCriminal.Printing
         private Action _onPickedUp;
         private InventoryItemDefinition _item;
         private bool _pickedUp;
+        private Printer3DController _printer;
 
         public void Initialize(
             InventoryItemDefinition item,
             WorldPromptUI promptPrefab,
             string promptText,
             float promptExtraHeight,
-            Action onPickedUp)
+            Action onPickedUp, Printer3DController printer = null)
         {
             _item = item;
+            _printer = printer;
             _onPickedUp = onPickedUp;
             EnsureCollider();
 
@@ -35,17 +37,30 @@ namespace JuegoCriminal.Printing
         private void PickUp()
         {
             if (_pickedUp) return;
+            if (JuegoCriminal.Networking.SteamCoopSession.IsGuest)
+            {
+                JuegoCriminal.Networking.CoopPrinterCommands.Send(_printer, "pickup");
+                return;
+            }
 
-            PlayerInventory inventory = FindAnyObjectByType<PlayerInventory>();
+            var actor = GetComponent<InteractableObject>().CurrentInteractor;
+            PlayerInventory inventory = actor ? actor.GetComponentInParent<PlayerInventory>() : null;
+            TryPickUp(inventory);
+        }
+
+        public bool TryPickUp(PlayerInventory inventory)
+        {
+            if (_pickedUp || JuegoCriminal.Networking.SteamCoopSession.IsGuest) return false;
             if (inventory == null || !inventory.TryAdd(_item))
             {
                 Debug.LogWarning("[Inventory] No hay espacio para recoger el objeto.", this);
-                return;
+                return false;
             }
 
             _pickedUp = true;
             _onPickedUp?.Invoke();
             Destroy(gameObject);
+            return true;
         }
 
         private void EnsureCollider()

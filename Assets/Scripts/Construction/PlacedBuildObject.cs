@@ -12,6 +12,10 @@ namespace JuegoCriminal.Construction
         public Vector3 scale = Vector3.one;
         public Vector3 cellCenter;
         public Vector3[] floorTriangles;
+        public bool hasFloorPatch;
+        public bool allowAutomaticRebuild;
+        public PropertyEntranceRecord entrance;
+        public bool hasPropertyEntrance;
     }
     public sealed class PlacedBuildObject : MonoBehaviour
     {
@@ -22,14 +26,17 @@ namespace JuegoCriminal.Construction
         public bool deleted;
         public BuildRecord Capture() => new BuildRecord { id=persistentId,definitionId=definitionId,propertyId=propertyId,finish=finish,
             position=transform.position,rotation=transform.rotation,scale=transform.lossyScale,cellCenter=cellCenter,sceneName=gameObject.scene.name,deleted=deleted,
-            floorTriangles=GetComponent<RoomFloorPatch>() is RoomFloorPatch patch?patch.triangles:null };
+            floorTriangles=GetComponent<RoomFloorPatch>() is RoomFloorPatch patch?patch.triangles:null,
+            hasFloorPatch=GetComponent<RoomFloorPatch>(),
+            hasPropertyEntrance=GetComponent<PropertyEntrance>(),
+            entrance=GetComponent<PropertyEntrance>() is PropertyEntrance entrance?entrance.Capture():null };
         // Nested floor landings belong to Stairs, not to a separately editable tile.
         public bool ProtectedFloor=>GetComponent<BuildFloorCoverage>();
-        public void Demolish()
+        public void Demolish(bool allowAutomaticRebuild=false)
         {
             if(deleted || (ProtectedFloor && !FloorEditing.CanRemove(this)))return;
             if(string.IsNullOrEmpty(persistentId))persistentId=Guid.NewGuid().ToString("N");
-            var record=Capture();record.deleted=true;BuildDeletionLedger.RemoveObject(this,record);
+            var record=Capture();record.deleted=true;record.allowAutomaticRebuild=allowAutomaticRebuild;BuildDeletionLedger.RemoveObject(this,record);
         }
         public void Restore(BuildRecord r, BuildCatalog catalog)
         {
@@ -40,10 +47,28 @@ namespace JuegoCriminal.Construction
             transform.SetParent(null,true);
             transform.SetPositionAndRotation(r.position,r.rotation); transform.localScale=r.scale;
             ConstructionPersistence.ParentToPlot(this);
+            // Saved construction uses automatic skins, including legacy prefabs
+            // which were authored with the incomplete variant pinned manually.
+            foreach(var topology in GetComponentsInChildren<WallTopology>(true))
+            {
+                topology.automaticVariants=true;
+                foreach(var box in topology.GetComponentsInChildren<BoxCollider>(true))if(!box.isTrigger)box.enabled=true;
+            }
+            if(r.hasPropertyEntrance&&r.entrance!=null)
+            {
+                var entrance=GetComponent<PropertyEntrance>();
+                if(!entrance)entrance=gameObject.AddComponent<PropertyEntrance>();
+                entrance.Restore(r.entrance);
+            }
+            else if(GetComponent<PropertyEntrance>() is PropertyEntrance entrance)entrance.EnsureIdentity();
             var plot=GetComponentInParent<BuildPlot>();if(plot)BuildDeletionLedger.For(plot).Forget(r.id);
-            // An empty array is a sanitised legacy patch, not a full prefab tile.
-            // Preserve that distinction when saving/loading removed sliver faces.
-            if(r.floorTriangles!=null)
+            // hasFloorPatch preserves deliberately empty/sanitised patches;
+            // legacy nonempty triangle arrays remain supported as well.
+            // Unity's JSON round-trip can turn a null array into an empty array.
+            // Only floor entries may restore a patch: otherwise loading a wall
+            // creates an empty floor mesh and disables its real mesh/colliders.
+            if(FloorEditing.IsFloor(catalog.Find(r.definitionId)) &&
+                (r.hasFloorPatch || r.floorTriangles!=null && r.floorTriangles.Length>0))
             {
                 var patch=GetComponent<RoomFloorPatch>();
                 if(!patch)

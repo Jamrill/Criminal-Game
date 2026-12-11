@@ -107,6 +107,8 @@ namespace JuegoCriminal.Construction
             if(!target || target.deleted || target.propertyId!=plot.propertyId || target.gameObject.scene!=plot.gameObject.scene || !plot.Contains(aim))return hint;
             var old=catalog.Find(target.definitionId);
             if(old==null)return hint;
+            if(!ConstructionPermissions.CanEdit(target,economy?economy.GetComponent<JuegoCriminal.Services.PropertyService>():null))
+                return T("Common area or another player's property","Zona común o propiedad de otro jugador");
             if(!replacing && target.ProtectedFloor && !FloorEditing.CanRemove(target))return FloorEditing.RemovalWarning;
             if(!replacing && WallGeometry.World(target.GetComponent<WallTopology>()).Count>1)
             {
@@ -115,9 +117,18 @@ namespace JuegoCriminal.Construction
                 ShowPlan(plan,catalog,null);
                 var redPlan=new WallChangePlan{plot=plot};redPlan.added.Add(section);
                 removedSectionPreview.Show(redPlan,catalog,red);
+                HighlightBlockers(plan.removed.Where(p=>p!=target).SelectMany(p=>p.GetComponentsInChildren<Collider>()),red);
                 int refund=-plan.Difference(catalog);
                 if(click){Clear();if(!WallReconfiguration.Apply(plan,catalog,economy,out reason))return reason;}
                 return T("Red: remove this section | Refund: ${0}","Rojo: borrar este tramo | Reembolso: ${0}",refund);
+            }
+            if(!replacing && target.GetComponent<WallTopology>())
+            {
+                var sale=new WallChangePlan{plot=plot};sale.removed.Add(target);StructuralDemolition.Expand(sale,catalog);
+                HighlightBlockers(sale.removed.SelectMany(p=>p.GetComponentsInChildren<Collider>()),red);
+                int refund=-sale.Difference(catalog);
+                if(click){Clear();if(!WallReconfiguration.Apply(sale,catalog,economy,out var reason))return reason;}
+                return T("Red: sell {0} pieces | Refund: ${1}","Rojo: vender {0} piezas | Reembolso: ${1}",sale.removed.Count,refund);
             }
             int difference=replacing ? catalog.Cost(opening)-catalog.Cost(old) : -catalog.Cost(old);
             bool affordable=economy && (difference<=0 || economy.CanAfford(difference));

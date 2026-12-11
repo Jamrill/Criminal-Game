@@ -287,6 +287,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: de5b6ca44162f7e4eb55231387033a0e, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 15371aea96168f644afc1640220825bf, type: 2}
+    - target: {fileID: -7511558181221131132, guid: de5b6ca44162f7e4eb55231387033a0e, type: 3}
+      propertyPath: 'm_Materials.Array.data[1]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 99d87429781251242a5b1cc3185815af, type: 2}
     - target: {fileID: -7029948723529949830, guid: de5b6ca44162f7e4eb55231387033a0e, type: 3}
       propertyPath: m_Layer
       value: 6
@@ -389,7 +397,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::JuegoCriminal.Interaction.InteractableObject
   forceInteractableLayer: 1
   applyLayerToChildren: 1
-  interactionKey: 101
   interactionText: Interact
   canShowPrompt: 1
   promptPrefab: {fileID: 6439836096325685817, guid: 1c345781c79c4ab4891439654d2c873f, type: 3}

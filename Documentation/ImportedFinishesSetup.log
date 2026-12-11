@@ -1,0 +1,1523 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.3/staging' branch; Version is '6000.3.8f1 (1c7db571dde0) revision 1867189'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26200) Professional' Language: 'es' Physical Memory: 15750 MB
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-adm_mgarciajavier" at "2026-12-10T12:52:39.7714416Z"
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-10T12:52:39Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.3.8f1\Editor\Unity.exe
+-batchmode
+-nographics
+-projectPath
+C:/Users/adm_mgarciajavier/Documents/Unity projects/Criminal-Game
+-executeMethod
+ProjectReviewValidation.ApplyImportedFinishes
+-quit
+-logFile
+C:/Users/adm_mgarciajavier/Documents/Unity projects/Criminal-Game/Documentation/ImportedFinishesSetup.log
+Successfully changed project path to: C:/Users/adm_mgarciajavier/Documents/Unity projects/Criminal-Game
+C:/Users/adm_mgarciajavier/Documents/Unity projects/Criminal-Game
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+Player connection [8860]  Target information:
+
+Player connection [8860]  * "[IP] 10.232.22.11 [Port] 55504 [Flags] 2 [Guid] 3607312983 [EditorId] 3607312983 [Version] 1048832 [Id] WindowsEditor(7,SEP02003ECP4) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [8860]  * "[IP] 169.254.83.107 [Port] 55504 [Flags] 2 [Guid] 3607312983 [EditorId] 3607312983 [Version] 1048832 [Id] WindowsEditor(7,SEP02003ECP4) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [8860] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [8860] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-23604" after 0.7 seconds.
+[Licensing::Module] Licensing is not yet initialized.
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.17.4+4293ba1
+  Session Id:              bd08cb25dd504fb895fb4fd2004ea40a
+  Correlation Id:          e2b570ace844e376c5bd04664eacdf0f
+  External correlation Id: 7792942011201626524
+  Machine Id:              /vGJGymoPSYuLyiSLmM/5/OP03Q=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-adm_mgarciajavier" (connect: 0.00s, validation: 0.00s, handshake: 2.34s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-adm_mgarciajavier-notifications" at "2026-12-10T12:52:42.1111082Z"
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 6872099004708-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 2.35s
+[Licensing::Module] Licensing is initialized (took 1.02s).
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Artifact Garbage Collection - Removed 35 unused hashed content files
+Refreshing native plugins compatible for Editor in 6.35 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.3.8f1 (1c7db571dde0)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.3.8f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/adm_mgarciajavier/Documents/Unity projects/Criminal-Game/Assets
+Forcing GfxDevice: Null
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+NullGfxDevice:
+    Version:  NULL 1.0 [1.0]
+    Renderer: Null Device
+    Vendor:   Unity Technologies
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.3.8f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.3.8f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.3.8f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56604
+Using cacheserver namespaces - metadata:defaultmetadata, artifacts:defaultartifacts
+Using cacheserver namespaces - metadata:defaultmetadata, artifacts:defaultartifacts
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.8f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.004369 seconds.
+- Loaded All Assemblies, in  0.535 seconds
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.477 seconds
+Domain Reload Profiling: 1007ms
+	BeginReloadAssembly (231ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (20ms)
+	RebuildCommonClasses (41ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (56ms)
+	LoadAllAssembliesAndSetupDomain (190ms)
+		LoadAssemblies (206ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (185ms)
+			TypeCache.Refresh (184ms)
+				TypeCache.ScanAssembly (169ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (1ms)
+	FinalizeReload (477ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (436ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (51ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (94ms)
+			ProcessInitializeOnLoadAttributes (187ms)
+			ProcessInitializeOnLoadMethodAttributes (100ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+Package Manager log level set to [2]
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 61 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.ai.navigation@2.0.10 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.ai.navigation@c33a115e9883)
+    com.unity.collab-proxy@2.11.3 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.collab-proxy@e566cd3e7623)
+    com.unity.formats.fbx@5.1.5 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.formats.fbx@86d1698ebb13)
+    com.unity.ide.rider@3.0.39 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.ide.rider@4504839d03f7)
+    com.unity.ide.visualstudio@2.0.26 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.ide.visualstudio@a99d56dec63f)
+    com.unity.inputsystem@1.18.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.inputsystem@57d0e36f6123)
+    com.unity.postprocessing@3.5.1 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.postprocessing@4a41da475b74)
+    com.unity.timeline@1.8.10 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.timeline@7f8b2fb101b6)
+    com.unity.visualscripting@1.9.9 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.visualscripting@191c0d7e3b69)
+    com.unity.searcher@4.9.4 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.searcher@d45a78918735)
+    com.autodesk.fbx@5.1.3 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.autodesk.fbx@90432ec06ab5)
+    com.unity.burst@1.8.27 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.burst@973857688024)
+    com.unity.mathematics@1.3.3 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.mathematics@19a9377c4ffa)
+    com.unity.collections@2.6.2 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.collections@aea9d3bd5e19)
+    com.unity.nuget.mono-cecil@1.11.6 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff)
+    com.unity.test-framework.performance@3.2.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.test-framework.performance@0840f58e4562)
+  Built-in packages:
+    com.unity.multiplayer.center@1.0.1 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.multiplayer.center@f01f4ba8d00a)
+    com.unity.render-pipelines.universal@17.3.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.render-pipelines.universal@a6e30d1f59f5)
+    com.unity.shadergraph@17.3.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.shadergraph@d44b48771ebb)
+    com.unity.test-framework@1.6.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.test-framework@0b7a23ab2e1d)
+    com.unity.ugui@2.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.ugui@bb329a87fcdc)
+    com.unity.modules.accessibility@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.particlesystem@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.screencapture@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.terrain@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tilemap@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.ui@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.vr@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.vr)
+    com.unity.modules.wind@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.ext.nunit@2.0.5 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.ext.nunit@d8c07649098d)
+    com.unity.render-pipelines.core@17.3.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.render-pipelines.core@d6dfd1e235d5)
+    com.unity.render-pipelines.universal-config@17.0.3 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.render-pipelines.universal-config@8dc1aab4af1d)
+  Embedded packages:
+    com.rlabrecque.steamworks.net@file:C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Packages\com.rlabrecque.steamworks.net (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Packages\com.rlabrecque.steamworks.net)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.04 seconds
+[ScriptCompilation] Requested script compilation because: Assetdatabase observed changes in script compilation related files
+Starting: C:\Program Files\Unity\Hub\Editor\6000.3.8f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/adm_mgarciajavier/Documents/Unity projects/Criminal-Game
+DisplayProgressbar: Compiling Scripts
+ExitCode: 0 Duration: 4s390ms
+[742/952    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[944/952    3s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
+Assets\Scripts\Player\PlayerLocomotionAnimation.cs(19,56): warning CS0414: The field 'PlayerLocomotionAnimation.diagonalBodyAngle' is assigned but its value is never used
+[945/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+[946/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll, with 138 defines and 341 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[947/952    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+[948/952    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+[949/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll, with 140 defines and 322 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[950/952    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[951/952    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+*** Tundra build success (4.30 seconds), 9 items updated, 952 evaluated
+Assets\Scripts\Player\PlayerLocomotionAnimation.cs(19,56): warning CS0414: The field 'PlayerLocomotionAnimation.diagonalBodyAngle' is assigned but its value is never used
+AssetDatabase: script compilation time: 5.130369s
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  1.310 seconds
+Refreshing native plugins compatible for Editor in 6.01 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 6.39 ms, found 5 plugins.
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  3.255 seconds
+Domain Reload Profiling: 4556ms
+	BeginReloadAssembly (393ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (17ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (167ms)
+	RebuildCommonClasses (41ms)
+	RebuildNativeTypeToScriptingClass (14ms)
+	initialDomainReloadingComplete (42ms)
+	LoadAllAssembliesAndSetupDomain (811ms)
+		LoadAssemblies (668ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (302ms)
+			TypeCache.Refresh (204ms)
+				TypeCache.ScanAssembly (189ms)
+			BuildScriptInfoCaches (82ms)
+			ResolveRequiredComponents (12ms)
+	FinalizeReload (3256ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (2885ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (26ms)
+			SetLoadedEditorAssemblies (5ms)
+			BeforeProcessingInitializeOnLoad (197ms)
+			ProcessInitializeOnLoadAttributes (2396ms)
+			ProcessInitializeOnLoadMethodAttributes (249ms)
+			AfterProcessingInitializeOnLoad (12ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (15ms)
+Refreshing native plugins compatible for Editor in 6.31 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=2b4afb6fb036ea44fbe6de607c45c7fe): Total: 10.903 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=3982 ms
+		Asset DB Callback time: managed=344 ms, native=59 ms
+		Scripting: domain reloads=1, domain reload time=1311 ms, compile time=5132 ms, other=72 ms
+		Project Asset Count: scripts=1505, non-scripts=3466
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokeCustomDependenciesCallbacks: 0.001ms
+	InvokePackagesCallback: 52.640ms
+	ApplyChangesToAssetFolders: 0.814ms
+	Scan: 182.301ms
+	OnSourceAssetsModified: 1.423ms
+	CategorizeAssetsWithTransientArtifact: 94.726ms
+	ProcessAssetsWithTransientArtifactChanges: 97.078ms
+	CategorizeAssets: 74.578ms
+	ImportOutOfDateAssets: 3280.981ms (-1856.819ms without children)
+		CompileScripts: 5132.109ms
+		ReloadNativeAssets: 0.034ms
+		UnloadImportedAssets: 4.234ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.015ms
+		InitializingProgressBar: 0.001ms
+		PostProcessAllAssetNotificationsAddChangedAssets: 0.001ms
+		OnDemandSchedulerStart: 0.406ms
+	PostProcessAllAssets: 346.142ms
+	Hotreload: 9.181ms
+	GatherAllCurrentPrimaryArtifactRevisions: 0.002ms
+	UnloadStreamsBegin: 2.784ms
+	PersistCurrentRevisions: 0.125ms
+	UnloadStreamsEnd: 0.002ms
+	GenerateScriptTypeHashes: 4.262ms
+	Untracked: 6759.778ms
+
+Application.AssetDatabase Initial Refresh End
+Scanning for USB devices : 5.171ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-Criminal Bussines
+Unloading 31 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6923 unused Assets / (3.4 MB). Loaded Objects now: 7777.
+Memory consumption went from 206.0 MB to 202.6 MB.
+Total: 11.845300 ms (FindLiveObjects: 0.750200 ms CreateObjectMapping: 0.671200 ms MarkObjects: 8.013600 ms  DeleteObjects: 2.408900 ms)
+
+Start importing Assets/Materials/ImportedFinishes using Guid(e64d5a2fa2229794ebe88bd020d7a4e2) (DefaultImporter) -> (artifact id: '9cbd0bea33052944716267d98966676b') in 0.0161405 seconds
+Refreshing native plugins compatible for Editor in 5.77 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=375d9a7670e3fad479bcc1f787babe07): Total: 0.155 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+PROJECT_REVIEW_PASS Imported source material: Assets/Original_assets/Player.fbx/cloth
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:84)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+Start importing Assets/Materials/ImportedFinishes/Player_Cloth.mat using Guid(fc52be77ce7a35f4bb80e1ba3af355f3) (NativeFormatImporter) -> (artifact id: 'f57ab59bb040a23e3e03a6474b1cb1c6') in 0.0042172 seconds
+Refreshing native plugins compatible for Editor in 6.32 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=50b64a8a436eb134a80d2a7f17689067): Total: 0.072 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+PROJECT_REVIEW_PASS Imported source material: Assets/Original_assets/Player.fbx/Pelo
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:84)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+Start importing Assets/Materials/ImportedFinishes/Player_Hair.mat using Guid(2a90ab2bcef98854a95a2375106e0bea) (NativeFormatImporter) -> (artifact id: '425674104f4e63d6d20b7d44311fd531') in 0.0040466 seconds
+Refreshing native plugins compatible for Editor in 10.87 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=e4064b7706bd79341a91f40e3940cf08): Total: 0.071 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+PROJECT_REVIEW_PASS Imported source material: Assets/Original_assets/Player.fbx/Skin
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:84)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+Start importing Assets/Materials/ImportedFinishes/Player_Skin.mat using Guid(ef59a45ae45f70244bedbc8a1d17d7ab) (NativeFormatImporter) -> (artifact id: '8e5a22047ff6a51bc03f540363c1f65f') in 0.0041409 seconds
+Refreshing native plugins compatible for Editor in 10.56 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=b5a129791325b4c47b40a2415d765db2): Total: 0.061 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+PROJECT_REVIEW_PASS Imported source material: Assets/Original_assets/Stairs.fbx/CM_Metal_grafito
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:84)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+Start importing Assets/Materials/ImportedFinishes/Stairs_PaintedGraphite.mat using Guid(89529f591e7e1004fab4d8d922f2ad88) (NativeFormatImporter) -> (artifact id: '95b01d62a1705c73144c4fcf28b6d2e8') in 0.0046003 seconds
+Refreshing native plugins compatible for Editor in 6.37 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=6fea77524665f7a42980e7d31c3b8140): Total: 0.063 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+PROJECT_REVIEW_PASS Imported source material: Assets/Original_assets/Stairs.fbx/CM_Roble_canto
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:84)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+Start importing Assets/Materials/ImportedFinishes/Stairs_Oak.mat using Guid(10fa8620d618db14b9ed77c81f5b776d) (NativeFormatImporter) -> (artifact id: 'fa5b15ec1006b86b5f6dc118ec5f7ea1') in 0.0039928 seconds
+Refreshing native plugins compatible for Editor in 5.91 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=70b4c7e8e0520db488afb3b6334f376b): Total: 0.056 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+PROJECT_REVIEW_PASS Imported source material: Assets/Original_assets/furniture/Floor_lamp.fbx/CM_Metal_grafito
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:84)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+Start importing Assets/Materials/ImportedFinishes/Lamp_PaintedGraphite.mat using Guid(9cf493bfe48761b4d965399c03d635f8) (NativeFormatImporter) -> (artifact id: '6c6f85f0847e9b042c2fba7706fa2e63') in 0.0046498 seconds
+Refreshing native plugins compatible for Editor in 6.83 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=59dbdea868d0fc747b3bb2286c7f69e7): Total: 0.063 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+PROJECT_REVIEW_PASS Imported source material: Assets/Original_assets/Walls/Complete/Window_wall_complete.fbx/Wood
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:84)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+Start importing Assets/Materials/ImportedFinishes/Window_Wood.mat using Guid(80dc5632a0ab9254185702d717eb002f) (NativeFormatImporter) -> (artifact id: '7ebe85d092fb6dcdb951b12c72354a71') in 0.0041652 seconds
+Refreshing native plugins compatible for Editor in 7.92 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=311d507c1000ef743bb75aa1e6a95ac5): Total: 0.066 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+PROJECT_REVIEW_PASS Imported source material: Assets/Original_assets/Walls/semIncomplete/Window_wall_semincomplete.fbx/Wood
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:84)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+Start importing Assets/Materials/ImportedFinishes/WindowSemi_Wood.mat using Guid(5e3ac6f2cd10a9a48b5a4684036eeec4) (NativeFormatImporter) -> (artifact id: 'cd0c3a3505b0cbf0cb6a41030ca1fbb4') in 0.0067438 seconds
+Refreshing native plugins compatible for Editor in 6.72 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=721fde0bba8f9cc4f8bb195a53cd9ae5): Total: 0.075 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+PROJECT_REVIEW_PASS Imported source material: Assets/Original_assets/Walls/semIncomplete/Glass_Wall_door_semincomplete.fbx/Bordillo
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:84)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+Start importing Assets/Materials/ImportedFinishes/GlassDoor_Concrete.mat using Guid(5a4c17c805c526046adbf8d40e87933f) (NativeFormatImporter) -> (artifact id: 'fc9f5438061bbe9107b5e4ed6022bbb2') in 0.0040351 seconds
+Refreshing native plugins compatible for Editor in 5.68 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=ac534a40763649e4797185ea0a6d033c): Total: 0.065 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+PROJECT_REVIEW_PASS Imported source material: Assets/Cartel_Se_Vende.fbx/Madera
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:84)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+Start importing Assets/Materials/ImportedFinishes/ForSale_Wood.mat using Guid(99d87429781251242a5b1cc3185815af) (NativeFormatImporter) -> (artifact id: 'edcd05efd496377f0a5d0ce1724ad35b') in 0.0039892 seconds
+Refreshing native plugins compatible for Editor in 5.76 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=3fdd3ea489fdd9c46b378f12cba9bea5): Total: 0.059 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+PROJECT_REVIEW_PASS Imported source material: Assets/Cartel_Se_Vende.fbx/Papel
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:84)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+Start importing Assets/Materials/ImportedFinishes/ForSale_Paper.mat using Guid(15371aea96168f644afc1640220825bf) (NativeFormatImporter) -> (artifact id: '867a5316cf0d6ea894aee976d7ba49df') in 0.0042392 seconds
+Refreshing native plugins compatible for Editor in 5.73 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=23838b340b6f236458d7251d5fcbda59): Total: 0.054 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+PROJECT_REVIEW_PASS Imported source material: Assets/Original_assets/furniture/ATM.fbx/Material_01
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:84)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+Start importing Assets/Materials/ImportedFinishes/ATM_Surface01.mat using Guid(df0ae8a85c27f6d448914ea6ec97bb75) (NativeFormatImporter) -> (artifact id: '285c9d22482b00aa2658cb8ac29d669c') in 0.0053855 seconds
+Refreshing native plugins compatible for Editor in 9.46 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=5e105cf4b1138864186226670bb4278a): Total: 0.071 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+PROJECT_REVIEW_PASS Imported source material: Assets/Original_assets/furniture/ATM.fbx/Material_02
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:84)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+Start importing Assets/Materials/ImportedFinishes/ATM_Surface02.mat using Guid(8b5678624f2e87e47816dd904bb48604) (NativeFormatImporter) -> (artifact id: '7c85364642d558c4a844741b48f7736e') in 0.0059248 seconds
+Refreshing native plugins compatible for Editor in 9.47 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=f8d42a9cf7fdf1e4eb78211d79e3eec6): Total: 0.115 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+PROJECT_REVIEW_PASS Imported source material: Assets/Original_assets/furniture/ATM.fbx/Material_03
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:84)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+Start importing Assets/Materials/ImportedFinishes/ATM_Surface03.mat using Guid(947da84d905af7845b58482d05732610) (NativeFormatImporter) -> (artifact id: '7b84091a27374bb709d2faaaaf8ef403') in 0.0056619 seconds
+Refreshing native plugins compatible for Editor in 9.68 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=1133705255acdde4a98536eb07c1440f): Total: 0.083 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+PROJECT_REVIEW_PASS Imported source material: Assets/Original_assets/furniture/ATM.fbx/Screen
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:84)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+Start importing Assets/Materials/ImportedFinishes/ATM_Display.mat using Guid(e994b86ae5c1156458e3647703895190) (NativeFormatImporter) -> (artifact id: '5e520ef62b413d9064ba83c12e5ed764') in 0.0051869 seconds
+Refreshing native plugins compatible for Editor in 8.28 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=d4179d9fa5207534dabc2e49738d01ef): Total: 0.074 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+PROJECT_REVIEW_PASS Imported source material: Assets/Original_assets/New_Cheap_3D_Printer.fbx/Color_3
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:84)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+Start importing Assets/Materials/ImportedFinishes/Printer_Housing.mat using Guid(7e631ef547f05e44d96f1ced15db8310) (NativeFormatImporter) -> (artifact id: 'c324e216653c86dbdc5d170e2344fd5e') in 0.0047846 seconds
+Refreshing native plugins compatible for Editor in 7.14 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=3f894a964d1939140b02d8dd1530553c): Total: 0.081 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+PROJECT_REVIEW_PASS Imported source material: Assets/Original_assets/furniture/Sink.fbx/Material.003
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:84)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+Start importing Assets/Materials/ImportedFinishes/Sink_Cabinet.mat using Guid(b06dd72b02a21974a90506ce27a0ef8c) (NativeFormatImporter) -> (artifact id: 'df53c812292cb40c3eb86f4e5dcf0757') in 0.0062124 seconds
+Refreshing native plugins compatible for Editor in 9.06 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=2a842ec304d1189469ebff8ee2a7cded): Total: 0.080 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+PROJECT_REVIEW_PASS Imported source material: Assets/Original_assets/furniture/Sink.fbx/Metal.005
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:84)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+Start importing Assets/Materials/ImportedFinishes/Sink_Metal.mat using Guid(ef407acac85a0474cbe65ce57d24622c) (NativeFormatImporter) -> (artifact id: 'c01b4168a883da0f78bf66e482e64b7c') in 0.005638 seconds
+Refreshing native plugins compatible for Editor in 8.26 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=ee4eefb55e701974aaed896b421aa616): Total: 0.079 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+PROJECT_REVIEW_PASS Imported source material: Assets/Original_assets/furniture/bathtub.fbx/Metal.001
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:84)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+Start importing Assets/Materials/ImportedFinishes/Bathtub_Metal.mat using Guid(b53e315f2f55f4d448b51ad17357ad61) (NativeFormatImporter) -> (artifact id: '02ac1b8e152949354625f7b11bb867b6') in 0.0042374 seconds
+Refreshing native plugins compatible for Editor in 5.78 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=5f82dd84472e2eb498472298f84f2544): Total: 0.071 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+PROJECT_REVIEW_PASS Imported source material: Assets/Original_assets/furniture/bathtub.fbx/Metal.002
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:84)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+Start importing Assets/Materials/ImportedFinishes/BathtubLOD_Metal.mat using Guid(c2cc9a460c6eb51448865447afac4b68) (NativeFormatImporter) -> (artifact id: 'eb792dd7d7cf2564df36b539e4bf427c') in 0.0041263 seconds
+Refreshing native plugins compatible for Editor in 5.88 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=268eadf6950246841a79d2cb631c1e8f): Total: 0.058 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Loaded scene 'Library/Unused/d447292d12ab1b3458bbe86d79f5365c'
+	Deserialize:            3.494 ms
+	Integration:            62.205 ms
+	Integration of assets:  0.001 ms
+	Thread Wait Time:       0.025 ms
+	Total Operation Time:   65.725 ms
+Start importing Assets/Prefabs/Cartel_Se_Vende.prefab using Guid(5d1e0e85ff8660945ae71373dc1b6162) (PrefabImporter) -> (artifact id: 'f8bb969281a544bb6edf505d977d601c') in 0.0107046 seconds
+Refreshing native plugins compatible for Editor in 5.88 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=e52d535f4fbd4024086911044ff2bd0a): Total: 0.061 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Loaded scene 'Library/Unused/1f4db5ec4930d424ab7084fb936c1756'
+	Deserialize:            1.105 ms
+	Integration:            0.216 ms
+	Integration of assets:  0.001 ms
+	Thread Wait Time:       0.018 ms
+	Total Operation Time:   1.341 ms
+Start importing Assets/Prefabs/Construction/Completes/Glass_Wall_door_complete.prefab using Guid(b1f3a2c3c79693843898053f78707663) (PrefabImporter) -> (artifact id: '8f10e554e7f3a35b223bd405ea3dcbb9') in 0.0102539 seconds
+Refreshing native plugins compatible for Editor in 7.12 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=1f190494d9f4c29478079a49ff56c40d): Total: 0.066 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Loaded scene 'Library/Unused/c86b67dfdc8377b40865d87c33b349fe'
+	Deserialize:            0.673 ms
+	Integration:            0.654 ms
+	Integration of assets:  0.002 ms
+	Thread Wait Time:       0.018 ms
+	Total Operation Time:   1.347 ms
+Start importing Assets/Prefabs/Construction/Completes/Window_Wall.prefab using Guid(a18105208714efd438e17be7d2d0bc64) (PrefabImporter) -> (artifact id: '2023f4d71e2c65dbf1c0dca0a2d63667') in 0.0085432 seconds
+Refreshing native plugins compatible for Editor in 9.08 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=25e04714f9cd86a4fb7312b90ca06d18): Total: 0.075 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Loaded scene 'Library/Unused/dfdf99121f5de6a49986c6eb0fab3544'
+	Deserialize:            1.017 ms
+	Integration:            0.171 ms
+	Integration of assets:  0.001 ms
+	Thread Wait Time:       0.018 ms
+	Total Operation Time:   1.207 ms
+Start importing Assets/Prefabs/Construction/Incompletes/Glass_Wall_door_incomplete.prefab using Guid(e8e219ceaca215749bdd33ed134b2849) (PrefabImporter) -> (artifact id: '2ede8bb60aa9aaecdfd6291ef4b4da92') in 0.0087814 seconds
+Refreshing native plugins compatible for Editor in 7.66 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=b0290eae8fdf99e4ba6720a50f258669): Total: 0.072 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Loaded scene 'Library/Unused/15bfc8a8b1b0aa546b984171d474d25a'
+	Deserialize:            0.445 ms
+	Integration:            0.225 ms
+	Integration of assets:  0.001 ms
+	Thread Wait Time:       0.012 ms
+	Total Operation Time:   0.683 ms
+Start importing Assets/Prefabs/Construction/Incompletes/Window_wall_incomplete.prefab using Guid(1d6e052f43496cd4d89fd31eac8fcc7b) (PrefabImporter) -> (artifact id: 'ac94f0cc61b9cc736ea8f591303b1b49') in 0.0081981 seconds
+Refreshing native plugins compatible for Editor in 6.31 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=53a19590ad66dea47991168b75b2fd25): Total: 0.064 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Loaded scene 'Library/Unused/eeca6bf4fd675774e9e0dff56a8f732e'
+	Deserialize:            0.687 ms
+	Integration:            0.169 ms
+	Integration of assets:  0.002 ms
+	Thread Wait Time:       0.023 ms
+	Total Operation Time:   0.880 ms
+Start importing Assets/Prefabs/Construction/Semincompletes/Glass_Wall_door_semincomplete.prefab using Guid(9a6c37167f64f0e4ca4708a6bf67cdfd) (PrefabImporter) -> (artifact id: '67a04330510a72bba44bbf575d242b6b') in 0.0080023 seconds
+Refreshing native plugins compatible for Editor in 8.54 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=5f6f6481a7ec1754fb3e8af0fc8ba5bb): Total: 0.072 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Loaded scene 'Library/Unused/71792e80e0e13854a9f030edad24ed80'
+	Deserialize:            0.454 ms
+	Integration:            0.233 ms
+	Integration of assets:  0.002 ms
+	Thread Wait Time:       0.016 ms
+	Total Operation Time:   0.705 ms
+Start importing Assets/Prefabs/Construction/Semincompletes/Window_Wall_semincomplete.prefab using Guid(ae7ed4ae87725af438ad687da77c2c46) (PrefabImporter) -> (artifact id: 'd5c99fe22acb8b5aeefb6404e720af90') in 0.0080698 seconds
+Refreshing native plugins compatible for Editor in 12.79 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=04445b4a50e47264baa40a1deb0af09e): Total: 0.073 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Loaded scene 'Library/Unused/236f7f7445e503c4ab93b03a3606083d'
+	Deserialize:            0.293 ms
+	Integration:            0.211 ms
+	Integration of assets:  0.002 ms
+	Thread Wait Time:       0.016 ms
+	Total Operation Time:   0.521 ms
+Start importing Assets/Prefabs/Furniture/Bathtub.prefab using Guid(1ae48a29825a5f84485307b745b0bbdf) (PrefabImporter) -> (artifact id: 'b9fed8b22b595a7f49c96a11938d416a') in 0.0075516 seconds
+Refreshing native plugins compatible for Editor in 6.75 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=d52fdf5d6172471489856fe5310544de): Total: 0.079 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Loaded scene 'Library/Unused/dd2a87c1e5f0591418528ceb1b16faea'
+	Deserialize:            0.402 ms
+	Integration:            0.288 ms
+	Integration of assets:  0.002 ms
+	Thread Wait Time:       0.026 ms
+	Total Operation Time:   0.718 ms
+Start importing Assets/Prefabs/Furniture/Floor_lamp.prefab using Guid(1b38fb04332e3304fae9383e5dbdbca6) (PrefabImporter) -> (artifact id: 'e6d3651a3222e0062f08755547133ab2') in 0.0093832 seconds
+Refreshing native plugins compatible for Editor in 7.75 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=fa06d9bddb85e214eb8867e0e5e89254): Total: 0.082 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Loaded scene 'Library/Unused/5733101645ff7e144aeac7584f85addf'
+	Deserialize:            0.323 ms
+	Integration:            0.237 ms
+	Integration of assets:  0.002 ms
+	Thread Wait Time:       0.021 ms
+	Total Operation Time:   0.583 ms
+Start importing Assets/Prefabs/Furniture/Sink.prefab using Guid(79f5a19a3071f71468866210575f7410) (PrefabImporter) -> (artifact id: '9e8ee550f4b1496f9153830fd51e6fdc') in 0.0100022 seconds
+Refreshing native plugins compatible for Editor in 19.73 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=6f837da249f73d5408159c4f4a75434a): Total: 0.096 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Loaded scene 'Library/Unused/7b1421dacc685da448cd03acc3dec38a'
+	Deserialize:            0.644 ms
+	Integration:            0.332 ms
+	Integration of assets:  0.003 ms
+	Thread Wait Time:       0.017 ms
+	Total Operation Time:   0.996 ms
+Start importing Assets/Prefabs/Interaction/ATM.prefab using Guid(76d137a5f572d42448a6a9792cb579ab) (PrefabImporter) -> (artifact id: 'cc234b347ef53f1eeae6f008240a6e74') in 0.0235013 seconds
+Refreshing native plugins compatible for Editor in 18.24 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=7168742b8f568c34a9745e1d52e2d5b8): Total: 0.164 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Loaded scene 'Library/Unused/e3c6941ad4744b946ab68637e4920408'
+	Deserialize:            3.752 ms
+	Integration:            397.499 ms
+	Integration of assets:  0.004 ms
+	Thread Wait Time:       0.028 ms
+	Total Operation Time:   401.283 ms
+Start importing Assets/Prefabs/Player.prefab using Guid(1feb3ceb66b1a334a8e6c9491bfe68a9) (PrefabImporter) -> (artifact id: '1a8b0bdbde1e81067d2c84600aabe9b8') in 0.0323408 seconds
+Refreshing native plugins compatible for Editor in 6.55 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=3f4407f70d2b2b44886651d04dc4e44f): Total: 0.104 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Loaded scene 'Library/Unused/b2ced7ce59feb48418a6efcce6c27e41'
+	Deserialize:            1.955 ms
+	Integration:            4.646 ms
+	Integration of assets:  0.002 ms
+	Thread Wait Time:       0.013 ms
+	Total Operation Time:   6.616 ms
+Start importing Assets/Prefabs/Printers/New_Cheap_3D_Printer.prefab using Guid(97850e1cfad4b1e489acc1f1cb30f77f) (PrefabImporter) -> (artifact id: '3107c46eedb6530a891af39d24022fbf') in 0.0126382 seconds
+Refreshing native plugins compatible for Editor in 6.00 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=8b09dc50ea0bf334f886fcd9c1ac70ab): Total: 0.070 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Loaded scene 'Library/Unused/038f46601edc90e4c90e5f4b4173c0d6'
+	Deserialize:            0.427 ms
+	Integration:            0.645 ms
+	Integration of assets:  0.002 ms
+	Thread Wait Time:       0.015 ms
+	Total Operation Time:   1.089 ms
+Start importing Assets/Prefabs/Stairs.prefab using Guid(6305ce401969e82438a37b4cc0ebb78d) (PrefabImporter) -> (artifact id: '8310fc7fbbece6c560f9cb5dffaffbec') in 0.0095324 seconds
+Refreshing native plugins compatible for Editor in 5.78 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=2c7a465b5371f784e81dd3b5512ec1f5): Total: 0.059 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Loaded scene 'Library/Unused/b44c585f54e96c844aa771724c75e9a8'
+	Deserialize:            2.509 ms
+	Integration:            0.423 ms
+	Integration of assets:  0.002 ms
+	Thread Wait Time:       0.012 ms
+	Total Operation Time:   2.945 ms
+Start importing Assets/Resources/NPC/ShopEmployee.prefab using Guid(29534c6bcc1b71f4d8d1668a6374e159) (PrefabImporter) -> (artifact id: '25d08036809ca705387a2dd49a262fe9') in 0.0103035 seconds
+Refreshing native plugins compatible for Editor in 6.02 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=40b734775c0de674aba83df2677a6f61): Total: 0.062 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Original_assets/Player.fbx using Guid(4ae059883696db84fa1d4388a9d1d526) (FBXImporter) -> (artifact id: '0357c11290b28818319999ff068ca1bb') in 0.1571252 seconds
+Start importing Assets/Prefabs/Player.prefab using Guid(1feb3ceb66b1a334a8e6c9491bfe68a9) (PrefabImporter) -> (artifact id: 'e5001590660c9e98547758d25399ee2a') in 0.0271893 seconds
+Refreshing native plugins compatible for Editor in 5.80 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=e054c9e6833615f40b06118ee2bfd055): Total: 0.268 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Original_assets/Stairs.fbx using Guid(19e092ca651a41b45b9b6346e6db9fad) (FBXImporter) -> (artifact id: '48c03c6ed7b3234ba58776f93d3be9c5') in 0.0230641 seconds
+Start importing Assets/Prefabs/Stairs.prefab using Guid(6305ce401969e82438a37b4cc0ebb78d) (PrefabImporter) -> (artifact id: 'daefabea4fd26033320f970649177b04') in 0.0076131 seconds
+Refreshing native plugins compatible for Editor in 8.90 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=61d7b596bb2f0c74585cba8c3896fa09): Total: 0.110 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Original_assets/furniture/Floor_lamp.fbx using Guid(903ee2d2b1b9ce546944cbb2669c8c50) (FBXImporter)Launched and connected shader compiler UnityShaderCompiler.exe after 0.05 seconds
+ -> (artifact id: 'e2a374bf735764bc4c23ab67b2243ed0') in 0.5140055 seconds
+Start importing Assets/Prefabs/Furniture/Floor_lamp.prefab using Guid(1b38fb04332e3304fae9383e5dbdbca6) (PrefabImporter) -> (artifact id: '386de04a351853e93152d5c886d67194') in 0.0058705 seconds
+Refreshing native plugins compatible for Editor in 6.08 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=371ac65d0b184cc4e9de8f4b72d39657): Total: 0.597 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	Summary:
+		Imports: total=2 (actual=2, local cache=0, cache server=0)
+		Asset DB Process Time: managed=14 ms, native=574 ms
+		Asset DB Callback time: managed=1 ms, native=7 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=1506, non-scripts=3486
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 4
+	InvokeCustomDependenciesCallbacks: 0.001ms
+	InvokePackagesCallback: 0.002ms
+	ApplyChangesToAssetFolders: 0.208ms
+	Scan: 26.391ms
+	OnSourceAssetsModified: 0.111ms
+	CategorizeAssetsWithTransientArtifact: 0.021ms
+	ProcessAssetsWithTransientArtifactChanges: 0.394ms
+	CategorizeAssets: 27.200ms
+	ImportOutOfDateAssets: 525.685ms (-0.899ms without children)
+		ImportManagerImport: 523.520ms (2.306ms without children)
+			ImportInProcess: 521.180ms
+			UpdateCategorizedAssets: 0.034ms
+		ReloadNativeAssets: 0.208ms
+		UnloadImportedAssets: 0.572ms
+		ReloadImportedAssets: 1.221ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.690ms
+		InitializingProgressBar: 0.007ms
+		PostProcessAllAssetNotificationsAddChangedAssets: 0.002ms
+		OnDemandSchedulerStart: 0.366ms
+	PostProcessAllAssets: 1.604ms
+	Hotreload: 6.958ms
+	GatherAllCurrentPrimaryArtifactRevisions: 0.289ms
+	UnloadStreamsBegin: 0.003ms
+	PersistCurrentRevisions: 0.309ms
+	UnloadStreamsEnd: 0.001ms
+	Untracked: 8.039ms
+
+Start importing Assets/Original_assets/Walls/Complete/Window_wall_complete.fbx using Guid(5e6a46e53c16e314db609d28e4d55233) (FBXImporter) -> (artifact id: '0b4f0be9b0ddc48312ae214d738e3d82') in 0.0343238 seconds
+Start importing Assets/Prefabs/Construction/Completes/Window_Wall.prefab using Guid(a18105208714efd438e17be7d2d0bc64) (PrefabImporter) -> (artifact id: 'e67002b9a03bce75ed67fc8aa41b7c4e') in 0.0061632 seconds
+Start importing Assets/Prefabs/Construction/Incompletes/Window_wall_incomplete.prefab using Guid(1d6e052f43496cd4d89fd31eac8fcc7b) (PrefabImporter) -> (artifact id: '7b8f70b171a3950d4b9b828e1fbd5491') in 0.0059372 seconds
+Refreshing native plugins compatible for Editor in 5.86 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=5cc67eb5aa6e87947b796653d3c38af4): Total: 0.113 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Original_assets/Walls/semIncomplete/Window_wall_semincomplete.fbx using Guid(4cae17640af682d45969dfe34170d8eb) (FBXImporter) -> (artifact id: '747b56883f75a01845476f7b8c103ed2') in 0.0299148 seconds
+Start importing Assets/Prefabs/Construction/Semincompletes/Window_Wall_semincomplete.prefab using Guid(ae7ed4ae87725af438ad687da77c2c46) (PrefabImporter) -> (artifact id: 'd73d8c1e197d9d24d0950006829dc7ee') in 0.0058064 seconds
+Refreshing native plugins compatible for Editor in 5.83 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=c72230ddedeee8c41a223c82ddbe7a2f): Total: 0.100 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Original_assets/Walls/semIncomplete/Glass_Wall_door_semincomplete.fbx using Guid(692d4f3a73834aa4aa82b13acc853f13) (FBXImporter)Keyframe reduction: Ratio: 14.285716%;
+Keyframe reduction: Ratio: 14.285716%;
+Keyframe reduction: Ratio: 14.285714%;
+Keyframe reduction: Ratio: 18.181818%;
+Keyframe reduction: Ratio: 100.000000%;
+Keyframe reduction: Ratio: 14.285716%;
+Keyframe reduction: Ratio: 22.222223%;
+Keyframe reduction: Ratio: 14.285716%;
+Keyframe reduction: Ratio: 22.222223%;
+Keyframe reduction: Ratio: 14.285714%;
+Keyframe reduction: Ratio: 14.285716%;
+Model 'Glass_Wall_door_semincomplete' contains animation clip 'Sheet.001|Sheet|Door_close.001' which has length of 0 frames (start=0, end=0). It will result in empty animation. 
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string)
+UnityEditor.AssetImporter:SaveAndReimport ()
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:121)
+
+[Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs line 121]
+
+A polygon of Mesh 'Sheet.001' in Assets/Original_assets/Walls/semIncomplete/Glass_Wall_door_semincomplete.fbx is self-intersecting and has been discarded.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string)
+UnityEditor.AssetImporter:SaveAndReimport ()
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:121)
+
+[Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs line 121]
+
+A polygon of Mesh 'Sheet.001' in Assets/Original_assets/Walls/semIncomplete/Glass_Wall_door_semincomplete.fbx is self-intersecting and has been discarded.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:ImportAsset (string,UnityEditor.ImportAssetOptions)
+UnityEditor.AssetDatabase:ImportAsset (string)
+UnityEditor.AssetImporter:SaveAndReimport ()
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:121)
+
+[Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs line 121]
+
+ -> (artifact id: 'b2669c3280af54b9f93099abb987ddf0') in 0.0319691 seconds
+Refreshing native plugins compatible for Editor in 6.18 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=2751516c5a4c0ee49bbdef270cbf8055): Total: 0.098 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Cartel_Se_Vende.fbx using Guid(de5b6ca44162f7e4eb55231387033a0e) (FBXImporter) -> (artifact id: 'b9c62ece1a0452756521dc77fe49e382') in 0.0188696 seconds
+Start importing Assets/Prefabs/Cartel_Se_Vende.prefab using Guid(5d1e0e85ff8660945ae71373dc1b6162) (PrefabImporter) -> (artifact id: '35a0302a63d33d875e32c450f8fca822') in 0.0064098 seconds
+Refreshing native plugins compatible for Editor in 5.74 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=c9179e233a417ad419d26721d460b4ea): Total: 0.086 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Original_assets/furniture/ATM.fbx using Guid(99036f241346ac24198cf8c86a1f7601) (FBXImporter) -> (artifact id: 'b860c0275b76f023a24e2d898a9808a2') in 0.0196003 seconds
+Start importing Assets/Prefabs/Interaction/ATM.prefab using Guid(76d137a5f572d42448a6a9792cb579ab) (PrefabImporter) -> (artifact id: '7657efb5ba6de8a0ae3367ea56afcc5d') in 0.0066074 seconds
+Refreshing native plugins compatible for Editor in 5.99 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=36ede1e3d0411a747bfd8d74c6dc1fe4): Total: 0.088 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Original_assets/New_Cheap_3D_Printer.fbx using Guid(2e64e2f02fad76246b4b810238be7af7) (FBXImporter) -> (artifact id: '62df750a628ca1a7a634a716a5b03acb') in 0.026442 seconds
+Start importing Assets/Prefabs/Printers/New_Cheap_3D_Printer.prefab using Guid(97850e1cfad4b1e489acc1f1cb30f77f) (PrefabImporter) -> (artifact id: 'dd2f2ea1cc2803a190b78a56f7a2cdf0') in 0.0107238 seconds
+Refreshing native plugins compatible for Editor in 6.29 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=a06eef52e137c534cb70612cfba2a7c6): Total: 0.103 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Original_assets/furniture/Sink.fbx using Guid(ddc64156c36b0644fbd017e6943d3b8f) (FBXImporter) -> (artifact id: '722afbad7d573bc2da88e3d380c94c6b') in 0.0221908 seconds
+Start importing Assets/Prefabs/Furniture/Sink.prefab using Guid(79f5a19a3071f71468866210575f7410) (PrefabImporter) -> (artifact id: 'aefef6914c4bee7b4cca775ac80eed7b') in 0.0056541 seconds
+Refreshing native plugins compatible for Editor in 5.90 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=9fb0dff419643594faeec55c05c267fc): Total: 0.089 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Original_assets/furniture/bathtub.fbx using Guid(64c0b641801cf1c45929f4383bef8801) (FBXImporter) -> (artifact id: '376f83775414566968ead10a97a67df3') in 0.0284484 seconds
+Start importing Assets/Prefabs/Furniture/Bathtub.prefab using Guid(1ae48a29825a5f84485307b745b0bbdf) (PrefabImporter) -> (artifact id: '67bdbea18b0b330e686c283aded435d4') in 0.0056964 seconds
+Refreshing native plugins compatible for Editor in 6.37 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=886c1ce639c48754d93f83352be35add): Total: 0.101 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/Materials/ImportedFinishes/Stairs_Oak.mat using Guid(10fa8620d618db14b9ed77c81f5b776d) (NativeFormatImporter) -> (artifact id: '90c60f6710e688c7a70926874878c024') in 0.0041936 seconds
+Start importing Assets/Materials/ImportedFinishes/Window_Wood.mat using Guid(80dc5632a0ab9254185702d717eb002f) (NativeFormatImporter) -> (artifact id: '2e041b1b0f7a84ca160c31148901afc6') in 0.0047716 seconds
+Start importing Assets/Materials/ImportedFinishes/Sink_Cabinet.mat using Guid(b06dd72b02a21974a90506ce27a0ef8c) (NativeFormatImporter) -> (artifact id: '7d6dd7f9f87e5be648a84a65b2fb3652') in 0.004558 seconds
+Start importing Assets/Materials/ImportedFinishes/BathtubLOD_Metal.mat using Guid(c2cc9a460c6eb51448865447afac4b68) (NativeFormatImporter) -> (artifact id: '8bdda9f30eceb890e3528f43554c19ef') in 0.0048772 seconds
+Start importing Assets/Materials/ImportedFinishes/ATM_Surface03.mat using Guid(947da84d905af7845b58482d05732610) (NativeFormatImporter) -> (artifact id: 'a0cb5f1cefb2cb2e02a52ec72593d9ae') in 0.0047247 seconds
+Start importing Assets/Materials/ImportedFinishes/ForSale_Paper.mat using Guid(15371aea96168f644afc1640220825bf) (NativeFormatImporter) -> (artifact id: 'f5675c01fad267522d15ab1cc19539eb') in 0.0040038 seconds
+Start importing Assets/Materials/ImportedFinishes/Bathtub_Metal.mat using Guid(b53e315f2f55f4d448b51ad17357ad61) (NativeFormatImporter) -> (artifact id: 'c4e06a6a188548b27dcedfbe004f8e5d') in 0.0050631 seconds
+Start importing Assets/Materials/ImportedFinishes/Stairs_PaintedGraphite.mat using Guid(89529f591e7e1004fab4d8d922f2ad88) (NativeFormatImporter) -> (artifact id: '114f96f8da3bc90bb811f8c98cac317c') in 0.0043357 seconds
+Start importing Assets/Materials/ImportedFinishes/ForSale_Wood.mat using Guid(99d87429781251242a5b1cc3185815af) (NativeFormatImporter) -> (artifact id: '94c5069fa1a731727711a4f5017fdc69') in 0.0042284 seconds
+Start importing Assets/Materials/ImportedFinishes/ATM_Display.mat using Guid(e994b86ae5c1156458e3647703895190) (NativeFormatImporter) -> (artifact id: '56d62f64878aae98fc09d6e1fac09549') in 0.0044564 seconds
+Start importing Assets/Materials/ImportedFinishes/Player_Hair.mat using Guid(2a90ab2bcef98854a95a2375106e0bea) (NativeFormatImporter) -> (artifact id: '87c975fe63733d33cbad80d5f5b94b93') in 0.0039159 seconds
+Start importing Assets/Materials/ImportedFinishes/GlassDoor_Concrete.mat using Guid(5a4c17c805c526046adbf8d40e87933f) (NativeFormatImporter) -> (artifact id: '3dc1ea00f25d88bec92f7b44c28ed152') in 0.0038801 seconds
+Start importing Assets/Materials/ImportedFinishes/ATM_Surface02.mat using Guid(8b5678624f2e87e47816dd904bb48604) (NativeFormatImporter) -> (artifact id: '42cb723f5398cdc6dabbb87e43e334cd') in 0.0044919 seconds
+Start importing Assets/Materials/ImportedFinishes/Lamp_PaintedGraphite.mat using Guid(9cf493bfe48761b4d965399c03d635f8) (NativeFormatImporter) -> (artifact id: '5223bf3b407b52f4fa40eacd130b787f') in 0.0042081 seconds
+Start importing Assets/Materials/ImportedFinishes/Player_Cloth.mat using Guid(fc52be77ce7a35f4bb80e1ba3af355f3) (NativeFormatImporter) -> (artifact id: 'b9c49c03c4f693b59c217009cfd6dc88') in 0.0042207 seconds
+Start importing Assets/Materials/ImportedFinishes/WindowSemi_Wood.mat using Guid(5e3ac6f2cd10a9a48b5a4684036eeec4) (NativeFormatImporter) -> (artifact id: 'e7987f1d5bc81f7d74e1cbe5cc947df8') in 0.0041991 seconds
+Start importing Assets/Materials/ImportedFinishes/Printer_Housing.mat using Guid(7e631ef547f05e44d96f1ced15db8310) (NativeFormatImporter) -> (artifact id: '4c7de89e75584351e4ea7760dd7392e3') in 0.0040836 seconds
+Start importing Assets/Materials/ImportedFinishes/ATM_Surface01.mat using Guid(df0ae8a85c27f6d448914ea6ec97bb75) (NativeFormatImporter) -> (artifact id: '092f42cf918f0fa1c3160d437f92fb03') in 0.004119 seconds
+Start importing Assets/Materials/ImportedFinishes/Sink_Metal.mat using Guid(ef407acac85a0474cbe65ce57d24622c) (NativeFormatImporter) -> (artifact id: '99e55dbd7fbecdbd992df23e3548c14d') in 0.0043748 seconds
+Start importing Assets/Materials/ImportedFinishes/Player_Skin.mat using Guid(ef59a45ae45f70244bedbc8a1d17d7ab) (NativeFormatImporter) -> (artifact id: 'd90ebaef5b4a4cb7017a3a2966dfdf86') in 0.0041345 seconds
+Refreshing native plugins compatible for Editor in 5.83 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=3776de6bd10068b42be013fa2be99bd6): Total: 0.191 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+PROJECT_REVIEW_PASS Extracted finish: Player_Cloth
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:ValidateImported () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:134)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:125)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Persistent material remap: Player_Cloth
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:ValidateImported () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:136)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:125)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Extracted finish: Player_Hair
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:ValidateImported () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:134)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:125)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Persistent material remap: Player_Hair
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:ValidateImported () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:136)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:125)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Extracted finish: Player_Skin
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:ValidateImported () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:134)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:125)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Persistent material remap: Player_Skin
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:ValidateImported () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:136)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:125)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Extracted finish: Stairs_PaintedGraphite
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:ValidateImported () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:134)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:125)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Persistent material remap: Stairs_PaintedGraphite
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:ValidateImported () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:136)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:125)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Extracted finish: Stairs_Oak
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:ValidateImported () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:134)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:125)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Persistent material remap: Stairs_Oak
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:ValidateImported () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:136)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:125)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Extracted finish: Lamp_PaintedGraphite
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:ValidateImported () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:134)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:125)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Persistent material remap: Lamp_PaintedGraphite
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:ValidateImported () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:136)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:125)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Extracted finish: Window_Wood
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:ValidateImported () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:134)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:125)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Persistent material remap: Window_Wood
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:ValidateImported () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:136)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:125)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Extracted finish: WindowSemi_Wood
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:ValidateImported () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:134)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:125)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Persistent material remap: WindowSemi_Wood
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:ValidateImported () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:136)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:125)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Extracted finish: GlassDoor_Concrete
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:ValidateImported () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:134)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:125)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Persistent material remap: GlassDoor_Concrete
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:ValidateImported () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:136)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:125)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Extracted finish: ForSale_Wood
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:ValidateImported () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:134)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:125)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Persistent material remap: ForSale_Wood
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:ValidateImported () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:136)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:125)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Extracted finish: ForSale_Paper
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:ValidateImported () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:134)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:125)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Persistent material remap: ForSale_Paper
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:ValidateImported () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:136)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:125)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Extracted finish: ATM_Surface01
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:ValidateImported () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:134)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:125)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Persistent material remap: ATM_Surface01
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:ValidateImported () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:136)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:125)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Extracted finish: ATM_Surface02
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:ValidateImported () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:134)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:125)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Persistent material remap: ATM_Surface02
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:ValidateImported () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:136)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:125)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Extracted finish: ATM_Surface03
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:ValidateImported () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:134)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:125)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Persistent material remap: ATM_Surface03
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:ValidateImported () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:136)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:125)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Extracted finish: ATM_Display
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:ValidateImported () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:134)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:125)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Persistent material remap: ATM_Display
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:ValidateImported () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:136)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:125)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Extracted finish: Printer_Housing
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:ValidateImported () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:134)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:125)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Persistent material remap: Printer_Housing
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:ValidateImported () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:136)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:125)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Extracted finish: Sink_Cabinet
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:ValidateImported () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:134)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:125)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Persistent material remap: Sink_Cabinet
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:ValidateImported () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:136)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:125)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Extracted finish: Sink_Metal
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:ValidateImported () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:134)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:125)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Persistent material remap: Sink_Metal
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:ValidateImported () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:136)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:125)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Extracted finish: Bathtub_Metal
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:ValidateImported () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:134)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:125)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Persistent material remap: Bathtub_Metal
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:ValidateImported () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:136)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:125)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Extracted finish: BathtubLOD_Metal
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:ValidateImported () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:134)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:125)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Persistent material remap: BathtubLOD_Metal
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:ValidateImported () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:136)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:125)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_IMPORTED_FINISHES_OK
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:ApplyImportedFinishes () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:126)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 126)
+
+Batchmode quit successfully invoked - shutting down!
+Curl error 42: Callback aborted
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input System polling thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-adm_mgarciajavier-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-adm_mgarciajavier channel disconnected successfully.
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+Exiting batchmode successfully now!
+Exiting without the bug reporter. Application will terminate with return code 0

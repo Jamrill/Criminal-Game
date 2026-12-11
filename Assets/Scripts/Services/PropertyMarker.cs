@@ -68,9 +68,8 @@ namespace JuegoCriminal.World
         {
             EnsureServices();
 
-            if (_economy != null)
-                _economy.OnMoneyChanged += HandleMoneyChanged;
-            if (_properties != null) _properties.OnOwnershipChanged += HandleOwnershipChanged;
+            if (_economy != null) { _economy.OnBankMoneyChanged -= HandleMoneyChanged; _economy.OnBankMoneyChanged += HandleMoneyChanged; }
+            if (_properties != null) { _properties.OnOwnershipChanged -= HandleOwnershipChanged; _properties.OnOwnershipChanged += HandleOwnershipChanged; }
 
             if (interactableObject != null)
                 interactableObject.AddInteractionListener(BuyFromInteraction);
@@ -79,7 +78,7 @@ namespace JuegoCriminal.World
         private void OnDisable()
         {
             if (_economy != null)
-                _economy.OnMoneyChanged -= HandleMoneyChanged;
+                _economy.OnBankMoneyChanged -= HandleMoneyChanged;
             if (_properties != null) _properties.OnOwnershipChanged -= HandleOwnershipChanged;
 
             if (interactableObject != null)
@@ -93,23 +92,26 @@ namespace JuegoCriminal.World
 
         private void EnsureServices()
         {
-            if (_economy == null)
+            var local = JuegoCriminal.Player.PlayerContext.Local;
+            var nextEconomy = local ? local.Economy : null;
+            var nextProperties = local ? local.Properties : null;
+            if (_economy != nextEconomy)
             {
-                Bootstrapper app = Bootstrapper.Instance;
-                _economy = app != null ? app.EconomyService : null;
-
-                if (_economy == null)
-                    _economy = FindAnyObjectByType<EconomyService>();
+                if (_economy) _economy.OnBankMoneyChanged -= HandleMoneyChanged;
+                _economy = nextEconomy;
+                if (_economy && isActiveAndEnabled) _economy.OnBankMoneyChanged += HandleMoneyChanged;
             }
-
-            if (_properties == null)
+            if (_properties != nextProperties)
             {
-                Bootstrapper app = Bootstrapper.Instance;
-                _properties = app != null ? app.PropertyService : null;
-
-                if (_properties == null)
-                    _properties = FindAnyObjectByType<PropertyService>();
+                if (_properties) _properties.OnOwnershipChanged -= HandleOwnershipChanged;
+                _properties = nextProperties;
+                if (_properties && isActiveAndEnabled) _properties.OnOwnershipChanged += HandleOwnershipChanged;
             }
+        }
+        private void Update()
+        {
+            var local = JuegoCriminal.Player.PlayerContext.Local;
+            if ((local ? local.Properties : null) != _properties) { EnsureServices(); RefreshState(); }
         }
 
         private void HandleMoneyChanged(int money)
@@ -119,7 +121,9 @@ namespace JuegoCriminal.World
 
         public void BuyFromInteraction()
         {
-            TryBuy();
+            var actor = interactableObject ? interactableObject.CurrentInteractor : null;
+            var properties = JuegoCriminal.Player.PlayerContext.PropertiesFor(actor);
+            if (properties && properties.TryBuy(propertyId, price)) RefreshState();
         }
 
         private void HandleOwnershipChanged(int id)
@@ -163,8 +167,8 @@ namespace JuegoCriminal.World
         {
             EnsureServices();
 
-            bool owned = IsOwned;
-            int money = _economy != null ? _economy.Money : 0;
+            bool owned = _properties && _properties.IsOwnedByAnyone(propertyId);
+            int money = _economy != null ? _economy.BankMoney : 0;
             int currentPrice=_properties ? _properties.GetPurchasePrice(propertyId,price) : price;
             bool canAfford = money >= currentPrice;
 

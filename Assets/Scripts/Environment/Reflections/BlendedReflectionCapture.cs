@@ -18,6 +18,8 @@ namespace JuegoCriminal.Core
         private float nextCapture;
         private float blendElapsed;
         private bool blending;
+        private float nextBlend;
+        public bool Capturing=>renderId>=0;
         private bool failed;
         private bool geometryChangedDuringCapture;
         private Vector3 zonePosition, zoneSize, capturePosition;
@@ -35,7 +37,7 @@ namespace JuegoCriminal.Core
             capture = go.AddComponent<ReflectionProbe>();
             capture.mode = ReflectionProbeMode.Realtime;
             capture.refreshMode = ReflectionProbeRefreshMode.ViaScripting;
-            capture.timeSlicingMode = ReflectionProbeTimeSlicingMode.AllFacesAtOnce;
+            capture.timeSlicingMode = ReflectionProbeTimeSlicingMode.IndividualFaces;
             capture.resolution = resolution;
             capture.hdr = true;
             capture.cullingMask = mask;
@@ -101,12 +103,12 @@ namespace JuegoCriminal.Core
                 1f/Mathf.Max(.0001f,Mathf.Abs(scale.y)),1f/Mathf.Max(.0001f,Mathf.Abs(scale.z)));
         }
 
-        public void Tick(float interval, float duration)
+        public bool Tick(float interval, float duration, bool allowCapture=true)
         {
-            if (failed) return;
+            if (failed) return false;
             if (renderId >= 0)
             {
-                if (!capture.IsFinishedRendering(renderId)) return;
+                if (!capture.IsFinishedRendering(renderId)) return false;
                 renderId = -1;
                 captureOwner = null;
                 if(geometryChangedDuringCapture)
@@ -134,17 +136,19 @@ namespace JuegoCriminal.Core
             if (blending)
             {
                 blendElapsed += Time.deltaTime;
+                if(Time.unscaledTime<nextBlend)return false;
+                nextBlend=Time.unscaledTime+.1f;
                 float t = Mathf.Clamp01(blendElapsed / Mathf.Max(0.2f, duration));
                 if (!ReflectionProbe.BlendCubemap(previous, next, Mathf.SmoothStep(0f, 1f, t), Output))
                 {
                     failed = true;
                     Debug.LogWarning("Reflection crossfade unsupported; keeping the last capture.", capture);
-                    return;
+                    return false;
                 }
                 blending = t < 1f;
                 Output.IncrementUpdateCount();
             }
-            if (!blending && captureOwner == null && Time.time >= nextCapture)
+            if (allowCapture && !blending && captureOwner == null && Time.time >= nextCapture)
             {
                 captureOwner = this;
                 renderId = capture.RenderProbe(next);
@@ -153,7 +157,9 @@ namespace JuegoCriminal.Core
                     captureOwner = null;
                     nextCapture = Time.time + interval;
                 }
+                else return true;
             }
+            return false;
         }
 
         private static RenderTexture NewCube(int resolution, string name)

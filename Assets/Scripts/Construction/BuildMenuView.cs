@@ -32,6 +32,7 @@ namespace JuegoCriminal.Construction
         void ClearKeyboardSelection()
         {
             var events=EventSystem.current;var selected=events?events.currentSelectedGameObject:null;
+            if(selected && selected.GetComponentInParent<TMP_InputField>())return;
             if(selected && selected.transform.IsChildOf(transform))events.SetSelectedGameObject(null);
         }
         public void RefreshCatalogPrices()
@@ -63,6 +64,7 @@ namespace JuegoCriminal.Construction
                 buildButton=null;buildLabel=null;propertiesButton=null;propertiesPanel=null;
                 JuegoCriminal.UI.TabletLayout.Create(this);
             }
+            if(tablet)JuegoCriminal.UI.TabletLayout.EnsurePropertyBrowsing(tablet);
             if(hudPropertiesButton)hudPropertiesButton.gameObject.SetActive(false);
             if(!contextPrompt)
             {
@@ -70,6 +72,7 @@ namespace JuegoCriminal.Construction
                 var r=contextPrompt.rectTransform;r.anchorMin=r.anchorMax=r.pivot=new Vector2(1,0);r.anchoredPosition=new Vector2(-38,38);r.sizeDelta=new Vector2(340,54);
             }
             contextPrompt.gameObject.SetActive(false);
+            JuegoCriminal.UI.PlayerStatusHUD.Ensure(this);
         }
         // Legacy/fallback creation is optional: an authored prefab may deliberately
         // omit a navigation button or label. Runtime must not recreate it.

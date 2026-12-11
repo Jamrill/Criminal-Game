@@ -109,6 +109,7 @@ namespace JuegoCriminal.UI
             EnsureTabletBinding();
             contentRoot.Find("Binding_Tablet").SetAsLastSibling();
             Help("NormalPointerHelp",T("Move mouse: camera · Right click: toggle aiming","Mover ratón: cámara · Clic derecho: activar / desactivar apuntado"),60);
+            Help("BankInteractionHelp",T("{0} near an ATM: deposit all cash", "{0} cerca de un cajero: ingresar todo el efectivo",GameInput.GetBindingDisplayString(GameInputAction.Interact,0)),48);
             Header("ConstructionControlsHeader",T("CONSTRUCTION","CONSTRUCCIÓN")).SetAsLastSibling();
             void Row(string name,GameInputAction action,int binding)
             {

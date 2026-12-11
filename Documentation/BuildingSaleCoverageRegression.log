@@ -1,0 +1,1223 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.3/staging' branch; Version is '6000.3.8f1 (1c7db571dde0) revision 1867189'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26200) Professional' Language: 'es' Physical Memory: 15750 MB
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-adm_mgarciajavier" at "2026-11-30T11:35:29.6815625Z"
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-11-30T11:35:29Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.3.8f1\Editor\Unity.exe
+-batchmode
+-quit
+-projectPath
+C:/Users/adm_mgarciajavier/Documents/Unity projects/Criminal-Game
+-executeMethod
+BuildingSaleValidation.Regressions
+-logFile
+Documentation/BuildingSaleCoverageRegression.log
+Successfully changed project path to: C:/Users/adm_mgarciajavier/Documents/Unity projects/Criminal-Game
+C:/Users/adm_mgarciajavier/Documents/Unity projects/Criminal-Game
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+Player connection [19524]  Target information:
+
+Player connection [19524]  * "[IP] 169.254.83.107 [Port] 55504 [Flags] 2 [Guid] 1132740896 [EditorId] 1132740896 [Version] 1048832 [Id] WindowsEditor(7,SEP02003ECP4) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [19524]  * "[IP] 10.102.110.143 [Port] 55504 [Flags] 2 [Guid] 1132740896 [EditorId] 1132740896 [Version] 1048832 [Id] WindowsEditor(7,SEP02003ECP4) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [19524] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [19524] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-22312" after 0.4 seconds.
+[Licensing::Module] Licensing is not yet initialized.
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.17.4+4293ba1
+  Session Id:              bc58917c54834a7590cabbd92e824c5d
+  Correlation Id:          e2b570ace844e376c5bd04664eacdf0f
+  External correlation Id: 6826688300655511050
+  Machine Id:              /vGJGymoPSYuLyiSLmM/5/OP03Q=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-adm_mgarciajavier" (connect: 0.00s, validation: 0.02s, handshake: 1.69s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-adm_mgarciajavier-notifications" at "2026-11-30T11:35:31.3864232Z"
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 6872099004708-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 1.71s
+[Licensing::Module] Licensing is initialized (took 0.92s).
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 3.19 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.3.8f1 (1c7db571dde0)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.3.8f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/adm_mgarciajavier/Documents/Unity projects/Criminal-Game/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: AMD Radeon(TM) Graphics (ID=0x1638)
+    Vendor:   ATI
+    VRAM:     7875 MB
+    Driver:   31.0.21921.1000
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.3.8f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.3.8f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.3.8f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56312
+Using cacheserver namespaces - metadata:defaultmetadata, artifacts:defaultartifacts
+Using cacheserver namespaces - metadata:defaultmetadata, artifacts:defaultartifacts
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.8f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.002823 seconds.
+- Loaded All Assemblies, in  0.433 seconds
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.448 seconds
+Domain Reload Profiling: 876ms
+	BeginReloadAssembly (156ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (40ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (54ms)
+	LoadAllAssembliesAndSetupDomain (166ms)
+		LoadAssemblies (151ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (162ms)
+			TypeCache.Refresh (160ms)
+				TypeCache.ScanAssembly (147ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (0ms)
+	FinalizeReload (448ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (408ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (52ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (95ms)
+			ProcessInitializeOnLoadAttributes (172ms)
+			ProcessInitializeOnLoadMethodAttributes (85ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+Package Manager log level set to [2]
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 61 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.ai.navigation@2.0.10 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.ai.navigation@c33a115e9883)
+    com.unity.collab-proxy@2.11.3 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.collab-proxy@e566cd3e7623)
+    com.unity.formats.fbx@5.1.5 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.formats.fbx@86d1698ebb13)
+    com.unity.ide.rider@3.0.39 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.ide.rider@4504839d03f7)
+    com.unity.ide.visualstudio@2.0.26 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.ide.visualstudio@a99d56dec63f)
+    com.unity.inputsystem@1.18.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.inputsystem@57d0e36f6123)
+    com.unity.postprocessing@3.5.1 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.postprocessing@4a41da475b74)
+    com.unity.timeline@1.8.10 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.timeline@7f8b2fb101b6)
+    com.unity.visualscripting@1.9.9 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.visualscripting@191c0d7e3b69)
+    com.unity.searcher@4.9.4 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.searcher@d45a78918735)
+    com.autodesk.fbx@5.1.3 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.autodesk.fbx@90432ec06ab5)
+    com.unity.burst@1.8.27 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.burst@973857688024)
+    com.unity.mathematics@1.3.3 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.mathematics@19a9377c4ffa)
+    com.unity.collections@2.6.2 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.collections@aea9d3bd5e19)
+    com.unity.nuget.mono-cecil@1.11.6 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff)
+    com.unity.test-framework.performance@3.2.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.test-framework.performance@0840f58e4562)
+  Built-in packages:
+    com.unity.multiplayer.center@1.0.1 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.multiplayer.center@f01f4ba8d00a)
+    com.unity.render-pipelines.universal@17.3.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.render-pipelines.universal@a6e30d1f59f5)
+    com.unity.shadergraph@17.3.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.shadergraph@d44b48771ebb)
+    com.unity.test-framework@1.6.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.test-framework@0b7a23ab2e1d)
+    com.unity.ugui@2.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.ugui@bb329a87fcdc)
+    com.unity.modules.accessibility@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.particlesystem@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.screencapture@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.terrain@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tilemap@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.ui@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.vr@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.vr)
+    com.unity.modules.wind@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.ext.nunit@2.0.5 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.ext.nunit@d8c07649098d)
+    com.unity.render-pipelines.core@17.3.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.render-pipelines.core@d6dfd1e235d5)
+    com.unity.render-pipelines.universal-config@17.0.3 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.render-pipelines.universal-config@8dc1aab4af1d)
+  Embedded packages:
+    com.rlabrecque.steamworks.net@file:C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Packages\com.rlabrecque.steamworks.net (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Packages\com.rlabrecque.steamworks.net)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.04 seconds
+[ScriptCompilation] Requested script compilation because: Assetdatabase observed changes in script compilation related files
+Starting: C:\Program Files\Unity\Hub\Editor\6000.3.8f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/adm_mgarciajavier/Documents/Unity projects/Criminal-Game
+DisplayProgressbar: Compiling Scripts
+ExitCode: 0 Duration: 3s838ms
+[742/952    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[944/952    2s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
+Assets\Scripts\Player\PlayerLocomotionAnimation.cs(19,56): warning CS0414: The field 'PlayerLocomotionAnimation.diagonalBodyAngle' is assigned but its value is never used
+[945/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+[946/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll, with 138 defines and 341 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[947/952    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+[948/952    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+[949/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll, with 140 defines and 322 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[950/952    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[951/952    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+*** Tundra build success (3.74 seconds), 9 items updated, 952 evaluated
+Assets\Scripts\Player\PlayerLocomotionAnimation.cs(19,56): warning CS0414: The field 'PlayerLocomotionAnimation.diagonalBodyAngle' is assigned but its value is never used
+AssetDatabase: script compilation time: 4.529388s
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  1.103 seconds
+Refreshing native plugins compatible for Editor in 5.59 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 6.02 ms, found 5 plugins.
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  3.553 seconds
+Domain Reload Profiling: 4647ms
+	BeginReloadAssembly (366ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (13ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (166ms)
+	RebuildCommonClasses (39ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (39ms)
+	LoadAllAssembliesAndSetupDomain (637ms)
+		LoadAssemblies (511ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (266ms)
+			TypeCache.Refresh (174ms)
+				TypeCache.ScanAssembly (163ms)
+			BuildScriptInfoCaches (76ms)
+			ResolveRequiredComponents (12ms)
+	FinalizeReload (3554ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (3218ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (23ms)
+			SetLoadedEditorAssemblies (5ms)
+			BeforeProcessingInitializeOnLoad (194ms)
+			ProcessInitializeOnLoadAttributes (2848ms)
+			ProcessInitializeOnLoadMethodAttributes (131ms)
+			AfterProcessingInitializeOnLoad (16ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (22ms)
+Refreshing native plugins compatible for Editor in 6.93 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=1a63b23d7138e614eaa9754cda590a72): Total: 10.350 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=4132 ms
+		Asset DB Callback time: managed=457 ms, native=59 ms
+		Scripting: domain reloads=1, domain reload time=1103 ms, compile time=4531 ms, other=65 ms
+		Project Asset Count: scripts=1505, non-scripts=3465
+		Asset File Changes: new=0, changed=4, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokeCustomDependenciesCallbacks: 0.001ms
+	InvokePackagesCallback: 53.039ms
+	ApplyChangesToAssetFolders: 0.854ms
+	Scan: 135.860ms
+	OnSourceAssetsModified: 0.898ms
+	CategorizeAssetsWithTransientArtifact: 61.963ms
+	ProcessAssetsWithTransientArtifactChanges: 90.907ms
+	CategorizeAssets: 69.870ms
+	ImportOutOfDateAssets: 3574.696ms (-958.704ms without children)
+		CompileScripts: 4531.251ms
+		ReloadNativeAssets: 0.025ms
+		UnloadImportedAssets: 1.035ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.735ms
+		InitializingProgressBar: 0.000ms
+		PostProcessAllAssetNotificationsAddChangedAssets: 0.000ms
+		OnDemandSchedulerStart: 0.353ms
+	PostProcessAllAssets: 458.928ms
+	Hotreload: 9.562ms
+	GatherAllCurrentPrimaryArtifactRevisions: 0.002ms
+	UnloadStreamsBegin: 2.800ms
+	PersistCurrentRevisions: 0.144ms
+	UnloadStreamsEnd: 0.003ms
+	GenerateScriptTypeHashes: 4.788ms
+	Untracked: 5889.973ms
+
+Application.AssetDatabase Initial Refresh End
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.06 seconds
+Scanning for USB devices : 5.454ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-Criminal Bussines
+Unloading 31 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6911 unused Assets / (7.3 MB). Loaded Objects now: 7765.
+Memory consumption went from 230.9 MB to 223.6 MB.
+Total: 16.242400 ms (FindLiveObjects: 1.262000 ms CreateObjectMapping: 1.528200 ms MarkObjects: 9.379700 ms  DeleteObjects: 4.069200 ms)
+
+Opening scene 'Assets/Scenes/10_World_City.unity'
+Unloading 187 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/10_World_City.unity'
+	Deserialize:            471.232 ms
+	Integration:            686.148 ms
+	Integration of assets:  63.296 ms
+	Thread Wait Time:       -0.034 ms
+	Total Operation Time:   1220.642 ms
+Unloading 4 unused Assets / (1.8 KB). Loaded Objects now: 26881.
+Memory consumption went from 296.1 MB to 296.1 MB.
+Total: 14.945000 ms (FindLiveObjects: 2.678600 ms CreateObjectMapping: 1.313500 ms MarkObjects: 10.847300 ms  DeleteObjects: 0.103300 ms)
+
+FOUNDATION_COVERAGE rooms=40 missingFloor=3,33786E-06 missingRoof=0
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomConstructionValidation:FoundationCoverage () (at Assets/Scripts/Construction/Tools/Validation/RoomConstructionValidation.cs:66)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/RoomConstructionValidation.cs Line: 66)
+
+Unloading 104 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 3498 unused Assets / (61.7 MB). Loaded Objects now: 7787.
+Memory consumption went from 284.3 MB to 222.6 MB.
+Total: 17.177900 ms (FindLiveObjects: 0.850900 ms CreateObjectMapping: 0.964200 ms MarkObjects: 8.992400 ms  DeleteObjects: 6.368400 ms)
+
+FOUNDATION_COVERAGE_OK
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomConstructionValidation:FoundationCoverage () (at Assets/Scripts/Construction/Tools/Validation/RoomConstructionValidation.cs:85)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/RoomConstructionValidation.cs Line: 85)
+
+ROOM_USE PASS: Main_Door_Housing preserves the imported origin, transform and doorway bounds
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomUseValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs:14)
+RoomUseValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs:22)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs Line: 14)
+
+ROOM_USE PASS: Prefab does not share a fixed unit identity
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomUseValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs:14)
+RoomUseValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs:27)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs Line: 14)
+
+ROOM_USE PASS: Main_Door_Commercial preserves the imported origin, transform and doorway bounds
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomUseValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs:14)
+RoomUseValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs:22)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs Line: 14)
+
+ROOM_USE PASS: Prefab does not share a fixed unit identity
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomUseValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs:14)
+RoomUseValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs:27)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs Line: 14)
+
+ROOM_USE PASS: Predominant bathroom furniture determines the room type
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomUseValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs:14)
+RoomUseValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs:30)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs Line: 14)
+
+ROOM_USE PASS: Living, dining and kitchen coexist in an open-plan room
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomUseValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs:14)
+RoomUseValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs:32)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs Line: 14)
+
+ROOM_USE PASS: Living/dining combination remains valid without a kitchen
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomUseValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs:14)
+RoomUseValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs:34)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs Line: 14)
+
+ROOM_USE PASS: Predominant shop furniture is not counted as a complete home
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomUseValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs:14)
+RoomUseValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs:36)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs Line: 14)
+
+Opening scene 'Assets/Scenes/10_World_City.unity'
+Unloading 204 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/10_World_City.unity'
+	Deserialize:            164.571 ms
+	Integration:            432.322 ms
+	Integration of assets:  10.594 ms
+	Thread Wait Time:       -0.006 ms
+	Total Operation Time:   607.481 ms
+Unloading 3 unused Assets / (1.3 KB). Loaded Objects now: 26908.
+Memory consumption went from 290.1 MB to 290.1 MB.
+Total: 17.597000 ms (FindLiveObjects: 3.805700 ms CreateObjectMapping: 1.151500 ms MarkObjects: 12.522500 ms  DeleteObjects: 0.116400 ms)
+
+ROOM_USE PASS: Actual building detects Bathroom
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomUseValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs:14)
+RoomUseValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs:41)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs Line: 14)
+
+ROOM_USE PASS: Actual building detects Bedroom
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomUseValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs:14)
+RoomUseValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs:41)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs Line: 14)
+
+ROOM_USE PASS: Actual building detects Shop
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomUseValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs:14)
+RoomUseValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs:41)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs Line: 14)
+
+ROOM_USE actual type=None rooms=9
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomUseValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs:42)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs Line: 42)
+
+ROOM_USE actual type=Bathroom rooms=10
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomUseValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs:42)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs Line: 42)
+
+ROOM_USE actual type=Shop rooms=2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomUseValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs:42)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs Line: 42)
+
+ROOM_USE actual type=Living, Dining, Kitchen rooms=3
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomUseValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs:42)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs Line: 42)
+
+ROOM_USE actual type=Bedroom rooms=16
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomUseValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs:42)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs Line: 42)
+
+Unloading 49 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 3525 unused Assets / (58.4 MB). Loaded Objects now: 7787.
+Memory consumption went from 278.5 MB to 220.1 MB.
+Total: 13.802800 ms (FindLiveObjects: 0.594600 ms CreateObjectMapping: 0.622900 ms MarkObjects: 7.347400 ms  DeleteObjects: 5.236700 ms)
+
+ROOM_USE PASS: Main door excludes common hall while internal doors connect the home
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomUseValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs:14)
+RoomUseValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs:62)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs Line: 14)
+
+ROOM_USE PASS: Required bathroom is reported per home, not from a neighbouring space
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomUseValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs:14)
+RoomUseValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs:63)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs Line: 14)
+
+ROOM_USE PASS: A bathroom in common areas cannot complete the home
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomUseValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs:14)
+RoomUseValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs:65)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs Line: 14)
+
+ROOM_USE PASS: Save/load preserves the principal entrance identity, category, name and interior side
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomUseValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs:14)
+RoomUseValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs:71)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs Line: 14)
+
+ROOM_USE PASS: Unit identity does not replace the construction parent plot identity
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomUseValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs:14)
+RoomUseValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs:73)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs Line: 14)
+
+ROOM_USE PASS: Old construction records remain ordinary doors without invented ownership
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomUseValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs:14)
+RoomUseValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs:75)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs Line: 14)
+
+ROOM_USE PASS: New units skip owned IDs and deleted entrances retained in saves
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomUseValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs:14)
+RoomUseValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs:78)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs Line: 14)
+
+ROOM_USE PASS: The saved identity counter prevents reuse after reload
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomUseValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs:14)
+RoomUseValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs:80)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs Line: 14)
+
+ROOM_USE PASS: An alternate doorway into the common hall invalidates the private boundary
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomUseValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs:14)
+RoomUseValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs:82)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs Line: 14)
+
+ROOM_USE PASS: Removing the bypass restores the private boundary
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomUseValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs:14)
+RoomUseValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs:84)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs Line: 14)
+
+ROOM_USE PASS: Overlapping principal entrances are rejected instead of sharing private rooms
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomUseValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs:14)
+RoomUseValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs:87)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs Line: 14)
+
+ROOM_USE_VALIDATION_OK
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomUseValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs:89)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs Line: 89)
+
+Opening scene 'Assets/Scenes/10_World_City.unity'
+Unloading 182 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/10_World_City.unity'
+	Deserialize:            218.419 ms
+	Integration:            417.530 ms
+	Integration of assets:  25.700 ms
+	Thread Wait Time:       0.033 ms
+	Total Operation Time:   661.682 ms
+Unloading 3 unused Assets / (1.3 KB). Loaded Objects now: 26881.
+Memory consumption went from 295.8 MB to 295.8 MB.
+Total: 13.646500 ms (FindLiveObjects: 2.807700 ms CreateObjectMapping: 1.242900 ms MarkObjects: 9.527500 ms  DeleteObjects: 0.067400 ms)
+
+SALE_BEGIN initial topology
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BuildingSaleValidation:Time (string,System.Action) (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:14)
+BuildingSaleValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:30)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs Line: 14)
+
+SALE_TIME initial topology ms=244,92
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BuildingSaleValidation:Time (string,System.Action) (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:14)
+BuildingSaleValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:30)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs Line: 14)
+
+SALE_BEGIN initial rooms
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BuildingSaleValidation:Time (string,System.Action) (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:14)
+BuildingSaleValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:30)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs Line: 14)
+
+SALE_TIME initial rooms ms=85,13
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BuildingSaleValidation:Time (string,System.Action) (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:14)
+BuildingSaleValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:30)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs Line: 14)
+
+SALE_VARIANTS_MATCH_REFERENCE count=318
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BuildingSaleValidation:CheckVariants (JuegoCriminal.Construction.BuildPlot) (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:60)
+BuildingSaleValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:31)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs Line: 60)
+
+SALE_TARGET furniture Mostrador, atención hacia entrada
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BuildingSaleValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:37)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs Line: 37)
+
+SALE_BEGIN furniture transaction
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BuildingSaleValidation:Time (string,System.Action) (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:14)
+BuildingSaleValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:38)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs Line: 14)
+
+SALE_TIME furniture transaction ms=13,26
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BuildingSaleValidation:Time (string,System.Action) (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:14)
+BuildingSaleValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:38)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs Line: 14)
+
+SALE_BEGIN furniture topology
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BuildingSaleValidation:Time (string,System.Action) (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:14)
+BuildingSaleValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:39)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs Line: 14)
+
+SALE_TIME furniture topology ms=292,04
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BuildingSaleValidation:Time (string,System.Action) (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:14)
+BuildingSaleValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:39)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs Line: 14)
+
+SALE_VARIANTS_MATCH_REFERENCE count=318
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BuildingSaleValidation:CheckVariants (JuegoCriminal.Construction.BuildPlot) (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:60)
+BuildingSaleValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:40)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs Line: 60)
+
+SALE_BEGIN furniture rooms
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BuildingSaleValidation:Time (string,System.Action) (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:14)
+BuildingSaleValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:41)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs Line: 14)
+
+SALE_TIME furniture rooms ms=57,47
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BuildingSaleValidation:Time (string,System.Action) (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:14)
+BuildingSaleValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:41)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs Line: 14)
+
+SALE_STATE rooms=40 objects=1141 warning=
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BuildingSaleValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:42)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs Line: 42)
+
+SALE_TARGET wall local pared 1
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BuildingSaleValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:37)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs Line: 37)
+
+SALE_BEGIN wall transaction
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BuildingSaleValidation:Time (string,System.Action) (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:14)
+BuildingSaleValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:38)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs Line: 14)
+
+SALE_TIME wall transaction ms=0,29
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BuildingSaleValidation:Time (string,System.Action) (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:14)
+BuildingSaleValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:38)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs Line: 14)
+
+SALE_BEGIN wall topology
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BuildingSaleValidation:Time (string,System.Action) (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:14)
+BuildingSaleValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:39)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs Line: 14)
+
+SALE_TIME wall topology ms=207,96
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BuildingSaleValidation:Time (string,System.Action) (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:14)
+BuildingSaleValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:39)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs Line: 14)
+
+SALE_VARIANTS_MATCH_REFERENCE count=317
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BuildingSaleValidation:CheckVariants (JuegoCriminal.Construction.BuildPlot) (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:60)
+BuildingSaleValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:40)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs Line: 60)
+
+SALE_BEGIN wall rooms
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BuildingSaleValidation:Time (string,System.Action) (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:14)
+BuildingSaleValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:41)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs Line: 14)
+
+SALE_TIME wall rooms ms=39,32
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BuildingSaleValidation:Time (string,System.Action) (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:14)
+BuildingSaleValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:41)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs Line: 14)
+
+SALE_STATE rooms=39 objects=1140 warning=
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BuildingSaleValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:42)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs Line: 42)
+
+SALE_TARGET floor Escalera 1 apoyo/desembarco
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BuildingSaleValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:37)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs Line: 37)
+
+SALE_BEGIN floor transaction
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BuildingSaleValidation:Time (string,System.Action) (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:14)
+BuildingSaleValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:38)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs Line: 14)
+
+SALE_TIME floor transaction ms=0,23
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BuildingSaleValidation:Time (string,System.Action) (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:14)
+BuildingSaleValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:38)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs Line: 14)
+
+SALE_BEGIN floor topology
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BuildingSaleValidation:Time (string,System.Action) (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:14)
+BuildingSaleValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:39)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs Line: 14)
+
+SALE_TIME floor topology ms=218,39
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BuildingSaleValidation:Time (string,System.Action) (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:14)
+BuildingSaleValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:39)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs Line: 14)
+
+SALE_VARIANTS_MATCH_REFERENCE count=317
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BuildingSaleValidation:CheckVariants (JuegoCriminal.Construction.BuildPlot) (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:60)
+BuildingSaleValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:40)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs Line: 60)
+
+SALE_BEGIN floor rooms
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BuildingSaleValidation:Time (string,System.Action) (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:14)
+BuildingSaleValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:41)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs Line: 14)
+
+SALE_TIME floor rooms ms=52,35
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BuildingSaleValidation:Time (string,System.Action) (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:14)
+BuildingSaleValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:41)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs Line: 14)
+
+SALE_STATE rooms=39 objects=1139 warning=
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BuildingSaleValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:42)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs Line: 42)
+
+BUILDING_SALE_VALIDATION_OK
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BuildingSaleValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:44)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:17)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs Line: 44)
+
+BUILDING_SALE_REGRESSIONS_OK
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BuildingSaleValidation:Regressions () (at Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs:18)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs Line: 18)
+
+Batchmode quit successfully invoked - shutting down!
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input System polling thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-adm_mgarciajavier-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-adm_mgarciajavier channel disconnected successfully.
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+Exiting batchmode successfully now!
+Exiting without the bug reporter. Application will terminate with return code 0

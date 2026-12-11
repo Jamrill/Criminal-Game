@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.IO;
+using System.Linq;
 using UnityEngine;
 using JuegoCriminal.Inventory;
 
@@ -8,13 +9,15 @@ namespace JuegoCriminal.Services
 {
     public readonly struct PlayerSaveState
     {
+        public string PlayerId { get; }
         public Vector3 Position { get; }
         public float Yaw { get; }
         public float Pitch { get; }
         public bool HasLookRotation { get; }
 
-        public PlayerSaveState(Vector3 position, float yaw, float pitch, bool hasLookRotation)
+        public PlayerSaveState(Vector3 position, float yaw, float pitch, bool hasLookRotation, string playerId = null)
         {
+            PlayerId = playerId;
             Position = position;
             Yaw = yaw;
             Pitch = pitch;
@@ -25,6 +28,7 @@ namespace JuegoCriminal.Services
     public readonly struct PlayerLoadState
     {
         public int Index { get; }
+        public string PlayerId { get; }
         public Vector3 Position { get; }
         public float Yaw { get; }
         public float Pitch { get; }
@@ -35,9 +39,10 @@ namespace JuegoCriminal.Services
             Vector3 position,
             float yaw,
             float pitch,
-            bool hasLookRotation)
+            bool hasLookRotation, string playerId = null)
         {
             Index = index;
+            PlayerId = playerId;
             Position = position;
             Yaw = yaw;
             Pitch = pitch;
@@ -59,10 +64,18 @@ namespace JuegoCriminal.Services
     [Serializable]
     public sealed class SaveData
     {
-        public const int CurrentVersion = 7;
+        public const int CurrentVersion = 13;
+        public string worldId;
+        public string hostSteamId;
+        public OrganizationSaveData organization;
 
         public int version = CurrentVersion;
+        public PlayerSaveData[] players = Array.Empty<PlayerSaveData>();
+        public BankAccountData[] bankAccounts = Array.Empty<BankAccountData>();
+        public string[] positionPlayerIds = new string[MaxPlayers];
         public int money = 1000;
+        public int bankMoney;
+        public PropertyNicknameData[] propertyNicknames = Array.Empty<PropertyNicknameData>();
         public string lastScene = "10_World_City";
 
         public int[] ownedProperties = new int[0];
@@ -71,6 +84,10 @@ namespace JuegoCriminal.Services
         public string[] equippedItemIds = Array.Empty<string>();
         public PrinterSaveState[] printers = Array.Empty<PrinterSaveState>();
         public JuegoCriminal.Construction.BuildRecord[] buildings = Array.Empty<JuegoCriminal.Construction.BuildRecord>();
+        // Monotonic identities: selling an entrance must not recycle its ownership ID.
+        public int nextPropertyUnitId = 1000000;
+        public double propertyMarketHours;
+        public PropertyOffer[] propertyOffers=Array.Empty<PropertyOffer>();
 
         // Compat (puedes quitarlo más adelante)
         public float playerX;
@@ -94,6 +111,13 @@ namespace JuegoCriminal.Services
         public string displayName = "";
         public string gameMode = "Single"; // "Single" o "Coop"
         public string lastPlayedUtc = "";  // DateTime.UtcNow.ToString("o")
+    }
+
+    [Serializable]
+    public sealed class PropertyNicknameData
+    {
+        public int propertyId;
+        public string nickname;
     }
 
     [Serializable]
@@ -126,7 +150,31 @@ namespace JuegoCriminal.Services
         public SaveData Current { get; private set; }
         public bool HasCurrentGame => Current != null && IsValidSlotId(Current.slotId);
         public int CurrentSlotId => HasCurrentGame ? Current.slotId : -1;
-        public int CurrentMoney => Current != null ? Current.money : 0;
+        public int CurrentMoney => GetPlayerData()?.money ?? 0;
+        public int CurrentBankMoney => GetBankAccount()?.balance ?? 0;
+        public string GetPropertyNickname(int propertyId, string playerId = null)
+        {
+            if(GetPropertyOwnership(playerId)?.propertyNicknames==null)return string.Empty;
+            foreach(var item in GetPropertyOwnership(playerId).propertyNicknames)if(item!=null&&item.propertyId==propertyId)return item.nickname??string.Empty;
+            return string.Empty;
+        }
+
+        public bool SetPropertyNickname(int propertyId,string nickname, string playerId = null)
+        {
+            if(!HasCurrentGame||propertyId<0)return false;
+            nickname=(nickname??string.Empty).Trim();if(nickname.Length>32)nickname=nickname.Substring(0,32);
+            var items=GetPropertyOwnership(playerId).propertyNicknames??Array.Empty<PropertyNicknameData>();
+            int index=Array.FindIndex(items,item=>item!=null&&item.propertyId==propertyId);
+            if(index>=0)
+            {
+                if(items[index].nickname==nickname)return false;
+                if(string.IsNullOrWhiteSpace(nickname))GetPropertyOwnership(playerId).propertyNicknames=items.Where((_,i)=>i!=index).ToArray();
+                else items[index].nickname=nickname;
+            }
+            else if(!string.IsNullOrWhiteSpace(nickname))GetPropertyOwnership(playerId).propertyNicknames=items.Append(new PropertyNicknameData{propertyId=propertyId,nickname=nickname}).ToArray();
+            else return false;
+            return true;
+        }
         public void UpdateBuildingStates(string scene, JuegoCriminal.Construction.BuildRecord[] records)
         {
             if (Current == null) return;
@@ -279,6 +327,7 @@ namespace JuegoCriminal.Services
         // ---------- Slots reales ----------
         public bool SaveSlot(int slotId)
         {
+            if(JuegoCriminal.Networking.SteamCoopSession.IsGuest)return false;
             if (Current == null)
             {
                 Debug.LogWarning("[SaveService] SaveSlot called but Current is null");
@@ -422,6 +471,7 @@ namespace JuegoCriminal.Services
                 Current.py[i] = state.Position.y;
                 Current.pz[i] = state.Position.z;
                 Current.hasPos[i] = true;
+                Current.positionPlayerIds[i] = string.IsNullOrEmpty(state.PlayerId) ? LegacyPlayerId(i) : state.PlayerId;
 
                 if (state.HasLookRotation && IsFinite(state.Yaw) && IsFinite(state.Pitch))
                 {
@@ -446,20 +496,20 @@ namespace JuegoCriminal.Services
             return SaveSlot(Current.slotId);
         }
 
-        public IReadOnlyList<InventoryPlacement> GetInventoryPlacements()
+        public IReadOnlyList<InventoryPlacement> GetInventoryPlacements(string playerId = null)
         {
-            return Current?.inventoryItems ?? Array.Empty<InventoryPlacement>();
+            return GetPlayerData(playerId)?.inventoryItems ?? Array.Empty<InventoryPlacement>();
         }
 
-        public bool UpdateInventoryPlacements(IReadOnlyList<InventoryPlacement> placements)
+        public bool UpdateInventoryPlacements(IReadOnlyList<InventoryPlacement> placements, string playerId = null)
         {
             if (Current == null) return false;
             int count = placements?.Count ?? 0;
-            Current.inventoryItems = new InventoryPlacement[count];
+            GetPlayerData(playerId).inventoryItems = new InventoryPlacement[count];
             for (int i = 0; i < count; i++)
             {
                 InventoryPlacement source = placements[i];
-                Current.inventoryItems[i] = new InventoryPlacement
+                GetPlayerData(playerId).inventoryItems[i] = new InventoryPlacement
                 {
                     instanceId = source.instanceId,
                     itemId = source.itemId,
@@ -472,14 +522,14 @@ namespace JuegoCriminal.Services
             return true;
         }
 
-        public IReadOnlyList<string> GetEquippedItemIds() => Current?.equippedItemIds ?? Array.Empty<string>();
+        public IReadOnlyList<string> GetEquippedItemIds(string playerId = null) => GetPlayerData(playerId)?.equippedItemIds ?? Array.Empty<string>();
 
-        public bool UpdateEquippedItemIds(IReadOnlyList<string> itemIds)
+        public bool UpdateEquippedItemIds(IReadOnlyList<string> itemIds, string playerId = null)
         {
             if (Current == null) return false;
             int count = itemIds?.Count ?? 0;
-            Current.equippedItemIds = new string[count];
-            for (int i = 0; i < count; i++) Current.equippedItemIds[i] = itemIds[i];
+            GetPlayerData(playerId).equippedItemIds = new string[count];
+            for (int i = 0; i < count; i++) GetPlayerData(playerId).equippedItemIds[i] = itemIds[i];
             return true;
         }
 
@@ -537,60 +587,184 @@ namespace JuegoCriminal.Services
                     new Vector3(Current.px[i], Current.py[i], Current.pz[i]),
                     Current.playerYaw[i],
                     Current.cameraPitch[i],
-                    Current.hasLookRotation[i]
+                    Current.hasLookRotation[i], Current.positionPlayerIds[i]
                 ));
             }
 
             return result;
         }
 
-        public bool TrySpendMoney(int amount, out int remainingMoney)
+        public bool TrySpendMoney(int amount, out int remainingMoney, string playerId = null)
         {
-            remainingMoney = CurrentMoney;
+            remainingMoney = GetPlayerData(playerId)?.money ?? 0;
 
             if (Current == null)
                 return false;
 
             int normalizedAmount = NormalizePositiveAmount(amount);
-            if (Current.money < normalizedAmount)
+            if (GetPlayerData(playerId).money < normalizedAmount)
                 return false;
 
-            Current.money -= normalizedAmount;
-            remainingMoney = Current.money;
+            GetPlayerData(playerId).money -= normalizedAmount;
+            remainingMoney = GetPlayerData(playerId).money;
             return true;
         }
 
-        public int AddMoney(int amount)
+        public int AddMoney(int amount, string playerId = null)
         {
             if (Current == null)
                 return 0;
 
             int normalizedAmount = NormalizePositiveAmount(amount);
-            long result = (long)Current.money + normalizedAmount;
-            Current.money = (int)Math.Min(result, int.MaxValue);
-            return Current.money;
+            long result = (long)GetPlayerData(playerId).money + normalizedAmount;
+            GetPlayerData(playerId).money = (int)Math.Min(result, int.MaxValue);
+            return GetPlayerData(playerId).money;
         }
 
-        public bool IsPropertyOwned(int propertyId)
+        public bool TryDepositCash(int amount, string playerId = null)
+        {
+            if(!HasCurrentGame || amount<=0 || GetPlayerData(playerId).money<amount || GetBankAccount(playerId)==null || GetBankAccount(playerId).balance<0 ||
+                (long)GetBankAccount(playerId).balance+amount>int.MaxValue)return false;
+            // Both balances change together. Never clamp one side of a transfer.
+            GetPlayerData(playerId).money-=amount;
+            GetBankAccount(playerId).balance+=amount;
+            BankChanged?.Invoke(GetBankAccount(playerId).accountId);
+            return true;
+        }
+
+        public int LoseCashOnDeath(string playerId = null)
+        {
+            if(!HasCurrentGame)return 0;
+            int lost=GetPlayerData(playerId).money;GetPlayerData(playerId).money=0;
+            return lost; // bankMoney is intentionally untouched.
+        }
+
+        public bool IsPropertyOwned(int propertyId, string playerId = null)
         {
             if (Current == null || propertyId < 0)
                 return false;
 
-            Current.ownedProperties = NormalizeOwnedProperties(Current.ownedProperties);
-            return Array.IndexOf(Current.ownedProperties, propertyId) >= 0;
+            GetPropertyOwnership(playerId).ownedProperties = NormalizeOwnedProperties(GetPropertyOwnership(playerId).ownedProperties);
+            return Array.IndexOf(GetPropertyOwnership(playerId).ownedProperties, propertyId) >= 0;
         }
 
-        public bool TryAddOwnedProperty(int propertyId)
+        public bool TryAddOwnedProperty(int propertyId, string playerId = null)
         {
-            if (Current == null || propertyId < 0 || IsPropertyOwned(propertyId))
+            if (Current == null || propertyId < 0 || IsPropertyOwnedByAnyone(propertyId))
                 return false;
 
-            int[] properties = Current.ownedProperties;
+            int[] properties = GetPropertyOwnership(playerId).ownedProperties;
             int oldLength = properties.Length;
             Array.Resize(ref properties, oldLength + 1);
             properties[oldLength] = propertyId;
-            Current.ownedProperties = properties;
+            GetPropertyOwnership(playerId).ownedProperties = properties;
             return true;
+        }
+
+
+        public const string HostPlayerId = "host";
+        public string LocalPlayerId { get; private set; } = HostPlayerId;
+        public event Action<string> BankChanged;
+        internal void NotifyBankChanged(string accountId)=>BankChanged?.Invoke(accountId);
+        public PropertyOwnershipData GetPropertyOwnership(string playerId=null)
+        {
+            var player=GetPlayerData(playerId);
+            if(player==null)return null;
+            return Current.gameMode=="Coop"&&Current.organization!=null&&Array.IndexOf(Current.organization.memberIds,player.playerId)>=0
+                ?(PropertyOwnershipData)Current.organization:player;
+        }
+        public static string LegacyPlayerId(int index) => index == 0 ? HostPlayerId : "player-" + index;
+        public void SetLocalPlayer(string playerId)
+        {
+            if (string.IsNullOrWhiteSpace(playerId)) throw new ArgumentException(nameof(playerId));
+            LocalPlayerId = playerId;
+        }
+        public PlayerSaveData GetPlayerData(string playerId = null)
+        {
+            if (Current == null) return null;
+            playerId = string.IsNullOrEmpty(playerId) ? LocalPlayerId : playerId;
+            var data = Array.Find(Current.players, p => p.playerId == playerId);
+            if (data != null) return data;
+            data = new PlayerSaveData { playerId = playerId, bankAccountId = "personal:" + playerId };
+            Current.players = Current.players.Append(data).ToArray();
+            Current.bankAccounts = Current.bankAccounts.Append(new BankAccountData {
+                accountId = data.bankAccountId, ownerId = playerId, memberIds = new[] { playerId }
+            }).ToArray();
+            if(Current.gameMode=="Coop")CoopOrganization.Normalize(Current);
+            return data;
+        }
+        public BankAccountData GetBankAccount(string playerId = null)
+        {
+            var player = GetPlayerData(playerId);
+            return player == null ? null : Array.Find(Current.bankAccounts,
+                a => a.accountId == player.bankAccountId && Array.IndexOf(a.memberIds, player.playerId) >= 0);
+        }
+        // Explicit membership grant followed by opt-in selection; no implicit balance transfer.
+        public bool GrantBankAccess(string ownerId, string accountId, string memberId)
+        {
+            if (!HasCurrentGame || string.IsNullOrWhiteSpace(memberId)) return false;
+            var account = Array.Find(Current.bankAccounts, a => a.accountId == accountId && a.ownerId == ownerId);
+            if (account == null || Array.IndexOf(account.memberIds, memberId) >= 0) return false;
+            account.memberIds = account.memberIds.Append(memberId).ToArray();
+            return true;
+        }
+        public bool SelectBankAccount(string playerId, string accountId)
+        {
+            if (!HasCurrentGame || string.IsNullOrWhiteSpace(playerId)) return false;
+            if(Current.gameMode=="Coop"&&accountId!=Current.organization?.bankAccountId)return false;
+            var account = Array.Find(Current.bankAccounts, a => a.accountId == accountId && Array.IndexOf(a.memberIds, playerId) >= 0);
+            if (account == null) return false;
+            GetPlayerData(playerId).bankAccountId = accountId;
+            BankChanged?.Invoke(accountId);
+            return true;
+        }
+        public bool IsPropertyOwnedByAnyone(int propertyId) =>
+            Current != null && ((Current.organization!=null&&Array.IndexOf(Current.organization.ownedProperties,propertyId)>=0)||Array.Exists(Current.players, p => Array.IndexOf(p.ownedProperties, propertyId) >= 0));
+
+        private void NormalizePlayers(SaveData data)
+        {
+            data.players ??= Array.Empty<PlayerSaveData>();
+            data.bankAccounts ??= Array.Empty<BankAccountData>();
+            if (data.players.Length == 0)
+            {
+                data.players = new[] { new PlayerSaveData {
+                    playerId = HostPlayerId, money = data.money, inventoryItems = data.inventoryItems,
+                    inventoryColumns = data.inventoryColumns, equippedItemIds = data.equippedItemIds,
+                    ownedProperties = data.ownedProperties, propertyNicknames = data.propertyNicknames,
+                    bankAccountId = "personal:" + HostPlayerId
+                }};
+                data.bankAccounts = new[] { new BankAccountData {
+                    accountId = "personal:" + HostPlayerId, ownerId = HostPlayerId,
+                    memberIds = new[] { HostPlayerId }, balance = data.bankMoney
+                }};
+            }
+            data.players = data.players.Where(p => p != null && !string.IsNullOrWhiteSpace(p.playerId))
+                .GroupBy(p => p.playerId).Select(g => g.First()).ToArray();
+            data.bankAccounts = data.bankAccounts.Where(a => a != null && !string.IsNullOrWhiteSpace(a.accountId))
+                .GroupBy(a => a.accountId).Select(g => g.First()).ToArray();
+            foreach (var account in data.bankAccounts)
+            {
+                account.balance = Math.Max(0, account.balance);
+                account.memberIds = (account.memberIds ?? Array.Empty<string>()).Append(account.ownerId).Distinct().ToArray();
+            }
+            foreach (var player in data.players)
+            {
+                player.money = Math.Max(0, player.money);
+                player.ownedProperties = NormalizeOwnedProperties(player.ownedProperties);
+                player.propertyNicknames ??= Array.Empty<PropertyNicknameData>();
+                player.inventoryItems ??= Array.Empty<InventoryPlacement>();
+                player.equippedItemIds ??= Array.Empty<string>();
+                if (!Array.Exists(data.bankAccounts, a => a.accountId == player.bankAccountId && Array.IndexOf(a.memberIds, player.playerId) >= 0))
+                {
+                    player.bankAccountId = "personal:" + player.playerId;
+                    if (!Array.Exists(data.bankAccounts, a => a.accountId == player.bankAccountId))
+                        data.bankAccounts = data.bankAccounts.Append(new BankAccountData {
+                            accountId = player.bankAccountId, ownerId = player.playerId, memberIds = new[] { player.playerId }
+                        }).ToArray();
+                }
+            }
+            for (int i = 0; i < data.positionPlayerIds.Length; i++)
+                if (string.IsNullOrEmpty(data.positionPlayerIds[i])) data.positionPlayerIds[i] = LegacyPlayerId(i);
         }
 
         // ---------- Internos ----------
@@ -784,11 +958,18 @@ namespace JuegoCriminal.Services
 
             MigrateData(data);
 
+            // Older saves have no bank field: it deserializes as zero. Preserve
+            // their existing cash instead of resetting it to the new-game amount.
+            data.money=Mathf.Max(0,data.money);
+            data.bankMoney=Mathf.Max(0,data.bankMoney);
+
             data.ownedProperties = NormalizeOwnedProperties(data.ownedProperties);
+            data.propertyNicknames ??= Array.Empty<PropertyNicknameData>();
             data.inventoryItems ??= Array.Empty<InventoryPlacement>();
             data.equippedItemIds ??= Array.Empty<string>();
             data.printers ??= Array.Empty<PrinterSaveState>();
             data.buildings ??= Array.Empty<JuegoCriminal.Construction.BuildRecord>();
+            data.positionPlayerIds = ResizeArray(data.positionPlayerIds, SaveData.MaxPlayers);
             data.px = ResizeArray(data.px, SaveData.MaxPlayers);
             data.py = ResizeArray(data.py, SaveData.MaxPlayers);
             data.pz = ResizeArray(data.pz, SaveData.MaxPlayers);
@@ -836,6 +1017,9 @@ namespace JuegoCriminal.Services
             if (string.IsNullOrWhiteSpace(data.displayName) && IsValidSlotId(data.slotId))
                 data.displayName = $"Slot {data.slotId}";
 
+            NormalizePlayers(data);
+            if(string.IsNullOrEmpty(data.worldId))data.worldId=Guid.NewGuid().ToString("N");
+            if(data.gameMode=="Coop")CoopOrganization.Normalize(data);
             data.version = SaveData.CurrentVersion;
             return true;
         }

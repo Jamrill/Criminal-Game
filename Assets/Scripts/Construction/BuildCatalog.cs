@@ -13,6 +13,8 @@ namespace JuegoCriminal.Construction
         public GameObject prefab;
         public Bounds bounds;
         public bool hiddenInMenu;
+        [Tooltip("Permit this decoration/equipment on the rooftop. Walls and stairs still obey the storey limit.")]
+        public bool allowedOnRooftop;
         [Min(0)] public int price;
         public BuildMount mount;
         [Tooltip("Reserved 4x4 cells along the prefab's local X/Z axes. Rotation rotates this footprint.")]
@@ -21,6 +23,9 @@ namespace JuegoCriminal.Construction
         public float guideFrontYaw;
         [Tooltip("Access arrows relative to Guide Front Yaw. Select Front and Back for furniture accessible from both long sides.")]
         public BuildAccessSides guideAccessSides=BuildAccessSides.Front;
+        [Header("Room classification")]
+        public RoomUse roomUse;
+        [Min(1)] public int roomUseWeight=1;
         [Tooltip("Hueco disponible en el marco de colocacion del prefab; solo paredes con hueco de puerta.")]
         public Bounds doorway;
         public bool IsOpening => prefab && (prefab.name.StartsWith("Wall_door_hole",StringComparison.OrdinalIgnoreCase) || prefab.name.StartsWith("Window_Wall",StringComparison.OrdinalIgnoreCase));

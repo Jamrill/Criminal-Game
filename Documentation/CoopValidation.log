@@ -1,0 +1,2257 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.3/staging' branch; Version is '6000.3.8f1 (1c7db571dde0) revision 1867189'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Channel LicenseClient-adm_mgarciajavier doesn't exist
+OS: 'Windows 11  (10.0.26200) Professional' Language: 'es' Physical Memory: 15750 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-11-27T09:34:00Z
+[Licensing::Module] Successfully launched the LicensingClient (PId: 20392)
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.3.8f1\Editor\Unity.exe
+-batchmode
+-nographics
+-quit
+-projectPath
+C:/Users/adm_mgarciajavier/Documents/Unity projects/Criminal-Game
+-executeMethod
+CoopValidation.Run
+-logFile
+Documentation/CoopValidation.log
+Successfully changed project path to: C:/Users/adm_mgarciajavier/Documents/Unity projects/Criminal-Game
+C:/Users/adm_mgarciajavier/Documents/Unity projects/Criminal-Game
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+Player connection [1372]  Target information:
+
+Player connection [1372]  * "[IP] 169.254.83.107 [Port] 55504 [Flags] 2 [Guid] 2035062320 [EditorId] 2035062320 [Version] 1048832 [Id] WindowsEditor(7,SEP02003ECP4) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [1372]  * "[IP] 10.102.110.143 [Port] 55504 [Flags] 2 [Guid] 2035062320 [EditorId] 2035062320 [Version] 1048832 [Id] WindowsEditor(7,SEP02003ECP4) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [1372] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [1372] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-adm_mgarciajavier" at "2026-11-27T09:34:01.4551715Z"
+[Package Manager] Connected to IPC stream "Upm-10764" after 0.7 seconds.
+[Licensing::Module] Licensing is not yet initialized.
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.17.4+4293ba1
+  Session Id:              185e94aa62524f51a575896d39f16fe3
+  Correlation Id:          64195507414c73702968b8681e136985
+  External correlation Id: 7102894693360671528
+  Machine Id:              /vGJGymoPSYuLyiSLmM/5/OP03Q=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-adm_mgarciajavier" (connect: 0.86s, validation: 0.10s, handshake: 2.24s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-adm_mgarciajavier-notifications" at "2026-11-27T09:34:03.7952248Z"
+[Licensing::Module] Connected to LicensingClient (PId: 20392, launch time: 0.01, total connection time: 3.19s)
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 6872099004708-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.01
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 3.26s
+[Licensing::Module] Licensing is initialized (took 1.85s).
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 10.92 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.3.8f1 (1c7db571dde0)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.3.8f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/adm_mgarciajavier/Documents/Unity projects/Criminal-Game/Assets
+Forcing GfxDevice: Null
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+NullGfxDevice:
+    Version:  NULL 1.0 [1.0]
+    Renderer: Null Device
+    Vendor:   Unity Technologies
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.3.8f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.3.8f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.3.8f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56764
+Using cacheserver namespaces - metadata:defaultmetadata, artifacts:defaultartifacts
+Using cacheserver namespaces - metadata:defaultmetadata, artifacts:defaultartifacts
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.8f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.004257 seconds.
+- Loaded All Assemblies, in  0.700 seconds
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.543 seconds
+Domain Reload Profiling: 1236ms
+	BeginReloadAssembly (281ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (11ms)
+	RebuildCommonClasses (60ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (103ms)
+	LoadAllAssembliesAndSetupDomain (235ms)
+		LoadAssemblies (263ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (229ms)
+			TypeCache.Refresh (225ms)
+				TypeCache.ScanAssembly (202ms)
+			BuildScriptInfoCaches (1ms)
+			ResolveRequiredComponents (1ms)
+	FinalizeReload (545ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (491ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (67ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (103ms)
+			ProcessInitializeOnLoadAttributes (201ms)
+			ProcessInitializeOnLoadMethodAttributes (115ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+Package Manager log level set to [2]
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 61 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.ai.navigation@2.0.10 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.ai.navigation@c33a115e9883)
+    com.unity.collab-proxy@2.11.3 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.collab-proxy@e566cd3e7623)
+    com.unity.formats.fbx@5.1.5 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.formats.fbx@86d1698ebb13)
+    com.unity.ide.rider@3.0.39 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.ide.rider@4504839d03f7)
+    com.unity.ide.visualstudio@2.0.26 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.ide.visualstudio@a99d56dec63f)
+    com.unity.inputsystem@1.18.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.inputsystem@57d0e36f6123)
+    com.unity.postprocessing@3.5.1 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.postprocessing@4a41da475b74)
+    com.unity.timeline@1.8.10 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.timeline@7f8b2fb101b6)
+    com.unity.visualscripting@1.9.9 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.visualscripting@191c0d7e3b69)
+    com.unity.searcher@4.9.4 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.searcher@d45a78918735)
+    com.autodesk.fbx@5.1.3 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.autodesk.fbx@90432ec06ab5)
+    com.unity.burst@1.8.27 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.burst@973857688024)
+    com.unity.mathematics@1.3.3 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.mathematics@19a9377c4ffa)
+    com.unity.collections@2.6.2 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.collections@aea9d3bd5e19)
+    com.unity.nuget.mono-cecil@1.11.6 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff)
+    com.unity.test-framework.performance@3.2.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.test-framework.performance@0840f58e4562)
+  Built-in packages:
+    com.unity.multiplayer.center@1.0.1 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.multiplayer.center@f01f4ba8d00a)
+    com.unity.render-pipelines.universal@17.3.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.render-pipelines.universal@a6e30d1f59f5)
+    com.unity.shadergraph@17.3.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.shadergraph@d44b48771ebb)
+    com.unity.test-framework@1.6.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.test-framework@0b7a23ab2e1d)
+    com.unity.ugui@2.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.ugui@bb329a87fcdc)
+    com.unity.modules.accessibility@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.particlesystem@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.screencapture@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.terrain@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tilemap@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.ui@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.vr@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.vr)
+    com.unity.modules.wind@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.ext.nunit@2.0.5 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.ext.nunit@d8c07649098d)
+    com.unity.render-pipelines.core@17.3.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.render-pipelines.core@d6dfd1e235d5)
+    com.unity.render-pipelines.universal-config@17.0.3 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.render-pipelines.universal-config@8dc1aab4af1d)
+  Embedded packages:
+    com.rlabrecque.steamworks.net@file:C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Packages\com.rlabrecque.steamworks.net (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Packages\com.rlabrecque.steamworks.net)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.05 seconds
+[ScriptCompilation] Requested script compilation because: Assetdatabase observed changes in script compilation related files
+Starting: C:\Program Files\Unity\Hub\Editor\6000.3.8f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/adm_mgarciajavier/Documents/Unity projects/Criminal-Game
+DisplayProgressbar: Compiling Scripts
+ExitCode: 4 Duration: 0s407ms
+Rebuilding DAG because FileSignature timestamp changed: Library/Bee/1900b0aE-inputdata.json
+*** Tundra requires additional run (0.29 seconds), 0 items updated, 531 evaluated
+Starting: C:\Program Files\Unity\Hub\Editor\6000.3.8f1\Editor\Data\netcorerun\netcorerun.exe "C:\Program Files\Unity\Hub\Editor\6000.3.8f1\Editor\Data\Tools\BuildPipeline\ScriptCompilationBuildProgram.exe" "Library/Bee/1900b0aE.dag.json" "Library/Bee/1900b0aE-inputdata.json" "Library\Bee\buildprogram0.traceevents"
+WorkingDir: C:/Users/adm_mgarciajavier/Documents/Unity projects/Criminal-Game
+ExitCode: 0 Duration: 1s18ms
+Starting: C:\Program Files\Unity\Hub\Editor\6000.3.8f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --dagfilejson="Library\Bee\1900b0aE.dag.json" --profile="Library/Bee/backend2.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/adm_mgarciajavier/Documents/Unity projects/Criminal-Game
+ExitCode: 0 Duration: 17s
+Finished compiling graph: 956 nodes, 17678 flattened edges (14682 ToBuild, 150 ToUse), maximum node priority 1001
+[178/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/UnityEditor.TestRunner.rsp
+[180/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.Mathematics.rsp
+[188/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/UnityEngine.UI.rsp
+[189/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/UnityEngine.TestRunner.rsp
+[194/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.Collections.rsp
+[195/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.InputSystem.rsp
+[196/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.Burst.rsp
+[197/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/UnityEditor.UI.rsp
+[213/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Core.Runtime.rsp
+[216/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.Collections.CodeGen.rsp
+[217/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.Burst.CodeGen.rsp
+[221/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.Core.rsp
+[224/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.GPUDriven.Runtime.rsp
+[231/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Core.Runtime.Shared.rsp
+[236/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.UnifiedRayTracing.Runtime.rsp
+[237/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipeline.Universal.ShaderLibrary.rsp
+[239/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Universal.Config.Runtime.rsp
+[248/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.Flow.rsp
+[252/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.Core.Editor.rsp
+[268/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.Postprocessing.Runtime.rsp
+[275/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.Searcher.Editor.rsp
+[277/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Core.Editor.rsp
+[278/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.ShaderGraph.Utilities.rsp
+[281/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Universal.Runtime.rsp
+[282/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.State.rsp
+[286/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.Flow.Editor.rsp
+[290/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.InternalAPIEngineBridge.004.rsp
+[293/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.AI.Navigation.rsp
+[294/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.AI.Navigation.Editor.ConversionSystem.rsp
+[295/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.Timeline.rsp
+[296/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.Postprocessing.Editor.rsp
+[310/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.Mathematics.Editor.rsp
+[318/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Core.Editor.Shared.rsp
+[319/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Universal.2D.Runtime.rsp
+[320/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.ShaderGraph.Editor.rsp
+[323/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.Burst.Editor.rsp
+[324/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.TextMeshPro.rsp
+[327/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.Formats.Fbx.Runtime.rsp
+[328/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.AI.Navigation.Editor.rsp
+[330/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.Timeline.Editor.rsp
+[337/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.Multiplayer.Center.Common.rsp
+[354/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Autodesk.Fbx.rsp
+[384/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Universal.Editor.rsp
+[385/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.PlasticSCM.Editor.rsp
+[386/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/com.rlabrecque.steamworks.net.rsp
+[387/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.Rider.Editor.rsp
+[388/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.State.Editor.rsp
+[389/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.VisualStudio.Editor.rsp
+[390/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Universal.2D.Editor.Overrides.rsp
+[391/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Universal.Shaders.rsp
+[392/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.Rendering.LightTransport.Editor.rsp
+[393/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.TextMeshPro.Editor.rsp
+[394/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.SettingsProvider.Editor.rsp
+[395/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Core.ShaderLibrary.rsp
+[396/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.Shared.Editor.rsp
+[397/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.AI.Navigation.Updater.rsp
+[398/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.Multiplayer.Center.Editor.rsp
+[399/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/UnityEditor.UI.Analytics.rsp
+[412/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.Collections.Editor.rsp
+[413/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.Formats.Fbx.Editor.rsp
+[414/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.InputSystem.ForUI.rsp
+[418/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.rsp
+[424/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/PPv2URPConverters.rsp
+[427/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Autodesk.Fbx.Editor.rsp
+[441/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.PerformanceTesting.rsp
+[442/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.rsp
+[447/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/com.rlabrecque.steamworks.net.editor.rsp
+[448/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Autodesk.Fbx.BuildTestAssets.rsp
+[449/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.InputSystem.TestFramework.rsp
+[450/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.DocCodeExamples.rsp
+[451/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.CollabProxy.Editor.rsp
+[452/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.InputSystem.DocCodeSamples.rsp
+[453/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.rsp
+[454/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.PerformanceTesting.Editor.rsp
+[455/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Unity.PlasticSCM.Editor.Entities.rsp
+[456/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/9870516708743257357.rsp
+[457/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/4691676790321305727.rsp
+[458/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/14764843831747241594.rsp
+[459/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/5803490648119114145.rsp
+[460/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/14832617886295879631.rsp
+[461/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/1418726328684876121.rsp
+[462/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/13803227643786574021.rsp
+[463/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/13909235412005675431.rsp
+[464/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/10397561839769426034.rsp
+[465/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/7606483801609891643.rsp
+[466/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/2897256077774953845.rsp
+[467/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/13168698087097753381.rsp
+[468/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/2157608619508796868.rsp
+[469/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/10142702499866438521.rsp
+[470/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/17346584914308636752.rsp
+[471/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/10010842633742469623.rsp
+[472/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/4014436084419441659.rsp
+[473/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/13686715218353603589.rsp
+[474/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/5249134988916615986.rsp
+[475/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/3064155424177982801.rsp
+[476/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/8899139255040401798.rsp
+[477/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/17525389461119239690.rsp
+[478/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/18218310762646611085.rsp
+[479/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/11294775302662683298.rsp
+[480/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/5916180605834378387.rsp
+[481/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/10411718816959651794.rsp
+[482/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/1237274906319909237.rsp
+[483/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/15611487661579288874.rsp
+[484/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/15085861467720516389.rsp
+[485/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/11609355203541698906.rsp
+[486/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/10678863128556690338.rsp
+[487/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/9362519405459664194.rsp
+[488/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/10571807241835812913.rsp
+[489/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/5546506141355401238.rsp
+[490/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/12248871281822510316.rsp
+[491/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/6841316898876630997.rsp
+[492/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/14566447020836459352.rsp
+[493/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/14814235663552238418.rsp
+[494/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/10292501669419677951.rsp
+[495/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/15312589170787849123.rsp
+[496/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/16285879237017002407.rsp
+[497/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/3938377011463375229.rsp
+[498/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/12808675674847790379.rsp
+[499/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/2781082588993088484.rsp
+[500/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/9111662996337956171.rsp
+[501/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/1488387367365330867.rsp
+[502/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/8863518860715653438.rsp
+[503/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/15394042617203071315.rsp
+[504/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/9675442845102135732.rsp
+[505/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/15183149355271759364.rsp
+[506/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/11820488456832421373.rsp
+[507/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/9703144790800738880.rsp
+[508/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/10831531723267835799.rsp
+[509/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/2240406767038398906.rsp
+[510/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/8091954299866237179.rsp
+[511/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/2400031028012695012.rsp
+[512/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/6262281476893245489.rsp
+[513/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/12812556936427222528.rsp
+[514/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/5431015236481864982.rsp
+[515/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/7759033573704817190.rsp
+[516/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/6947401630772442630.rsp
+[517/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/1723042715960067801.rsp
+[518/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/6413563044966999158.rsp
+[519/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/17242669345997350737.rsp
+[520/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/3388064732626934676.rsp
+[521/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/4772145154433932943.rsp
+[522/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/14402696373757716438.rsp
+[523/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/12900333509587573630.rsp
+[524/952    0s] WriteResponseFile Library/Bee/artifacts/rsp/17296387151066238333.rsp
+[524/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/UnityEngine.TestRunner.dll (+2 others) [CacheHit 0a6a427104f8ee6ed161501f206f79b300000000000000000000000000000005]
+[525/952   1795772050s] Csc Library/Bee/artifacts/1900b0aE.dag/UnityEngine.TestRunner.dll (+2 others)
+[527/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/UnityEngine.UI.dll (+2 others) [CacheHit ff9bd01d152743386d6e5af17cc1afb200000000000000000000000000000005]
+[529/952   1795772050s] Csc Library/Bee/artifacts/1900b0aE.dag/UnityEngine.UI.dll (+2 others)
+[532/952    0s] CopyFiles Library/ScriptAssemblies/UnityEngine.TestRunner.pdb
+[533/952    0s] CopyFiles Library/ScriptAssemblies/UnityEngine.TestRunner.dll
+[531/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/UnityEditor.TestRunner.dll (+2 others) [CacheHit 1f9971c269ade3cc98f25d5ff503550600000000000000000000000000000005]
+[534/952   1795772050s] Csc Library/Bee/artifacts/1900b0aE.dag/UnityEditor.TestRunner.dll (+2 others)
+[538/952    0s] CopyFiles Library/ScriptAssemblies/UnityEditor.TestRunner.pdb
+[539/952    0s] CopyFiles Library/ScriptAssemblies/UnityEditor.TestRunner.dll
+[536/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/UnityEditor.UI.dll (+2 others) [CacheHit 642eff4527217adbc96768b5f0e860b500000000000000000000000000000005]
+[540/952   1795772050s] Csc Library/Bee/artifacts/1900b0aE.dag/UnityEditor.UI.dll (+2 others)
+[548/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.InternalAPIEngineBridge.004.dll (+2 others) [CacheHit 583583b985e75cf4b5d544877fdf10ef00000000000000000000000000000005]
+[553/952   1795772051s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.InternalAPIEngineBridge.004.dll (+2 others)
+[549/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.Postprocessing.Runtime.dll (+2 others) [CacheHit ed1271a6888730b839f02ce31e30deda00000000000000000000000000000005]
+[555/952   1795772051s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.Postprocessing.Runtime.dll (+2 others)
+[551/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.InputSystem.dll (+2 others) [CacheHit eb0943db72e3f4a29b931bb87210d86400000000000000000000000000000005]
+[558/952   1795772051s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.InputSystem.dll (+2 others)
+[554/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.Timeline.dll (+2 others) [CacheHit 15e3b063bc29732481ad985e38b8ff5c00000000000000000000000000000005]
+[562/952   1795772051s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.Timeline.dll (+2 others)
+[556/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.ShaderGraph.Utilities.dll (+2 others) [CacheHit 952282043b892e2c6b40ab23de5be5d400000000000000000000000000000005]
+[565/952   1795772051s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.ShaderGraph.Utilities.dll (+2 others)
+[561/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.Mathematics.dll (+2 others) [CacheHit 80d3517d81d76d87876ef4f6d3cbab1c00000000000000000000000000000005]
+[571/952   1795772051s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.Mathematics.dll (+2 others)
+[564/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.Searcher.Editor.dll (+2 others) [CacheHit d4cd3adc7d4f4d3893284450b31d2d2b00000000000000000000000000000005]
+[575/952   1795772051s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.Searcher.Editor.dll (+2 others)
+[569/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.Burst.dll (+2 others) [CacheHit c714076cca028715ccf96d4e10e51f1700000000000000000000000000000005]
+[581/952   1795772051s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.Burst.dll (+2 others)
+[572/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.AI.Navigation.Editor.ConversionSystem.dll (+2 others) [CacheHit c4b6381ee7dfb8fb71b71a35e2c9eace00000000000000000000000000000005]
+[585/952   1795772051s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.AI.Navigation.Editor.ConversionSystem.dll (+2 others)
+[574/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.Postprocessing.Editor.dll (+2 others) [CacheHit cd6a67a633241ae54dd66b17fbbabfa100000000000000000000000000000005]
+[588/952   1795772051s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.Postprocessing.Editor.dll (+2 others)
+[576/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.AI.Navigation.dll (+2 others) [CacheHit c85e9fbbf30879292d2603a29d55906700000000000000000000000000000005]
+[591/952   1795772051s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.AI.Navigation.dll (+2 others)
+[581/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.Multiplayer.Center.Common.dll (+2 others) [CacheHit 6609b763fd5748da6a24a6fe6cfba00400000000000000000000000000000005]
+[581/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.TextMeshPro.dll (+2 others) [CacheHit fd1abb51ecf952582677f38d8934b3ab00000000000000000000000000000005]
+[597/952   1795772051s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.Multiplayer.Center.Common.dll (+2 others)
+[599/952   1795772051s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.TextMeshPro.dll (+2 others)
+[583/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.Core.dll (+2 others) [CacheHit 15c4a3d931091d01c36a7129618e705d00000000000000000000000000000005]
+[601/952   1795772051s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.Core.dll (+2 others)
+[586/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.Mathematics.Editor.dll (+2 others) [CacheHit 174934d243de6e0b73c1723f67c6399a00000000000000000000000000000005]
+[605/952   1795772051s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.Mathematics.Editor.dll (+2 others)
+[588/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.Burst.CodeGen.dll (+2 others) [CacheHit edaf5cdc6c42af34b7c0cdb6f1f6556700000000000000000000000000000005]
+[608/952   1795772051s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.Burst.CodeGen.dll (+2 others)
+[591/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.Burst.Editor.dll (+2 others) [CacheHit ca338bd6f689a95f74a111757443a09900000000000000000000000000000005]
+[612/952   1795772051s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.Burst.Editor.dll (+2 others)
+[596/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.AI.Navigation.Editor.dll (+2 others) [CacheHit e7c95ead60aa105c7705e7d7e40f0c4300000000000000000000000000000005]
+[618/952   1795772051s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.AI.Navigation.Editor.dll (+2 others)
+[609/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.Collections.dll (+2 others) [CacheHit ed909b96c0b453bc6c2e0ae8908c281e00000000000000000000000000000005]
+[632/952   1795772051s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.Collections.dll (+2 others)
+[612/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.Core.Editor.dll (+2 others) [CacheHit 2ead80d3595767e19691521bb2e2605b00000000000000000000000000000005]
+[636/952   1795772052s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.Core.Editor.dll (+2 others)
+[614/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.Flow.dll (+2 others) [CacheHit a69bb91798bfb84c6d46f2a6a4aa0a7b00000000000000000000000000000005]
+[639/952   1795772052s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.Flow.dll (+2 others)
+[616/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.Timeline.Editor.dll (+2 others) [CacheHit f66e9925196b8b0c40632a6db1dd4bae00000000000000000000000000000005]
+[642/952   1795772052s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.Timeline.Editor.dll (+2 others)
+[621/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.Formats.Fbx.Runtime.dll (+2 others) [CacheHit ae664e7e44a4f5903ec786f8b68714a300000000000000000000000000000005]
+[648/952   1795772052s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.Formats.Fbx.Runtime.dll (+2 others)
+[622/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Autodesk.Fbx.dll (+2 others) [CacheHit 1936e5910654d9276ea7d09467a8d17e00000000000000000000000000000005]
+[650/952   1795772052s] Csc Library/Bee/artifacts/1900b0aE.dag/Autodesk.Fbx.dll (+2 others)
+[627/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.Rider.Editor.dll (+2 others) [CacheHit 34733a40968d20a821db64f088e719b300000000000000000000000000000005]
+[656/952   1795772052s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.Rider.Editor.dll (+2 others)
+[628/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.PlasticSCM.Editor.dll (+2 others) [CacheHit 3e9c94ad5a264d267d1c9d7ca2c18a7c00000000000000000000000000000005]
+[658/952   1795772052s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.PlasticSCM.Editor.dll (+2 others)
+[629/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Core.Runtime.dll (+2 others) [CacheHit 62be453202864d488faa6911db33166800000000000000000000000000000005]
+[660/952   1795772052s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Core.Runtime.dll (+2 others)
+[632/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.UnifiedRayTracing.Runtime.dll (+2 others) [CacheHit c7d91fd202c3ee293339046dde8e3dc000000000000000000000000000000005]
+[664/952   1795772052s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.UnifiedRayTracing.Runtime.dll (+2 others)
+[634/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.Collections.CodeGen.dll (+2 others) [CacheHit 2c363f82810a1c2790a88cca2db3bdf000000000000000000000000000000005]
+[634/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.State.dll (+2 others) [CacheHit 74fa06f6f204ea190592b8119ade03cf00000000000000000000000000000005]
+[667/952   1795772052s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.Collections.CodeGen.dll (+2 others)
+[669/952   1795772052s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.State.dll (+2 others)
+[638/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.Flow.Editor.dll (+2 others) [CacheHit e954e36ab408199d081d313f41c6685900000000000000000000000000000005]
+[673/952   1795772052s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.Flow.Editor.dll (+2 others)
+[640/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.Collections.Editor.dll (+2 others) [CacheHit 6a24fec2fe35cfd392b1f374e3bf27f000000000000000000000000000000005]
+[676/952   1795772052s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.Collections.Editor.dll (+2 others)
+[644/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.GPUDriven.Runtime.dll (+2 others) [CacheHit eb26fb441a1543261af87828c5cb1b1200000000000000000000000000000005]
+[681/952   1795772052s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.GPUDriven.Runtime.dll (+2 others)
+[647/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/com.rlabrecque.steamworks.net.dll (+2 others) [CacheHit 3416be37952f6c8b61df5b50fec7b0b600000000000000000000000000000005]
+[685/952   1795772052s] Csc Library/Bee/artifacts/1900b0aE.dag/com.rlabrecque.steamworks.net.dll (+2 others)
+[650/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.VisualStudio.Editor.dll (+2 others) [CacheHit ef3c89c78872a085a9fbfe7d9f7deac300000000000000000000000000000005]
+[689/952   1795772052s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.VisualStudio.Editor.dll (+2 others)
+[651/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Core.Runtime.Shared.dll (+2 others) [CacheHit 16680e8cf2f8a8d870198e6aae54814c00000000000000000000000000000005]
+[691/952   1795772052s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Core.Runtime.Shared.dll (+2 others)
+[653/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Universal.Config.Runtime.dll (+2 others) [CacheHit 24057a967bc311c9b419f6de656a794700000000000000000000000000000005]
+[694/952   1795772052s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Universal.Config.Runtime.dll (+2 others)
+[655/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipeline.Universal.ShaderLibrary.dll (+2 others) [CacheHit ca6888f3b96f9b208f6dba996948278e00000000000000000000000000000005]
+[697/952   1795772052s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipeline.Universal.ShaderLibrary.dll (+2 others)
+[658/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.TextMeshPro.Editor.dll (+2 others) [CacheHit eb47414f77eab0d6e922694d10d92b5f00000000000000000000000000000005]
+[701/952   1795772052s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.TextMeshPro.Editor.dll (+2 others)
+[659/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Core.Editor.dll (+2 others) [CacheHit 125ae72e1ab7998f2335311cdbdc635000000000000000000000000000000005]
+[703/952   1795772053s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Core.Editor.dll (+2 others)
+[663/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.State.Editor.dll (+2 others) [CacheHit f27c272708713ef016158a9cc179e79d00000000000000000000000000000005]
+[708/952   1795772053s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.State.Editor.dll (+2 others)
+[664/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.Formats.Fbx.Editor.dll (+2 others) [CacheHit 92328e0a47f13826805cab62e97cf58c00000000000000000000000000000005]
+[710/952   1795772053s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.Formats.Fbx.Editor.dll (+2 others)
+[667/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.SettingsProvider.Editor.dll (+2 others) [CacheHit 910b42c4f28d92040d54eef76e47fb9100000000000000000000000000000005]
+[714/952   1795772053s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.SettingsProvider.Editor.dll (+2 others)
+[668/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.Rendering.LightTransport.Editor.dll (+2 others) [CacheHit 3fead04e53609cd1ef47d4110bf0a1bd00000000000000000000000000000005]
+[716/952   1795772053s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.Rendering.LightTransport.Editor.dll (+2 others)
+[669/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Universal.Runtime.dll (+2 others) [CacheHit 8f51e10659ba2ce3f9d1b6b5d71d788e00000000000000000000000000000005]
+[718/952   1795772053s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Universal.Runtime.dll (+2 others)
+[672/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Universal.Shaders.dll (+2 others) [CacheHit d86c478849a6ef7fd797e3982815c44f00000000000000000000000000000005]
+[722/952   1795772053s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Universal.Shaders.dll (+2 others)
+[673/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Core.Editor.Shared.dll (+2 others) [CacheHit a5b6005e7cf2b5fbaa987d1d02790ce200000000000000000000000000000005]
+[724/952   1795772053s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Core.Editor.Shared.dll (+2 others)
+[675/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.ShaderGraph.Editor.dll (+2 others) [CacheHit cd5b74bf9d4eb4211a2eaee3d3a7600a00000000000000000000000000000005]
+[727/952   1795772053s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.ShaderGraph.Editor.dll (+2 others)
+[677/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.dll (+2 others) [CacheHit 4ed37f34012f001b6fc64da3873b86fc00000000000000000000000000000005]
+[730/952   1795772053s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.dll (+2 others)
+[678/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Core.ShaderLibrary.dll (+2 others) [CacheHit 882ca0907e376a575fade1ac7b8ef8af00000000000000000000000000000005]
+[732/952   1795772053s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Core.ShaderLibrary.dll (+2 others)
+[683/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Universal.2D.Runtime.dll (+2 others) [CacheHit 500cd131d914bc4cc5b46782158cc03d00000000000000000000000000000005]
+[738/952   1795772053s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Universal.2D.Runtime.dll (+2 others)
+[686/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.Multiplayer.Center.Editor.dll (+2 others) [CacheHit dca291361fa746538ceb19c7d014755200000000000000000000000000000005]
+[742/952   1795772053s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.Multiplayer.Center.Editor.dll (+2 others)
+[688/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.InputSystem.ForUI.dll (+2 others) [CacheHit 7bcaf6ad6e74c95ae63685e692634c6100000000000000000000000000000005]
+[745/952   1795772053s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.InputSystem.ForUI.dll (+2 others)
+[691/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/UnityEditor.UI.Analytics.dll (+2 others) [CacheHit 2896827931f4d1db5316ee8593d972e000000000000000000000000000000005]
+[749/952   1795772053s] Csc Library/Bee/artifacts/1900b0aE.dag/UnityEditor.UI.Analytics.dll (+2 others)
+[693/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.PerformanceTesting.dll (+2 others) [CacheHit d6433fb43a3c9096e564c795c65f97b100000000000000000000000000000005]
+[693/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Universal.Editor.dll (+2 others) [CacheHit bc16a966fabba66fca3c63908ceae79e00000000000000000000000000000005]
+[752/952   1795772054s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.PerformanceTesting.dll (+2 others)
+[754/952   1795772054s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Universal.Editor.dll (+2 others)
+[700/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Universal.2D.Editor.Overrides.dll (+2 others) [CacheHit 8c560f1e76234e880a5a6fb377df8b0200000000000000000000000000000005]
+[761/952   1795772054s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Universal.2D.Editor.Overrides.dll (+2 others)
+[717/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.AI.Navigation.Updater.dll (+2 others) [CacheHit 96ba76b6b6bf94d8756ea6e97ce6e59900000000000000000000000000000005]
+[779/952   1795772054s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.AI.Navigation.Updater.dll (+2 others)
+[719/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/com.rlabrecque.steamworks.net.editor.dll (+2 others) [CacheHit d488010023e512062b8c06d92e6cf10a00000000000000000000000000000005]
+[782/952   1795772054s] Csc Library/Bee/artifacts/1900b0aE.dag/com.rlabrecque.steamworks.net.editor.dll (+2 others)
+[720/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Autodesk.Fbx.Editor.dll (+2 others) [CacheHit f7e8fdb9816cd17507546126c5d78e3900000000000000000000000000000005]
+[784/952   1795772054s] Csc Library/Bee/artifacts/1900b0aE.dag/Autodesk.Fbx.Editor.dll (+2 others)
+[721/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.InputSystem.TestFramework.dll (+2 others) [CacheHit 19c02f08309a9d5c70fb5fd8b95d96ef00000000000000000000000000000005]
+[786/952   1795772054s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.InputSystem.TestFramework.dll (+2 others)
+[722/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Autodesk.Fbx.BuildTestAssets.dll (+2 others) [CacheHit b7056e0fa69179feb4876febca1b6f8b00000000000000000000000000000005]
+[788/952   1795772054s] Csc Library/Bee/artifacts/1900b0aE.dag/Autodesk.Fbx.BuildTestAssets.dll (+2 others)
+[723/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.DocCodeExamples.dll (+2 others) [CacheHit 1f9ab971f5e2703ed921175fe6a4828f00000000000000000000000000000005]
+[790/952   1795772054s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.DocCodeExamples.dll (+2 others)
+[724/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/PPv2URPConverters.dll (+2 others) [CacheHit ef7da4435348774550f538eab031dd0d00000000000000000000000000000005]
+[792/952   1795772054s] Csc Library/Bee/artifacts/1900b0aE.dag/PPv2URPConverters.dll (+2 others)
+[794/952    0s] CopyFiles Library/ScriptAssemblies/Unity.VisualStudio.Editor.dll
+[795/952    0s] CopyFiles Library/ScriptAssemblies/Unity.VisualStudio.Editor.pdb
+[796/952    0s] CopyFiles Library/ScriptAssemblies/Unity.Collections.CodeGen.dll
+[797/952    0s] CopyFiles Library/ScriptAssemblies/Unity.Rider.Editor.dll
+[798/952    0s] CopyFiles Library/ScriptAssemblies/Unity.Rider.Editor.pdb
+[799/952    0s] CopyFiles Library/ScriptAssemblies/Unity.Collections.CodeGen.pdb
+[800/952    0s] CopyFiles Library/ScriptAssemblies/Unity.Burst.CodeGen.dll
+[801/952    0s] CopyFiles Library/ScriptAssemblies/Unity.Burst.CodeGen.pdb
+[733/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.InputSystem.DocCodeSamples.dll (+2 others) [CacheHit 4512a4f316d60c0dbd5d6e318dcecfdd00000000000000000000000000000005]
+[802/952   1795772054s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.InputSystem.DocCodeSamples.dll (+2 others)
+[734/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.CollabProxy.Editor.dll (+2 others) [CacheHit cf476974d31e5d68161c2cbef5d41f1500000000000000000000000000000005]
+[734/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.PerformanceTesting.Editor.dll (+2 others) [CacheHit 32ae07a9db0f9c83a392a328bb78ba9900000000000000000000000000000005]
+[804/952   1795772054s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.CollabProxy.Editor.dll (+2 others)
+[806/952   1795772054s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.PerformanceTesting.Editor.dll (+2 others)
+[736/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.PlasticSCM.Editor.Entities.dll (+2 others) [CacheHit a8f13f7fd9afa81fc14b0250d71df45400000000000000000000000000000005]
+[808/952   1795772054s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.PlasticSCM.Editor.Entities.dll (+2 others)
+[810/952    2s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[811/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.Multiplayer.Center.Common.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.Multiplayer.Center.Common.dll, with 139 defines and 273 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[812/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.RenderPipeline.Universal.ShaderLibrary.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipeline.Universal.ShaderLibrary.dll, with 139 defines and 274 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[813/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.Timeline.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.Timeline.dll, with 140 defines and 273 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[814/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.AI.Navigation.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.AI.Navigation.dll, with 140 defines and 273 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[815/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/UnityEngine.UI.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/UnityEngine.UI.dll, with 145 defines and 271 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[816/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.Postprocessing.Runtime.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.Postprocessing.Runtime.dll, with 142 defines and 273 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[817/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.InternalAPIEngineBridge.004.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.InternalAPIEngineBridge.004.dll, with 139 defines and 273 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[818/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.VisualScripting.Core.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.Core.dll, with 144 defines and 274 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[819/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.PerformanceTesting.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.PerformanceTesting.dll, with 140 defines and 260 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[820/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.VisualScripting.DocCodeExamples.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.DocCodeExamples.dll, with 139 defines and 262 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[821/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.TextMeshPro.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.TextMeshPro.dll, with 140 defines and 274 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[822/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.InputSystem.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.InputSystem.dll, with 150 defines and 273 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[823/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.InputSystem.ForUI.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.InputSystem.ForUI.dll, with 139 defines and 274 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[824/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Autodesk.Fbx.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Autodesk.Fbx.dll, with 139 defines and 273 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[825/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Autodesk.Fbx.BuildTestAssets.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Autodesk.Fbx.BuildTestAssets.dll, with 139 defines and 264 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[826/952    2s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.RenderPipelines.Universal.2D.Runtime.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Universal.2D.Runtime.dll, with 142 defines and 278 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[827/952    1s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.Burst.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.Burst.dll, with 139 defines and 261 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[828/952    1s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.RenderPipelines.GPUDriven.Runtime.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.GPUDriven.Runtime.dll, with 139 defines and 277 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[829/952    1s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.UnifiedRayTracing.Runtime.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.UnifiedRayTracing.Runtime.dll, with 140 defines and 276 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[830/952    1s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.RenderPipelines.Core.Runtime.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Core.Runtime.dll, with 142 defines and 277 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[831/952    2s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.Collections.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.Collections.dll, with 141 defines and 275 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[832/952    1s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/com.rlabrecque.steamworks.net.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/com.rlabrecque.steamworks.net.dll, with 139 defines and 260 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[833/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.RenderPipelines.Core.ShaderLibrary.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Core.ShaderLibrary.dll, with 139 defines and 273 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[834/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.InputSystem.TestFramework.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.InputSystem.TestFramework.dll, with 140 defines and 262 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[835/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.dll, with 139 defines and 273 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[836/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.VisualScripting.State.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.State.dll, with 139 defines and 275 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[837/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.RenderPipelines.Universal.Config.Runtime.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Universal.Config.Runtime.dll, with 139 defines and 274 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[838/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.RenderPipelines.Core.Runtime.Shared.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Core.Runtime.Shared.dll, with 139 defines and 274 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[839/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.RenderPipelines.Universal.Runtime.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Universal.Runtime.dll, with 146 defines and 281 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[840/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.RenderPipelines.Universal.Shaders.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Universal.Shaders.dll, with 139 defines and 273 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[841/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.Formats.Fbx.Runtime.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.Formats.Fbx.Runtime.dll, with 139 defines and 273 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[842/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.VisualScripting.Flow.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.Flow.dll, with 147 defines and 275 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[843/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.VisualScripting.SettingsProvider.Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.SettingsProvider.Editor.dll, with 137 defines and 287 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[844/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.Mathematics.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.Mathematics.dll, with 139 defines and 273 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[845/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/com.rlabrecque.steamworks.net.editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/com.rlabrecque.steamworks.net.editor.dll, with 137 defines and 270 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[846/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.AI.Navigation.Editor.ConversionSystem.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.AI.Navigation.Editor.ConversionSystem.dll, with 137 defines and 282 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[847/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.Rendering.LightTransport.Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.Rendering.LightTransport.Editor.dll, with 137 defines and 282 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[848/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.AI.Navigation.Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.AI.Navigation.Editor.dll, with 138 defines and 284 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[849/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/UnityEditor.UI.Analytics.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/UnityEditor.UI.Analytics.dll, with 137 defines and 283 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[850/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.Burst.Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.Burst.Editor.dll, with 137 defines and 283 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[851/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.Formats.Fbx.Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.Formats.Fbx.Editor.dll, with 137 defines and 286 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[852/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.PerformanceTesting.Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.PerformanceTesting.Editor.dll, with 138 defines and 270 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[853/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.PlasticSCM.Editor.Entities.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.PlasticSCM.Editor.Entities.dll, with 137 defines and 283 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[854/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.Timeline.Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.Timeline.Editor.dll, with 138 defines and 283 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[855/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.RenderPipelines.Universal.Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Universal.Editor.dll, with 139 defines and 294 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[856/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.ShaderGraph.Utilities.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.ShaderGraph.Utilities.dll, with 137 defines and 282 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[857/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.TextMeshPro.Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.TextMeshPro.Editor.dll, with 137 defines and 284 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[858/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/PPv2URPConverters.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/PPv2URPConverters.dll, with 138 defines and 288 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[859/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.VisualScripting.State.Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.State.Editor.dll, with 137 defines and 287 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[860/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.ShaderGraph.Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.ShaderGraph.Editor.dll, with 137 defines and 286 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[861/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.RenderPipelines.Core.Editor.Shared.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Core.Editor.Shared.dll, with 137 defines and 283 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[862/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.Searcher.Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.Searcher.Editor.dll, with 137 defines and 282 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[863/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.VisualScripting.Flow.Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.Flow.Editor.dll, with 139 defines and 286 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[864/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.VisualScripting.Core.Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.Core.Editor.dll, with 137 defines and 283 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[865/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.Collections.Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.Collections.Editor.dll, with 138 defines and 283 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[866/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.Multiplayer.Center.Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.Multiplayer.Center.Editor.dll, with 137 defines and 283 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[867/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.PlasticSCM.Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.PlasticSCM.Editor.dll, with 137 defines and 271 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[868/952    1s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.RenderPipelines.Core.Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Core.Editor.dll, with 138 defines and 288 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[869/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.Postprocessing.Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.Postprocessing.Editor.dll, with 139 defines and 283 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[870/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.CollabProxy.Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.CollabProxy.Editor.dll, with 137 defines and 283 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[871/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.Mathematics.Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.Mathematics.Editor.dll, with 137 defines and 283 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[872/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.RenderPipelines.Universal.2D.Editor.Overrides.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.RenderPipelines.Universal.2D.Editor.Overrides.dll, with 138 defines and 294 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[873/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Autodesk.Fbx.Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Autodesk.Fbx.Editor.dll, with 137 defines and 282 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[874/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.AI.Navigation.Updater.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.AI.Navigation.Updater.dll, with 137 defines and 285 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[875/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.InputSystem.DocCodeSamples.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.InputSystem.DocCodeSamples.dll, with 137 defines and 270 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[876/952    0s] CopyFiles Library/ScriptAssemblies/Unity.InputSystem.TestFramework.dll
+[877/952    0s] CopyFiles Library/ScriptAssemblies/Unity.Multiplayer.Center.Common.dll
+[878/952    0s] CopyFiles Library/ScriptAssemblies/Unity.Postprocessing.Runtime.dll
+[879/952    0s] CopyFiles Library/ScriptAssemblies/Unity.InputSystem.ForUI.dll
+[880/952    0s] CopyFiles Library/ScriptAssemblies/Unity.TextMeshPro.dll
+[881/952    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Core.ShaderLibrary.dll
+[882/952    0s] CopyFiles Library/ScriptAssemblies/UnityEngine.UI.dll
+[883/952    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.GPUDriven.Runtime.dll
+[884/952    0s] CopyFiles Library/ScriptAssemblies/Unity.Burst.dll
+[885/952    0s] CopyFiles Library/ScriptAssemblies/com.rlabrecque.steamworks.net.dll
+[886/952    0s] CopyFiles Library/ScriptAssemblies/Unity.Timeline.dll
+[887/952    0s] CopyFiles Library/ScriptAssemblies/Unity.UnifiedRayTracing.Runtime.dll
+[888/952    0s] CopyFiles Library/ScriptAssemblies/Autodesk.Fbx.dll
+[889/952    0s] CopyFiles Library/ScriptAssemblies/Unity.Mathematics.dll
+[890/952    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Core.Runtime.dll
+[891/952    0s] CopyFiles Library/ScriptAssemblies/Unity.VisualScripting.Flow.dll
+[892/952    0s] CopyFiles Library/ScriptAssemblies/Unity.PerformanceTesting.dll
+[893/952    0s] CopyFiles Library/ScriptAssemblies/Unity.InputSystem.dll
+[894/952    0s] CopyFiles Library/ScriptAssemblies/Unity.VisualScripting.State.dll
+[895/952    0s] CopyFiles Library/ScriptAssemblies/Unity.VisualScripting.Core.dll
+[896/952    0s] CopyFiles Library/ScriptAssemblies/Unity.AI.Navigation.dll
+[897/952    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Shaders.dll
+[898/952    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Universal.2D.Runtime.dll
+[899/952    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Core.Runtime.Shared.dll
+[900/952    0s] CopyFiles Library/ScriptAssemblies/Unity.VisualScripting.DocCodeExamples.dll
+[901/952    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.dll
+[902/952    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Config.Runtime.dll
+[903/952    0s] CopyFiles Library/ScriptAssemblies/Autodesk.Fbx.BuildTestAssets.dll
+[904/952    0s] CopyFiles Library/ScriptAssemblies/Unity.Collections.dll
+[905/952    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipeline.Universal.ShaderLibrary.dll
+[906/952    0s] CopyFiles Library/ScriptAssemblies/Unity.Formats.Fbx.Runtime.dll
+[907/952    0s] CopyFiles Library/ScriptAssemblies/Unity.AI.Navigation.Updater.dll
+[908/952    0s] CopyFiles Library/ScriptAssemblies/Unity.AI.Navigation.Updater.pdb
+[909/952    0s] CopyFiles Library/ScriptAssemblies/Autodesk.Fbx.Editor.pdb
+[910/952    0s] CopyFiles Library/ScriptAssemblies/Unity.CollabProxy.Editor.pdb
+[911/952    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Runtime.dll
+[912/952    0s] CopyFiles Library/ScriptAssemblies/Autodesk.Fbx.Editor.dll
+[913/952    0s] CopyFiles Library/ScriptAssemblies/Unity.InternalAPIEngineBridge.004.dll
+[914/952    0s] CopyFiles Library/ScriptAssemblies/Unity.CollabProxy.Editor.dll
+[915/952    0s] CopyFiles Library/ScriptAssemblies/Unity.Mathematics.Editor.pdb
+[916/952    0s] CopyFiles Library/ScriptAssemblies/Unity.Mathematics.Editor.dll
+[917/952    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Universal.2D.Editor.Overrides.dll
+[918/952    0s] CopyFiles Library/ScriptAssemblies/Unity.Postprocessing.Editor.pdb
+[919/952    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Universal.2D.Editor.Overrides.pdb
+[920/952    0s] CopyFiles Library/ScriptAssemblies/Unity.Postprocessing.Editor.dll
+[921/952    0s] CopyFiles Library/ScriptAssemblies/Unity.PlasticSCM.Editor.pdb
+[922/952    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Core.Editor.pdb
+[923/952    0s] CopyFiles Library/ScriptAssemblies/Unity.Multiplayer.Center.Editor.pdb
+[924/952    0s] CopyFiles Library/ScriptAssemblies/Unity.Multiplayer.Center.Editor.dll
+[925/952    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Core.Editor.dll
+[926/952    0s] CopyFiles Library/ScriptAssemblies/Unity.PlasticSCM.Editor.dll
+[927/952    0s] CopyFiles Library/ScriptAssemblies/Unity.VisualScripting.Flow.Editor.pdb
+[928/952    0s] CopyFiles Library/ScriptAssemblies/Unity.Collections.Editor.dll
+[929/952    0s] CopyFiles Library/ScriptAssemblies/Unity.Collections.Editor.pdb
+[930/952    0s] CopyFiles Library/ScriptAssemblies/Unity.VisualScripting.Flow.Editor.dll
+[931/952    0s] CopyFiles Library/ScriptAssemblies/Unity.VisualScripting.Core.Editor.pdb
+[932/952    0s] CopyFiles Library/ScriptAssemblies/Unity.Searcher.Editor.pdb
+[933/952    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Core.Editor.Shared.dll
+[934/952    0s] CopyFiles Library/ScriptAssemblies/Unity.Searcher.Editor.dll
+[935/952    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Core.Editor.Shared.pdb
+[936/952    0s] CopyFiles Library/ScriptAssemblies/PPv2URPConverters.pdb
+[937/952    0s] CopyFiles Library/ScriptAssemblies/PPv2URPConverters.dll
+[938/952    0s] CopyFiles Library/ScriptAssemblies/Unity.VisualScripting.State.Editor.pdb
+[939/952    0s] CopyFiles Library/ScriptAssemblies/Unity.ShaderGraph.Editor.pdb
+[940/952    0s] CopyFiles Library/ScriptAssemblies/Unity.TextMeshPro.Editor.pdb
+[941/952    0s] CopyFiles Library/ScriptAssemblies/Unity.ShaderGraph.Editor.dll
+[942/952    0s] CopyFiles Library/ScriptAssemblies/Unity.ShaderGraph.Utilities.dll
+[943/952    0s] CopyFiles Library/ScriptAssemblies/Unity.TextMeshPro.Editor.dll
+[944/952    0s] CopyFiles Library/ScriptAssemblies/Unity.InputSystem.DocCodeSamples.dll
+[945/952    0s] CopyFiles Library/ScriptAssemblies/Unity.ShaderGraph.Utilities.pdb
+[946/952    0s] CopyFiles Library/ScriptAssemblies/Unity.InputSystem.DocCodeSamples.pdb
+[947/952    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Editor.pdb
+[948/952    0s] CopyFiles Library/ScriptAssemblies/Unity.VisualScripting.Core.Editor.dll
+[949/952    0s] CopyFiles Library/ScriptAssemblies/Unity.Timeline.Editor.pdb
+[950/952    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Editor.dll
+[951/952    0s] CopyFiles Library/ScriptAssemblies/Unity.PlasticSCM.Editor.Entities.dll
+[952/952    0s] CopyFiles Library/ScriptAssemblies/Unity.VisualScripting.State.Editor.dll
+[953/952    0s] CopyFiles Library/ScriptAssemblies/Unity.PerformanceTesting.Editor.pdb
+[954/952    0s] CopyFiles Library/ScriptAssemblies/Unity.PerformanceTesting.Editor.dll
+[955/952    0s] CopyFiles Library/ScriptAssemblies/Unity.PlasticSCM.Editor.Entities.pdb
+[956/952    0s] CopyFiles Library/ScriptAssemblies/Unity.Formats.Fbx.Editor.pdb
+[957/952    0s] CopyFiles Library/ScriptAssemblies/Unity.Burst.Editor.pdb
+[958/952    0s] CopyFiles Library/ScriptAssemblies/UnityEditor.UI.Analytics.dll
+[959/952    0s] CopyFiles Library/ScriptAssemblies/Unity.Rendering.LightTransport.Editor.pdb
+[960/952    0s] CopyFiles Library/ScriptAssemblies/UnityEditor.UI.Analytics.pdb
+[961/952    0s] CopyFiles Library/ScriptAssemblies/Unity.Burst.Editor.dll
+[962/952    0s] CopyFiles Library/ScriptAssemblies/Unity.AI.Navigation.Editor.pdb
+[963/952    0s] CopyFiles Library/ScriptAssemblies/Unity.AI.Navigation.Editor.ConversionSystem.pdb
+[964/952    0s] CopyFiles Library/ScriptAssemblies/Unity.AI.Navigation.Editor.dll
+[965/952    0s] CopyFiles Library/ScriptAssemblies/Unity.Timeline.Editor.dll
+[966/952    0s] CopyFiles Library/ScriptAssemblies/com.rlabrecque.steamworks.net.editor.pdb
+[967/952    0s] CopyFiles Library/ScriptAssemblies/com.rlabrecque.steamworks.net.editor.dll
+[968/952    0s] CopyFiles Library/ScriptAssemblies/Unity.Rendering.LightTransport.Editor.dll
+[969/952    0s] CopyFiles Library/ScriptAssemblies/Unity.AI.Navigation.Editor.ConversionSystem.dll
+[970/952    0s] CopyFiles Library/ScriptAssemblies/Unity.Formats.Fbx.Editor.dll
+[971/952    0s] CopyFiles Library/ScriptAssemblies/Unity.VisualScripting.SettingsProvider.Editor.pdb
+[972/952    0s] CopyFiles Library/ScriptAssemblies/Unity.VisualScripting.Flow.pdb
+[973/952    0s] CopyFiles Library/ScriptAssemblies/Unity.Mathematics.pdb
+[974/952    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Shaders.pdb
+[975/952    0s] CopyFiles Library/ScriptAssemblies/Unity.VisualScripting.SettingsProvider.Editor.dll
+[976/952    0s] CopyFiles Library/ScriptAssemblies/Unity.Formats.Fbx.Runtime.pdb
+[977/952    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Runtime.pdb
+[978/952    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Core.Runtime.Shared.pdb
+[979/952    0s] CopyFiles Library/ScriptAssemblies/Unity.VisualScripting.State.pdb
+[980/952    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.pdb
+[981/952    0s] CopyFiles Library/ScriptAssemblies/Unity.InputSystem.TestFramework.pdb
+[982/952    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Config.Runtime.pdb
+[983/952    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Core.ShaderLibrary.pdb
+[984/952    0s] CopyFiles Library/ScriptAssemblies/com.rlabrecque.steamworks.net.pdb
+[985/952    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Core.Runtime.pdb
+[986/952    0s] CopyFiles Library/ScriptAssemblies/Unity.Collections.pdb
+[987/952    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.Universal.2D.Runtime.pdb
+[988/952    0s] CopyFiles Library/ScriptAssemblies/Unity.UnifiedRayTracing.Runtime.pdb
+[989/952    0s] CopyFiles Library/ScriptAssemblies/Autodesk.Fbx.BuildTestAssets.pdb
+[990/952    0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipelines.GPUDriven.Runtime.pdb
+[991/952    0s] CopyFiles Library/ScriptAssemblies/Autodesk.Fbx.pdb
+[992/952    0s] CopyFiles Library/ScriptAssemblies/Unity.InputSystem.ForUI.pdb
+[993/952    0s] CopyFiles Library/ScriptAssemblies/Unity.VisualScripting.DocCodeExamples.pdb
+[994/952    0s] CopyFiles Library/ScriptAssemblies/Unity.Burst.pdb
+[995/952    0s] CopyFiles Library/ScriptAssemblies/Unity.TextMeshPro.pdb
+[996/952    0s] CopyFiles Library/ScriptAssemblies/Unity.InternalAPIEngineBridge.004.pdb
+[997/952    0s] CopyFiles Library/ScriptAssemblies/Unity.PerformanceTesting.pdb
+[998/952    0s] CopyFiles Library/ScriptAssemblies/Unity.InputSystem.pdb
+[999/952    0s] CopyFiles Library/ScriptAssemblies/Unity.Postprocessing.Runtime.pdb
+[1000/952   0s] CopyFiles Library/ScriptAssemblies/UnityEngine.UI.pdb
+[1001/952   0s] CopyFiles Library/ScriptAssemblies/Unity.Multiplayer.Center.Common.pdb
+[1002/952   0s] CopyFiles Library/ScriptAssemblies/Unity.VisualScripting.Core.pdb
+[1003/952   0s] CopyFiles Library/ScriptAssemblies/Unity.RenderPipeline.Universal.ShaderLibrary.pdb
+[1004/952   0s] CopyFiles Library/ScriptAssemblies/Unity.Timeline.pdb
+[1005/952   0s] CopyFiles Library/ScriptAssemblies/Unity.AI.Navigation.pdb
+[1006/952   0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/UnityEditor.UI.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/UnityEditor.UI.dll, with 140 defines and 281 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[1007/952   0s] CopyFiles Library/ScriptAssemblies/UnityEditor.UI.pdb
+[1008/952   0s] CopyFiles Library/ScriptAssemblies/UnityEditor.UI.dll
+[936/952   10s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.Shared.Editor.dll (+2 others) [CacheHit ad33ff7ee9ed7066174f338dfdc5ab5a00000000000000000000000000000005]
+[1009/952  1795772063s] Csc Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.Shared.Editor.dll (+2 others)
+[1014/952   0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Unity.VisualScripting.Shared.Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Unity.VisualScripting.Shared.Editor.dll, with 137 defines and 288 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[1015/952   0s] CopyFiles Library/ScriptAssemblies/Unity.VisualScripting.Shared.Editor.pdb
+[1016/952   0s] CopyFiles Library/ScriptAssemblies/Unity.VisualScripting.Shared.Editor.dll
+[1017/952   3s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
+Assets\Scripts\Player\PlayerLocomotionAnimation.cs(19,56): warning CS0414: The field 'PlayerLocomotionAnimation.diagonalBodyAngle' is assigned but its value is never used
+[1018/952   0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll, with 139 defines and 322 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[1019/952   0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[1020/952   0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+[1021/952   0s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+[1022/952   0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll, with 137 defines and 341 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[1023/952   0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+[1024/952   0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+*** Tundra build success (17.56 seconds), 366 items updated, 952 evaluated
+Assets\Scripts\Player\PlayerLocomotionAnimation.cs(19,56): warning CS0414: The field 'PlayerLocomotionAnimation.diagonalBodyAngle' is assigned but its value is never used
+AssetDatabase: script compilation time: 20.105115s
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  1.272 seconds
+Refreshing native plugins compatible for Editor in 12.91 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 6.92 ms, found 5 plugins.
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  4.367 seconds
+Domain Reload Profiling: 5630ms
+	BeginReloadAssembly (412ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (14ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (185ms)
+	RebuildCommonClasses (46ms)
+	RebuildNativeTypeToScriptingClass (14ms)
+	initialDomainReloadingComplete (44ms)
+	LoadAllAssembliesAndSetupDomain (747ms)
+		LoadAssemblies (595ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (309ms)
+			TypeCache.Refresh (209ms)
+				TypeCache.ScanAssembly (196ms)
+			BuildScriptInfoCaches (82ms)
+			ResolveRequiredComponents (13ms)
+	FinalizeReload (4367ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (3895ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (24ms)
+			SetLoadedEditorAssemblies (5ms)
+			BeforeProcessingInitializeOnLoad (199ms)
+			ProcessInitializeOnLoadAttributes (3423ms)
+			ProcessInitializeOnLoadMethodAttributes (229ms)
+			AfterProcessingInitializeOnLoad (15ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (19ms)
+Start importing Packages/com.unity.render-pipelines.core/Tests/Editor/UnifiedRayTracing/TraceRays.urtshader using Guid(1142bbad8b9e8c44c83a9775ff120d37) (ScriptedImporter)Launched and connected shader compiler UnityShaderCompiler.exe after 0.06 seconds
+
+Compiling Ray Tracing Shader "TraceRays.urtshader", keywords = <no keywords>
+    finished in 0.04 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+ -> (artifact id: 'a8ea6742f6b880d9739bf23df9eb18bb') in 0.2076041 seconds
+Start importing Packages/com.unity.render-pipelines.universal/Runtime/RendererFeatures/SurfaceCacheGI/SurfaceCacheCore/RisEstimation.urtshader using Guid(713f6141bd66a134383b787f2eaa7c11) (ScriptedImporter)
+Compiling Ray Tracing Shader "RisEstimation.urtshader", keywords = <no keywords>
+    finished in 0.00 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+ -> (artifact id: '85483653542df2a9584e21311af209c0') in 0.0574485 seconds
+Start importing Packages/com.unity.render-pipelines.core/Editor/Lighting/ProbeVolume/RenderingLayerMask/TraceRenderingLayerMask.urtshader using Guid(94a070d33e408384bafc1dea4a565df9) (ScriptedImporter)
+Compiling Ray Tracing Shader "TraceRenderingLayerMask.urtshader", keywords = <no keywords>
+    finished in 0.00 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+ -> (artifact id: 'f6bb3bec601b57d177013f54cb992ef1') in 0.0330936 seconds
+Start importing Packages/com.unity.render-pipelines.universal/Runtime/RendererFeatures/SurfaceCacheGI/SurfaceCacheCore/UniformEstimation.urtshader using Guid(94a39d12848d8d64ca962a72b74e7c50) (ScriptedImporter)
+Compiling Ray Tracing Shader "UniformEstimation.urtshader", keywords = <no keywords>
+    finished in 0.00 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+ -> (artifact id: '1f0c4babd42b95190a91ecdc2fab132e') in 0.023885 seconds
+Start importing Packages/com.unity.render-pipelines.core/Tests/Editor/UnifiedRayTracing/TraceTransparentRays.urtshader using Guid(6513c3b892e933c4f8d00c19d5c47532) (ScriptedImporter)
+Compiling Ray Tracing Shader "TraceTransparentRays.urtshader", keywords = <no keywords>
+    finished in 0.00 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+ -> (artifact id: 'd432cdd77f7a99d2ab5546ea5c7fd3a4') in 0.0157638 seconds
+Start importing Packages/com.unity.render-pipelines.core/Editor/Lighting/ProbeVolume/DynamicGI/DynamicGISkyOcclusion.urtshader using Guid(5a2a534753fbdb44e96c3c78b5a6999d) (ScriptedImporter)
+Compiling Ray Tracing Shader "DynamicGISkyOcclusion.urtshader", keywords = <no keywords>
+    finished in 0.00 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+ -> (artifact id: 'fb586125401295b3b365bc0e7e9a3f46') in 0.017806 seconds
+Start importing Packages/com.unity.render-pipelines.core/Tests/Editor/UnifiedRayTracing/TraceRaysAndFetchAttributes.urtshader using Guid(fbc59f55df2416344b008dc23753cae2) (ScriptedImporter)
+Compiling Ray Tracing Shader "TraceRaysAndFetchAttributes.urtshader", keywords = <no keywords>
+    finished in 0.00 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+ -> (artifact id: '5e518210d64afcf414624668b000722c') in 0.0168497 seconds
+Start importing Packages/com.unity.render-pipelines.universal/Runtime/RendererFeatures/SurfaceCacheGI/SurfaceCacheCore/RestirCandidateTemporal.urtshader using Guid(ad3a9f9982f8c4f4a839a78955e78458) (ScriptedImporter)
+Compiling Ray Tracing Shader "RestirCandidateTemporal.urtshader", keywords = <no keywords>
+    finished in 0.00 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+ -> (artifact id: 'bb4b7d12fb6ed0039744ade1ce8b423b') in 0.0202295 seconds
+Start importing Packages/com.unity.render-pipelines.core/Editor/Lighting/ProbeVolume/VirtualOffset/TraceVirtualOffset.urtshader using Guid(ff2cbab5da58bf04d82c5f34037ed123) (ScriptedImporter)
+Compiling Ray Tracing Shader "TraceVirtualOffset.urtshader", keywords = <no keywords>
+    finished in 0.00 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+ -> (artifact id: '6c6b9fa987ce9ca680d4a29ff6a084fa') in 0.0361882 seconds
+Refreshing native plugins compatible for Editor in 9.88 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=ff8a5214e2b4db54798540f7c7c27846): Total: 28.229 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=10 ms, native=6033 ms
+		Asset DB Callback time: managed=530 ms, native=205 ms
+		Scripting: domain reloads=1, domain reload time=1273 ms, compile time=20108 ms, other=68 ms
+		Project Asset Count: scripts=1505, non-scripts=3461
+		Asset File Changes: new=3, changed=10, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokeCustomDependenciesCallbacks: 0.001ms
+	InvokePackagesCallback: 63.206ms
+	ApplyChangesToAssetFolders: 0.961ms
+	Scan: 406.759ms
+	OnSourceAssetsModified: 2.087ms
+	CategorizeAssetsWithTransientArtifact: 140.173ms
+	ProcessAssetsWithTransientArtifactChanges: 105.582ms
+	CategorizeAssets: 234.429ms
+	ImportOutOfDateAssets: 4862.166ms (-15705.218ms without children)
+		ImportManagerImport: 451.882ms (6.203ms without children)
+			ImportInProcess: 445.679ms
+		CompileScripts: 20107.637ms
+		ReloadNativeAssets: 0.094ms
+		UnloadImportedAssets: 2.068ms
+		ReloadImportedAssets: 2.938ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 2.023ms
+		InitializingProgressBar: 0.009ms
+		PostProcessAllAssetNotificationsAddChangedAssets: 0.002ms
+		OnDemandSchedulerStart: 0.730ms
+	PostProcessAllAssets: 655.148ms
+	Hotreload: 23.264ms
+	GatherAllCurrentPrimaryArtifactRevisions: 0.002ms
+	UnloadStreamsBegin: 2.961ms
+	PersistCurrentRevisions: 0.434ms
+	UnloadStreamsEnd: 0.002ms
+	GenerateScriptTypeHashes: 7.710ms
+	Untracked: 21732.094ms
+
+Application.AssetDatabase Initial Refresh End
+Scanning for USB devices : 5.419ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-Criminal Bussines
+Unloading 37 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6918 unused Assets / (3.8 MB). Loaded Objects now: 7762.
+Memory consumption went from 209.7 MB to 205.9 MB.
+Total: 12.810900 ms (FindLiveObjects: 0.770500 ms CreateObjectMapping: 0.678400 ms MarkObjects: 8.532400 ms  DeleteObjects: 2.827300 ms)
+
+COOP_PASS: Lobby code round trip 1
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopValidation.cs:9)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:13)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopValidation.cs Line: 9)
+
+COOP_PASS: Lobby code round trip 109775241000000000
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopValidation.cs:9)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:13)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopValidation.cs Line: 9)
+
+COOP_PASS: Lobby code round trip 18446744073709551615
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopValidation.cs:9)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:13)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopValidation.cs Line: 9)
+
+COOP_PASS: Invalid and zero lobby codes rejected
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopValidation.cs:9)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:14)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopValidation.cs Line: 9)
+
+COOP_PASS: Large world is split into bounded packets
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopValidation.cs:9)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:16)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopValidation.cs Line: 9)
+
+COOP_PASS: Duplicate chunk does not complete transfer
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopValidation.cs:9)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:18)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopValidation.cs Line: 9)
+
+COOP_PASS: Out-of-order compressed world round trip preserves UTF-8
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopValidation.cs:9)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:20)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopValidation.cs Line: 9)
+
+COOP_PASS: Oversized transfer rejected before allocation
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopValidation.cs:9)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:22)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopValidation.cs Line: 9)
+
+Assertion failed on expression: 'ShouldRunBehaviour()'
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Component:SendMessage (string,object,UnityEngine.SendMessageOptions)
+UnityEngine.Component:SendMessage (string)
+CoopInventoryValidation:<Run>g__Make|1_0 (string,CoopInventoryValidation/<>c__DisplayClass1_0&) (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:34)
+CoopInventoryValidation:Run () (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:37)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:23)
+
+[Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs line 34]
+
+Assertion failed on expression: 'ShouldRunBehaviour()'
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Component:SendMessage (string,object,UnityEngine.SendMessageOptions)
+UnityEngine.Component:SendMessage (string)
+CoopInventoryValidation:<Run>g__Make|1_0 (string,CoopInventoryValidation/<>c__DisplayClass1_0&) (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:34)
+CoopInventoryValidation:Run () (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:37)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:23)
+
+[Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs line 34]
+
+Assertion failed on expression: 'ShouldRunBehaviour()'
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Component:SendMessage (string,object,UnityEngine.SendMessageOptions)
+UnityEngine.Component:SendMessage (string)
+CoopInventoryValidation:<Run>g__Make|1_0 (string,CoopInventoryValidation/<>c__DisplayClass1_0&) (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:34)
+CoopInventoryValidation:Run () (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:37)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:23)
+
+[Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs line 34]
+
+Assertion failed on expression: 'ShouldRunBehaviour()'
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Component:SendMessage (string,object,UnityEngine.SendMessageOptions)
+UnityEngine.Component:SendMessage (string)
+CoopInventoryValidation:<Run>g__Make|1_0 (string,CoopInventoryValidation/<>c__DisplayClass1_0&) (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:34)
+CoopInventoryValidation:Run () (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:37)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:23)
+
+[Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs line 34]
+
+Assertion failed on expression: 'ShouldRunBehaviour()'
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Component:SendMessage (string,object,UnityEngine.SendMessageOptions)
+UnityEngine.Component:SendMessage (string)
+CoopInventoryValidation:<Run>g__Make|1_0 (string,CoopInventoryValidation/<>c__DisplayClass1_0&) (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:34)
+CoopInventoryValidation:Run () (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:37)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:23)
+
+[Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs line 34]
+
+Assertion failed on expression: 'ShouldRunBehaviour()'
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Component:SendMessage (string,object,UnityEngine.SendMessageOptions)
+UnityEngine.Component:SendMessage (string)
+CoopInventoryValidation:<Run>g__Make|1_0 (string,CoopInventoryValidation/<>c__DisplayClass1_0&) (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:34)
+CoopInventoryValidation:Run () (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:37)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:23)
+
+[Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs line 34]
+
+COOP_INVENTORY_PASS: Host grants an existing item
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopInventoryValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:15)
+CoopInventoryValidation:Run () (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:39)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:23)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs Line: 15)
+
+COOP_INVENTORY_PASS: Another player cannot move the owner's item
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopInventoryValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:15)
+CoopInventoryValidation:Run () (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:43)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:23)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs Line: 15)
+
+COOP_INVENTORY_PASS: Owner move is committed by host
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopInventoryValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:15)
+CoopInventoryValidation:Run () (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:44)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:23)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs Line: 15)
+
+COOP_INVENTORY_PASS: Out-of-bounds moves are rejected
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopInventoryValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:15)
+CoopInventoryValidation:Run () (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:45)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:23)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs Line: 15)
+
+COOP_INVENTORY_PASS: Client cannot mint items
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopInventoryValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:15)
+CoopInventoryValidation:Run () (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:46)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:23)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs Line: 15)
+
+COOP_INVENTORY_PASS: Cannot equip an unowned item
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopInventoryValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:15)
+CoopInventoryValidation:Run () (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:47)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:23)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs Line: 15)
+
+COOP_INVENTORY_PASS: Owned equipment is accepted
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopInventoryValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:15)
+CoopInventoryValidation:Run () (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:48)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:23)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs Line: 15)
+
+COOP_INVENTORY_PASS: Equipped item cannot be deleted without unequipping
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopInventoryValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:15)
+CoopInventoryValidation:Run () (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:49)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:23)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs Line: 15)
+
+COOP_INVENTORY_PASS: Unequip is committed by host
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopInventoryValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:15)
+CoopInventoryValidation:Run () (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:51)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:23)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs Line: 15)
+
+COOP_INVENTORY_PASS: Empty equipment snapshot clears previously equipped items
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopInventoryValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:15)
+CoopInventoryValidation:Run () (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:53)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:23)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs Line: 15)
+
+COOP_INVENTORY_PASS: Unchanged snapshots do not rebuild inventory UI
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopInventoryValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:15)
+CoopInventoryValidation:Run () (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:55)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:23)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs Line: 15)
+
+COOP_INVENTORY_PASS: Other inventory remains isolated
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopInventoryValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:15)
+CoopInventoryValidation:Run () (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:56)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:23)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs Line: 15)
+
+COOP_INVENTORY_VALIDATION_OK
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopInventoryValidation:Run () (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:64)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:23)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs Line: 64)
+
+Opening scene 'Assets/Scenes/10_World_City.unity'
+Unloading 184 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/10_World_City.unity'
+	Deserialize:            716.788 ms
+	Integration:            1091.316 ms
+	Integration of assets:  74.438 ms
+	Thread Wait Time:       -1.084 ms
+	Total Operation Time:   1881.457 ms
+Unloading 4 unused Assets / (1.8 KB). Loaded Objects now: 26831.
+Memory consumption went from 287.0 MB to 287.0 MB.
+Total: 17.608500 ms (FindLiveObjects: 3.676000 ms CreateObjectMapping: 1.148600 ms MarkObjects: 12.664500 ms  DeleteObjects: 0.117800 ms)
+
+MARKET_PASS: Anonymous callers cannot create property offers
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PropertyMarketValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:14)
+PropertyMarketValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:28)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:24)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs Line: 14)
+
+MARKET_PASS: Unbound local service does not treat NPC properties as owned
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PropertyMarketValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:14)
+PropertyMarketValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:30)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:24)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs Line: 14)
+
+MARKET_PASS: NPC off-market unit has exactly 50 percent premium
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PropertyMarketValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:14)
+PropertyMarketValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:33)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:24)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs Line: 14)
+
+MARKET_PASS: A later game day lists the unit at base price
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PropertyMarketValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:14)
+PropertyMarketValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:35)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:24)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs Line: 14)
+
+MARKET_PASS: Reload preserves the market day rather than rerolling availability
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PropertyMarketValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:14)
+PropertyMarketValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:37)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:24)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs Line: 14)
+
+MARKET_PASS: Cash cannot pay for property when the bank is empty
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PropertyMarketValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:14)
+PropertyMarketValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:41)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:24)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs Line: 14)
+
+MARKET_PASS: Buying the shop does not grant the building/common title
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PropertyMarketValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:14)
+PropertyMarketValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:43)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:24)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs Line: 14)
+
+MARKET_PASS: Catalogue price is charged once, ignoring a supplied zero price
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PropertyMarketValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:14)
+PropertyMarketValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:44)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:24)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs Line: 14)
+
+MARKET_PASS: Building price deducts the already owned commercial unit
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PropertyMarketValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:14)
+PropertyMarketValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:45)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:24)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs Line: 14)
+
+MARKET_PASS: Property purchase leaves cash unchanged
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PropertyMarketValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:14)
+PropertyMarketValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:46)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:24)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs Line: 14)
+
+MARKET_PASS: Shop owner can edit their own counter
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PropertyMarketValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:14)
+PropertyMarketValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:48)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:24)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs Line: 14)
+
+MARKET_PASS: Shop owner cannot modify the common portal
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PropertyMarketValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:14)
+PropertyMarketValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:50)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:24)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs Line: 14)
+
+MARKET_PASS: Whole building purchase cannot force-buy another player's shop
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PropertyMarketValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:14)
+PropertyMarketValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:51)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:24)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs Line: 14)
+
+MARKET_PASS: One pending offer per buyer/seller/scope
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PropertyMarketValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:14)
+PropertyMarketValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:52)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:24)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs Line: 14)
+
+MARKET_PASS: Buyer cannot accept their own offer or debit prematurely
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PropertyMarketValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:14)
+PropertyMarketValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:54)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:24)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs Line: 14)
+
+MARKET_PASS: Insufficient buyer funds prevent transfer
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PropertyMarketValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:14)
+PropertyMarketValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:56)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:24)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs Line: 14)
+
+MARKET_PASS: Seller acceptance transfers only the agreed unit
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PropertyMarketValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:14)
+PropertyMarketValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:58)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:24)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs Line: 14)
+
+MARKET_PASS: Accepted offer conserves both bank balances
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PropertyMarketValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:14)
+PropertyMarketValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:59)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:24)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs Line: 14)
+
+MARKET_PASS: Accepted offer cannot be executed twice
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PropertyMarketValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:14)
+PropertyMarketValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:60)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:24)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs Line: 14)
+
+MARKET_PASS: Building owner cannot modify an explicitly foreign shop
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PropertyMarketValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:14)
+PropertyMarketValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:62)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:24)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs Line: 14)
+
+MARKET_PASS: Building owner can modify common areas
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PropertyMarketValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:14)
+PropertyMarketValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:63)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:24)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs Line: 14)
+
+MARKET_PASS: Mixed building creates separate offers for common title and private unit
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PropertyMarketValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:14)
+PropertyMarketValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:64)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:24)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs Line: 14)
+
+MARKET_PASS: Each owner independently accepts only their own scope
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PropertyMarketValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:14)
+PropertyMarketValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:65)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:24)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs Line: 14)
+
+MARKET_PASS: Each owner independently accepts only their own scope
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PropertyMarketValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:14)
+PropertyMarketValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:65)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:24)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs Line: 14)
+
+MARKET_PASS: Building and unit ownership converge after both owners accept
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PropertyMarketValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:14)
+PropertyMarketValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:66)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:24)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs Line: 14)
+
+MARKET_PASS: Employee resource prefab exists
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PropertyMarketValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:14)
+PropertyMarketValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:67)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:24)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs Line: 14)
+
+MARKET_PASS: Tablet selects the unit, not the parent building
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PropertyMarketValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:14)
+PropertyMarketValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:77)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:24)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs Line: 14)
+
+MARKET_PASS: Tablet buy action purchases only the selected unit
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PropertyMarketValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:14)
+PropertyMarketValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:78)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:24)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs Line: 14)
+
+MARKET_PASS: Address search finds a unit through its building address
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PropertyMarketValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:14)
+PropertyMarketValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:80)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:24)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs Line: 14)
+
+MARKET_PASS: Coop pools bank accounts exactly once
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PropertyMarketValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:14)
+PropertyMarketValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:83)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:24)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs Line: 14)
+
+MARKET_PASS: Guest purchase belongs to the shared organization
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PropertyMarketValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:14)
+PropertyMarketValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:85)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:24)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs Line: 14)
+
+MARKET_PASS: Organization cannot purchase the same unit twice
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PropertyMarketValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:14)
+PropertyMarketValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:86)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:24)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs Line: 14)
+
+MARKET_PASS: Both members can build inside their organization's shop
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PropertyMarketValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:14)
+PropertyMarketValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:87)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:24)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs Line: 14)
+
+MARKET_PASS: Shared shop still excludes unowned common areas
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PropertyMarketValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:14)
+PropertyMarketValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:88)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:24)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs Line: 14)
+
+MARKET_PASS: Organization property nickname is shared
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PropertyMarketValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:14)
+PropertyMarketValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:89)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:24)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs Line: 14)
+
+MARKET_PASS: Character and equipment remain individual
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PropertyMarketValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:14)
+PropertyMarketValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:92)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:24)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs Line: 14)
+
+MARKET_PASS: Reload preserves shared ownership and balance without re-merging funds
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PropertyMarketValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:14)
+PropertyMarketValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:95)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:24)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs Line: 14)
+
+MARKET_PASS: Late member joins organization with individual cash and existing shared assets
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PropertyMarketValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:14)
+PropertyMarketValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:97)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:24)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs Line: 14)
+
+MARKET_PASS: Shared purchases never spend individual cash
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PropertyMarketValidation:Check (bool,string) (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:14)
+PropertyMarketValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:98)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:24)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs Line: 14)
+
+PROPERTY_MARKET_VALIDATION_OK
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PropertyMarketValidation:Run () (at Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs:99)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:24)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs Line: 99)
+
+COOP_VALIDATION_OK
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopValidation:Run () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:25)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopValidation.cs Line: 25)
+
+Batchmode quit successfully invoked - shutting down!
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input System polling thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-adm_mgarciajavier-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-adm_mgarciajavier channel disconnected successfully.
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+Exiting batchmode successfully now!
+Exiting without the bug reporter. Application will terminate with return code 0

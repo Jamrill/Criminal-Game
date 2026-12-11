@@ -50,6 +50,14 @@ namespace JuegoCriminal.UI
             var layout=r.gameObject.AddComponent<LayoutElement>();layout.preferredHeight=size.y;layout.minHeight=size.y;
             return button;
         }
+        public static TMP_Text CreateRoomAnnex(RectTransform data)
+        {
+            var panel=Box("ConstructionRoom",data,new Vector2(0,-data.rect.height-6),new Vector2(data.rect.width,76),Ink);
+            Box("Rule",panel.transform,Vector2.zero,new Vector2(data.rect.width,2),Gold);
+            var label=Label("RoomType",panel.transform,new Vector2(12,-8),new Vector2(data.rect.width-24,60),null,null,17);
+            label.textWrappingMode=TextWrappingModes.Normal;
+            return label;
+        }
         public static TabletView Create(BuildMenuView view,Sprite frame=null,Button template=null)
         {
             var body=Rect("Tablet",view.transform,Vector2.zero,new Vector2(1100,690));body.anchorMin=body.anchorMax=body.pivot=new Vector2(.5f,.5f);
@@ -87,8 +95,9 @@ namespace JuegoCriminal.UI
             tablet.notificationText=Label("Notifications",data.transform,new Vector2(12,-104),new Vector2(210,40),null,null,17);
             var propertyPage=tablet.pages[3].transform;
             var list=Rect("PropertyList",propertyPage,Vector2.zero,new Vector2(235,405)).gameObject.AddComponent<PropertyListView>();list.tablet=tablet;tablet.propertyList=list;
-            list.message=Label("ListTitle",list.transform,Vector2.zero,new Vector2(235,44),"Properties","Propiedades",17);
-            var scroll=Rect("Scroll",list.transform,new Vector2(0,-50),new Vector2(235,350));scroll.gameObject.AddComponent<RectMask2D>();var scrollView=scroll.gameObject.AddComponent<ScrollRect>();
+            list.message=Label("ListTitle",list.transform,Vector2.zero,new Vector2(235,36),"Properties","Propiedades",17);
+            EnsurePropertyBrowsing(tablet);
+            var scroll=Rect("Scroll",list.transform,new Vector2(0,-136),new Vector2(235,264));scroll.gameObject.AddComponent<RectMask2D>();var scrollView=scroll.gameObject.AddComponent<ScrollRect>();
             var hitArea=scroll.gameObject.AddComponent<Image>();hitArea.color=new Color(0,0,0,.01f);
             var listContent=Rect("Content",scroll,Vector2.zero,new Vector2(235,0));var layout=listContent.gameObject.AddComponent<VerticalLayoutGroup>();layout.spacing=8;layout.childControlWidth=true;layout.childControlHeight=true;layout.childForceExpandHeight=false;
             listContent.gameObject.AddComponent<ContentSizeFitter>().verticalFit=ContentSizeFitter.FitMode.PreferredSize;list.content=listContent;scrollView.content=listContent;scrollView.viewport=scroll;scrollView.horizontal=false;scrollView.scrollSensitivity=30;
@@ -96,14 +105,108 @@ namespace JuegoCriminal.UI
             var photo=Box("PhotoPlaceholder",detail,Vector2.zero,new Vector2(440,150),Ink);tablet.photoPlaceholder=photo.gameObject;
             Label("PhotoCaption",photo.transform,new Vector2(22,-45),new Vector2(396,60),"PROPERTY PHOTO\nComing soon","FOTO DEL INMUEBLE\nPróximamente",18).alignment=TextAlignmentOptions.Center;
             tablet.propertyPhoto=Rect("Photo",detail,Vector2.zero,new Vector2(440,150)).gameObject.AddComponent<RawImage>();tablet.propertyPhoto.gameObject.SetActive(false);
-            tablet.propertyName=Label("PropertyName",detail,new Vector2(0,-166),new Vector2(440,40),null,null,24);
-            tablet.propertyPrice=Label("Price",detail,new Vector2(0,-208),new Vector2(440,34),null,null,22);tablet.propertyPrice.color=Gold;
-            tablet.propertyState=Label("State",detail,new Vector2(0,-247),new Vector2(440,30),null,null,17);
+            tablet.propertyName=Label("PropertyName",detail,new Vector2(0,-155),new Vector2(440,32),null,null,24);
+            tablet.propertyAddress=Label("AddressAndCategory",detail,new Vector2(0,-188),new Vector2(440,25),null,null,16);tablet.propertyAddress.color=Gold;
+            Label("NicknameLabel",detail,new Vector2(0,-214),new Vector2(440,22),"NICKNAME","APODO",12).color=Gold;
+            tablet.propertyNicknameInput=CreateNicknameInput(detail);
+            tablet.propertyPrice=Label("Price",detail,new Vector2(0,-264),new Vector2(440,30),null,null,22);tablet.propertyPrice.color=Gold;
+            tablet.propertyState=Label("State",detail,new Vector2(0,-295),new Vector2(440,26),null,null,16);
             tablet.description=Label("Description",detail,new Vector2(0,-280),new Vector2(440,55),"Property description coming soon.","La descripción del inmueble estará disponible más adelante.",16);tablet.description.textWrappingMode=TextWrappingModes.Normal;
-            tablet.purchaseButton=CreateButton(detail,"Purchase","Buy property","Comprar propiedad",new Vector2(0,-350),new Vector2(440,48),template);
+            tablet.description.gameObject.SetActive(false);
+            tablet.purchaseButton=CreateButton(detail,"Purchase","Buy property","Comprar propiedad",new Vector2(0,-360),new Vector2(440,40),template);
             view.menu=body.gameObject;view.tablet=tablet;view.propertiesButton=tablet.navigation[3];view.propertiesPanel=list;
             tablet.Initialize();tablet.Select(TabletSection.Contacts);tablet.SetOpen(false,true);
             return tablet;
+        }
+
+        public static void EnsurePropertyBrowsing(TabletView tablet)
+        {
+            var list=tablet.propertyList;if(!list)return;
+            EnsurePropertyDetails(tablet);
+            var scroll=list.GetComponentInChildren<ScrollRect>(true);
+            if(scroll)
+            {
+                var rect=(RectTransform)scroll.transform;rect.anchoredPosition=new Vector2(0,-136);rect.sizeDelta=new Vector2(235,264);
+            }
+            if(list.message){var r=list.message.rectTransform;r.sizeDelta=new Vector2(235,36);}
+            if(!list.housingButton)
+            {
+                list.housingButton=CreateButton(list.transform,"Filter_Housing","Housing","Vivienda",new Vector2(0,-40),new Vector2(112,36),tablet.buttonTemplate);
+            }
+            if(!list.commercialButton)
+            {
+                list.commercialButton=CreateButton(list.transform,"Filter_Commercial","Commercial","Comercial",new Vector2(120,-40),new Vector2(112,36),tablet.buttonTemplate);
+            }
+            if(!list.searchInput)list.searchInput=CreateSearchInput(list.transform);
+        }
+        static void EnsurePropertyDetails(TabletView tablet)
+        {
+            var detail=tablet.propertyName?tablet.propertyName.transform.parent:null;if(!detail)return;
+            if(!tablet.propertyAddress)
+            {
+                tablet.propertyAddress=Label("AddressAndCategory",detail,new Vector2(0,-188),new Vector2(440,25),null,null,16);
+                tablet.propertyAddress.color=Gold;
+            }
+            if(!tablet.propertyNicknameInput)
+            {
+                if(!detail.Find("NicknameLabel"))Label("NicknameLabel",detail,new Vector2(0,-214),new Vector2(440,22),"NICKNAME","APODO",12).color=Gold;
+                tablet.propertyNicknameInput=CreateNicknameInput(detail);
+            }
+            tablet.propertyName.rectTransform.anchoredPosition=new Vector2(0,-155);
+            if(tablet.propertyPrice)tablet.propertyPrice.rectTransform.anchoredPosition=new Vector2(0,-264);
+            if(tablet.propertyState)tablet.propertyState.rectTransform.anchoredPosition=new Vector2(0,-295);
+            if(tablet.description)tablet.description.gameObject.SetActive(false);
+            if(tablet.purchaseButton){var r=(RectTransform)tablet.purchaseButton.transform;r.anchoredPosition=new Vector2(0,-360);r.sizeDelta=new Vector2(440,40);}
+        }
+        public static void ConfigureInput(TMP_InputField input)
+        {
+            if(!input||!input.textComponent)return;
+            var viewport=input.transform.Find("TextViewport") as RectTransform;
+            if(!viewport)
+            {
+                viewport=Rect("TextViewport",input.transform,Vector2.zero,Vector2.zero);
+                viewport.anchorMin=Vector2.zero;viewport.anchorMax=Vector2.one;
+                viewport.offsetMin=new Vector2(12,4);viewport.offsetMax=new Vector2(-12,-4);
+                viewport.gameObject.AddComponent<RectMask2D>();
+            }
+            input.textViewport=viewport;
+            void Fit(RectTransform rect)
+            {
+                rect.SetParent(viewport,false);rect.anchorMin=Vector2.zero;rect.anchorMax=Vector2.one;
+                rect.pivot=new Vector2(.5f,.5f);rect.offsetMin=rect.offsetMax=Vector2.zero;
+            }
+            Fit(input.textComponent.rectTransform);
+            foreach(var caret in input.GetComponentsInChildren<TMP_SelectionCaret>(true))Fit((RectTransform)caret.transform);
+            input.textComponent.alignment=TextAlignmentOptions.Left;
+            input.textComponent.overflowMode=TextOverflowModes.Overflow;
+            input.textComponent.textWrappingMode=TextWrappingModes.NoWrap;
+            input.textComponent.richText=false;
+            if(input.placeholder)Fit(input.placeholder.rectTransform);
+            input.customCaretColor=true;input.caretColor=Text;input.caretWidth=2;
+            input.selectionColor=new Color(Gold.r,Gold.g,Gold.b,.4f);
+            input.ForceLabelUpdate();
+        }
+        static TMP_InputField CreateSearchInput(Transform parent)
+        {
+            var root=Rect("PropertySearch",parent,new Vector2(0,-82),new Vector2(232,42));
+            var image=root.gameObject.AddComponent<Image>();image.color=Panel;image.raycastTarget=true;
+            var input=root.gameObject.AddComponent<TMP_InputField>();input.targetGraphic=image;input.lineType=TMP_InputField.LineType.SingleLine;input.characterLimit=64;
+            var text=Label("SearchText",root,new Vector2(12,0),new Vector2(208,42),null,null,16);text.raycastTarget=true;
+            text.textWrappingMode=TextWrappingModes.NoWrap;input.textComponent=text;input.textViewport=root;
+            var placeholder=Label("Placeholder",root,new Vector2(12,0),new Vector2(208,42),"Search nickname or address","Buscar apodo o dirección",15);
+            placeholder.color=new Color(.6f,.62f,.6f);input.placeholder=placeholder;
+            return input;
+        }
+        static TMP_InputField CreateNicknameInput(Transform parent)
+        {
+            var root=Rect("PropertyNickname",parent,new Vector2(0,-239),new Vector2(440,36));
+            var image=root.gameObject.AddComponent<Image>();image.color=Panel;image.raycastTarget=true;
+            var input=root.gameObject.AddComponent<TMP_InputField>();input.targetGraphic=image;input.lineType=TMP_InputField.LineType.SingleLine;input.characterLimit=32;
+            var text=Label("NicknameText",root,new Vector2(12,0),new Vector2(416,36),null,null,17);text.raycastTarget=true;
+            input.textComponent=text;input.textViewport=root;
+            var placeholder=Label("Placeholder",root,new Vector2(12,0),new Vector2(416,36),"Buy to set a nickname","Compra para poner un apodo",16);
+            placeholder.color=new Color(.6f,.62f,.6f);input.placeholder=placeholder;
+            return input;
         }
     }
 }

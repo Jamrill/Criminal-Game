@@ -9,6 +9,7 @@ using UnityEngine;
 using UnityEngine.UI;
 using JuegoCriminal.Services;
 using UnityEngine.SceneManagement;
+using JuegoCriminal.Networking;
 
 namespace JuegoCriminal.Printing
 {
@@ -65,6 +66,7 @@ namespace JuegoCriminal.Printing
         private Transform _printRevealRoot;
         private GameObject _printingObject;
         private GameObject _completedOutput;
+        private PlayerContext selectionOwner;
 
         public bool IsPrinting => isPrinting;
         public float PrintSpeedMultiplier => profile != null ? profile.PrintSpeedMultiplier : 1f;
@@ -121,7 +123,7 @@ namespace JuegoCriminal.Printing
             float duration = GetCurrentPrintDuration();
             animationView?.UpdatePrintVisuals(_printTimer, duration);
             UpdatePrintedObjectReveal(_printTimer / duration);
-            if (_printTimer >= duration) CompletePrint();
+            if (_printTimer >= duration && !SteamCoopSession.IsGuest) CompletePrint();
         }
 
         public void InteractWithPrinter()
@@ -135,6 +137,10 @@ namespace JuegoCriminal.Printing
 
         public void OpenProjectSelection()
         {
+            var actor = interactableObject ? interactableObject.CurrentInteractor : null;
+            selectionOwner = actor ? PlayerContext.For(actor) : PlayerContext.Local;
+            if (!selectionOwner || !selectionOwner.IsLocal) return;
+            playerCamera = selectionOwner.ViewCamera;
             if (isPrinting || _isSelecting || _completedOutput != null) return;
             if (printableParts == null || printableParts.Length == 0)
             {
@@ -170,6 +176,7 @@ namespace JuegoCriminal.Printing
 
         public void CancelPrint()
         {
+            if (SteamCoopSession.IsGuest) { CoopPrinterCommands.Send(this, "cancel"); return; }
             if (!isPrinting) return;
             isPrinting = false;
             DestroyPrintingPreview();
@@ -200,6 +207,12 @@ namespace JuegoCriminal.Printing
             if (selected == null || selected.RequiredPrinterLevel > PrinterLevel)
             {
                 Debug.LogWarning("[Printer3DController] La impresora no tiene nivel suficiente para esta pieza.", this);
+                return;
+            }
+            if (SteamCoopSession.IsGuest)
+            {
+                CoopPrinterCommands.Send(this, "print", selected.Id);
+                CloseProjectSelection();
                 return;
             }
             _currentPart = selected;
@@ -260,9 +273,9 @@ namespace JuegoCriminal.Printing
             if (locked)
             {
                 _disabledComponentStates.Clear();
-                RememberAndDisable(FindAnyObjectByType<ThirdPersonController>());
-                RememberAndDisable(FindAnyObjectByType<InteractorRaycast>());
-                RememberAndDisable(FindAnyObjectByType<CameraBoomCollision>());
+                RememberAndDisable(selectionOwner ? selectionOwner.GetComponent<ThirdPersonController>() : null);
+                RememberAndDisable(selectionOwner ? selectionOwner.GetComponent<InteractorRaycast>() : null);
+                RememberAndDisable(playerCamera ? playerCamera.GetComponentInParent<CameraBoomCollision>() : null);
 
                 if (disableWhileSelecting == null) return;
                 for (int i = 0; i < disableWhileSelecting.Length; i++)
@@ -449,7 +462,7 @@ namespace JuegoCriminal.Printing
                 interactableObject != null ? interactableObject.GetPromptPrefab() : null,
                 pickupText,
                 pickupPromptExtraHeight,
-                OnOutputPickedUp);
+                OnOutputPickedUp, this);
         }
 
         private void DestroyPrintingPreview()
@@ -487,6 +500,43 @@ namespace JuegoCriminal.Printing
             };
         }
 
+        public bool ExecuteNetworkCommand(string operation, string item, PlayerContext actor)
+        {
+            if (SteamCoopSession.IsGuest || !actor) return false;
+            switch (operation)
+            {
+                case "pickup":
+                    return _completedOutput && _completedOutput.TryGetComponent<PrintedPartPickup>(out var pickup)
+                        && pickup.TryPickUp(actor.GetComponentInChildren<JuegoCriminal.Inventory.PlayerInventory>());
+                case "cancel":
+                    if (!isPrinting) return false;
+                    CancelPrint(); return true;
+                case "print":
+                    var part = FindPartById(item);
+                    if (isPrinting || _completedOutput || _isSelecting || part == null || part.RequiredPrinterLevel > PrinterLevel) return false;
+                    _selectedPartIndex = System.Array.IndexOf(printableParts, part);
+                    _currentPart = part; BeginPrint(); return true;
+                default: return false;
+            }
+        }
+
+        public void SyncFromNetwork()
+        {
+            var state = Bootstrapper.Instance.SaveService.GetPrinterState(persistenceId, gameObject.scene.name);
+            if (state == null) return;
+            var current = CaptureSaveState();
+            if (current.status == state.status && current.itemId == state.itemId)
+            {
+                if (isPrinting) _printTimer = Mathf.Max(0, state.elapsedSeconds);
+                return;
+            }
+            if (_isSelecting && state.status != (int)SavedStatus.Idle) CloseProjectSelection();
+            DestroyPrintingPreview();
+            if (_completedOutput) { _completedOutput.SetActive(false); Destroy(_completedOutput); }
+            _completedOutput = null; isPrinting = false; _currentPart = null;
+            RestoreFromSave();
+        }
+
         private void RestoreFromSave()
         {
             SaveService save = Bootstrapper.Instance != null
@@ -516,7 +566,7 @@ namespace JuegoCriminal.Printing
                 CreatePrintingPreview();
                 animationView?.UpdatePrintVisuals(_printTimer, GetCurrentPrintDuration());
                 UpdatePrintedObjectReveal(_printTimer / GetCurrentPrintDuration());
-                if (_printTimer >= GetCurrentPrintDuration()) CompletePrint();
+                if (_printTimer >= GetCurrentPrintDuration() && !SteamCoopSession.IsGuest) CompletePrint();
             }
             else if (status == SavedStatus.Completed && _currentPart != null)
             {

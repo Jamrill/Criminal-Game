@@ -17,7 +17,10 @@ namespace JuegoCriminal.Environment
 
         [Header("Lighting")]
         [SerializeField, Min(0f)] private float sunIntensity = 1.15f;
-        [SerializeField, Min(0f)] private float moonIntensity = 0.16f;
+        [SerializeField, Min(0f)] private float moonIntensity = 0.025f;
+        [Tooltip("Diffuse fill reaches even enclosed rooms. Keep it low; direct sunlight and lamps provide the illumination.")]
+        [SerializeField, Range(0f, 1f)] private float dayAmbientFill = 0.35f;
+        [SerializeField, Range(0f, 1f)] private float nightAmbientFill = 0.12f;
 
         [Header("Flat sky (optional)")]
         [SerializeField] private Shader flatSkyShader;
@@ -71,6 +74,7 @@ namespace JuegoCriminal.Environment
                 UnityEngine.Rendering.RenderPipelineManager.beginCameraRendering += PrepareCamera;
             }
             _mainCamera = Camera.main;
+            ConfigureMoonShadows();
             ApplyLighting();
         }
 
@@ -82,6 +86,8 @@ namespace JuegoCriminal.Environment
             if (cycleEnabled)
             {
                 float hoursPerSecond = 24f / (Mathf.Max(0.25f, fullDayDurationMinutes) * 60f);
+                var save=JuegoCriminal.Core.Bootstrapper.Instance?JuegoCriminal.Core.Bootstrapper.Instance.SaveService:null;
+                if(save&&save.HasCurrentGame)save.Current.propertyMarketHours+=Time.deltaTime*hoursPerSecond;
                 _currentHour = Mathf.Repeat(_currentHour + Time.deltaTime * hoursPerSecond, 24f);
             }
 
@@ -93,6 +99,22 @@ namespace JuegoCriminal.Environment
             sun = sunLight;
             moon = moonLight;
             clockText = timeLabel;
+            ConfigureMoonShadows();
+        }
+
+        private void ConfigureMoonShadows()
+        {
+            if (!moon) return;
+            // URP shadows only its main directional light. The moon takes that
+            // role at night, with the same enclosure-safe bias as the sun.
+            moon.shadows = LightShadows.Hard;
+            moon.shadowStrength = 1f;
+            moon.shadowBias = sun ? sun.shadowBias : 0f;
+            moon.shadowNormalBias = sun ? sun.shadowNormalBias : 0f;
+            moon.shadowNearPlane = sun ? sun.shadowNearPlane : 0.1f;
+            var data = moon.GetComponent<UnityEngine.Rendering.Universal.UniversalAdditionalLightData>();
+            if (!data) data = moon.gameObject.AddComponent<UnityEngine.Rendering.Universal.UniversalAdditionalLightData>();
+            data.usePipelineSettings = false;
         }
 
         private Vector2 CoverageLimits => new Vector2(
@@ -177,6 +199,16 @@ namespace JuegoCriminal.Environment
                 moon.enabled = moon.intensity > 0.001f;
             }
 
+            // Do not leave an unshadowed secondary directional light shining
+            // through buildings at dawn/dusk. Reuse the main-light shadow map.
+            if (sun && moon && sun.enabled && moon.enabled)
+            {
+                bool sunDominant = sun.intensity >= moon.intensity;
+                sun.enabled = sunDominant;
+                moon.enabled = !sunDominant;
+            }
+            RenderSettings.sun = sun && sun.enabled ? sun : moon && moon.enabled ? moon : null;
+
             if (_skyMaterial != null)
             {
                 _skyMaterial.SetColor("_SkyColor", skyColor);
@@ -191,13 +223,12 @@ namespace JuegoCriminal.Environment
                 Color cloudColor = Color.Lerp(nightCloudColor, dayCloudColor, daylight);
                 cloudColor = Color.Lerp(cloudColor, twilightSkyColor * 0.8f, horizon * 0.4f);
                 _skyMaterial.SetColor("_CloudColor", cloudColor);
-                RenderSettings.sun = sun != null && sun.enabled ? sun : moon;
             }
 
             RenderSettings.ambientMode = UnityEngine.Rendering.AmbientMode.Trilight;
-            RenderSettings.ambientSkyColor = Color.Lerp(new Color(0.018f, 0.025f, 0.08f), skyColor * 0.72f, daylight);
-            RenderSettings.ambientEquatorColor = Color.Lerp(new Color(0.012f, 0.018f, 0.045f), skyColor * 0.42f, daylight);
-            RenderSettings.ambientGroundColor = Color.Lerp(new Color(0.006f, 0.009f, 0.018f), new Color(0.045f, 0.075f, 0.085f), daylight);
+            RenderSettings.ambientSkyColor = Color.Lerp(new Color(0.018f, 0.025f, 0.08f) * nightAmbientFill, skyColor * (0.72f * dayAmbientFill), daylight);
+            RenderSettings.ambientEquatorColor = Color.Lerp(new Color(0.012f, 0.018f, 0.045f) * nightAmbientFill, skyColor * (0.42f * dayAmbientFill), daylight);
+            RenderSettings.ambientGroundColor = Color.Lerp(new Color(0.006f, 0.009f, 0.018f) * nightAmbientFill, new Color(0.045f, 0.075f, 0.085f) * dayAmbientFill, daylight);
             RenderSettings.fogColor = Color.Lerp(nightSky, skyColor, daylight * 0.85f + horizon * 0.15f);
 
             if (_mainCamera == null)

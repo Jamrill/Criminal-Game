@@ -26,6 +26,13 @@ namespace JuegoCriminal.Construction
     }
     public static class StairConstruction
     {
+        public static Vector3 SnapGrid(BuildPlot plot,Vector3 position)
+        {
+            var local=plot.Grid.InverseTransformPoint(position);var origin=plot.FurnitureGridOffset;
+            local.x=origin.x+Mathf.Round((local.x-origin.x)/BuildPlot.CellSize)*BuildPlot.CellSize;
+            local.z=origin.y+Mathf.Round((local.z-origin.y)/BuildPlot.CellSize)*BuildPlot.CellSize;
+            return plot.Grid.TransformPoint(local);
+        }
         public static bool IsStairs(BuildEntry entry)=>entry?.prefab && entry.prefab.name.Equals("Stairs",StringComparison.OrdinalIgnoreCase);
         public static Vector3 SnapVacatedPosition(BuildEntry entry,BuildPlot plot,Vector3 position,Quaternion rotation)
         {
@@ -114,7 +121,7 @@ namespace JuegoCriminal.Construction
         }
         // Derive the upper exit from the highest sloping collider, not the mesh's
         // decorative bounds. Those extend past the last step and erased the hall.
-        static bool Exit(BuildEntry entry,BuildPlot plot,BuildRecord record,out Vector3 point,out Vector3 direction,out float width)
+        static bool Exit(BuildEntry entry,BuildPlot plot,BuildRecord record,out Vector3 point,out Vector3 direction,out float width,bool entrance=false)
         {
             point=direction=default;width=4;float highest=float.NegativeInfinity;
             var root=entry.prefab.transform;
@@ -127,8 +134,10 @@ namespace JuegoCriminal.Construction
                 var b=root.InverseTransformPoint(box.transform.TransformPoint(box.center+axis*length*.5f));
                 if(Mathf.Abs(a.y-b.y)<.2f)continue;
                 var high=a.y>b.y?a:b;var low=a.y>b.y?b:a;
-                if(high.y<=highest)continue;highest=high.y;
-                var localDirection=Vector3.ProjectOnPlane(high-low,Vector3.up).normalized;
+                float score=entrance?-low.y:high.y;
+                if(score<=highest)continue;highest=score;
+                var localDirection=Vector3.ProjectOnPlane(entrance?low-high:high-low,Vector3.up).normalized;
+                if(entrance)high=low;
                 bool alongX=Mathf.Abs(localDirection.x)>Mathf.Abs(localDirection.z);
                 // The ramp collider extends slightly beyond the modular last tread.
                 float end=alongX?high.x:high.z;
@@ -143,10 +152,11 @@ namespace JuegoCriminal.Construction
             }
             return highest>float.NegativeInfinity;
         }
-        public static bool Landing(BuildCatalog catalog,BuildPlot plot,BuildRecord record,out Rect landing,out float level)
+        public static bool Landing(BuildCatalog catalog,BuildPlot plot,BuildRecord record,out Rect landing,out float level,bool entrance=false)
         {
             landing=default;level=0;var entry=catalog.Find(record.definitionId);
-            if(!IsStairs(entry) || !Passage(catalog,plot,record,out _,out level) || !Exit(entry,plot,record,out var p,out var dir,out float width))return false;
+            if(!IsStairs(entry) || !Passage(catalog,plot,record,out _,out level) || !Exit(entry,plot,record,out var p,out var dir,out float width,entrance))return false;
+            if(entrance)level=plot.Grid.InverseTransformPoint(record.position).y;
             if(Mathf.Abs(dir.x)>Mathf.Abs(dir.z))
                 landing=Rect.MinMaxRect(Mathf.Min(p.x,p.x+Mathf.Sign(dir.x)*4),p.z-width*.5f,Mathf.Max(p.x,p.x+Mathf.Sign(dir.x)*4),p.z+width*.5f);
             else landing=Rect.MinMaxRect(p.x-width*.5f,Mathf.Min(p.z,p.z+Mathf.Sign(dir.z)*4),p.x+width*.5f,Mathf.Max(p.z,p.z+Mathf.Sign(dir.z)*4));
@@ -154,8 +164,9 @@ namespace JuegoCriminal.Construction
         }
         public static bool Passage(BuildCatalog catalog,BuildPlot plot,BuildRecord record,out Rect opening,out float level)
         {
-            opening=default;level=0;var entry=catalog.Find(record.definitionId);var wall=Wall(catalog);
-            if(!IsStairs(entry) || wall==null)return false;
+            opening=default;level=0;var entry=catalog.Find(record.definitionId);
+            if(!IsStairs(entry))return false;
+            var wall=Wall(catalog);if(wall==null)return false;
             var points=new List<Vector3>();var footprint=LocalFootprint(entry);
             var matrix=plot.Grid.worldToLocalMatrix*Matrix4x4.TRS(record.position,record.rotation,record.scale);
             foreach(float x in new[]{footprint.xMin,footprint.xMax})foreach(float z in new[]{footprint.yMin,footprint.yMax})
@@ -171,21 +182,38 @@ namespace JuegoCriminal.Construction
             level=Mathf.Round(points[0].y*20)/20f+wall.prefab.GetComponent<WallTopology>().WorldHeight;
             return true;
         }
+        // The entire authored 3 x 3 module is one stairwell. Separate ramp holes
+        // leave a ceiling bridge across the turn and block the player's head.
+        internal static List<List<Vector2>> FloorOpenings(BuildCatalog catalog,BuildPlot plot,BuildRecord record)
+        {
+            return Passage(catalog,plot,record,out var bounds,out _)?new(){Rectangle(bounds)}:new();
+        }
+        public static bool SupportsAccess(PlacedBuildObject floor)
+        {
+            var plot=floor?floor.GetComponentInParent<BuildPlot>():null;if(!plot||!plot.catalog)return false;
+            var pieces=Tile(floor,plot.Grid,out float height);
+            foreach(var item in plot.GetComponentsInChildren<PlacedBuildObject>())
+            {
+                if(item.deleted||!IsStairs(plot.catalog.Find(item.definitionId)))continue;
+                var record=item.Capture();
+                foreach(bool entrance in new[]{false,true})
+                    if(Landing(plot.catalog,plot,record,out var access,out float level,entrance)&&Mathf.Abs(level-height)<.06f)
+                        foreach(var piece in pieces)
+                            if(RoomGeometry.AreaInRectangle(new RoomGeometry.Region{outline=piece,min=piece.Aggregate(Vector2.Min),max=piece.Aggregate(Vector2.Max)},access.min,access.max)>.0001f)return true;
+            }
+            return false;
+        }
         public static RoomGeometry.Region WithPassages(RoomGeometry.Region source,BuildPlot plot,float level,bool preserveDeleted=true)
         {
             var result=new RoomGeometry.Region{outline=source.outline,min=source.min,max=source.max};result.holes.AddRange(source.holes);
             if(!plot.catalog)return result;
-            var records=plot.GetComponentsInChildren<PlacedBuildObject>().Where(p=>!p.deleted).Select(p=>p.Capture());
-            if(preserveDeleted)records=records.Concat(BuildDeletionLedger.Deleted(plot));
+            // Capture only stairs: ordinary furniture/walls cannot create stair passages.
+            var records=plot.GetComponentsInChildren<PlacedBuildObject>().Where(p=>!p.deleted && IsStairs(plot.catalog.Find(p.definitionId))).Select(p=>p.Capture());
+            records=records.ToArray();
             foreach(var record in records)
             {
                 if(Passage(plot.catalog,plot,record,out var opening,out float y) && Mathf.Abs(y-level)<.06f)
-                    result.holes.Add(Rectangle(opening));
-                // Selling a prefab also removes its embedded landing. Automatic
-                // room completion must not buy that surface back behind the
-                // player's back; a new stair/manual floor can explicitly repair it.
-                if(record.deleted && IsStairs(plot.catalog.Find(record.definitionId)))
-                    result.holes.AddRange(PrefabFloors(plot.catalog.Find(record.definitionId),plot,record,level));
+                    result.holes.AddRange(FloorOpenings(plot.catalog,plot,record));
             }
             return preserveDeleted?FloorEditing.WithRemovedFloors(result,plot,level):result;
         }
@@ -230,7 +258,7 @@ namespace JuegoCriminal.Construction
         {
             try{return PlanGeometry(catalog,plot,stairs);}
             catch(RoomGeometry.GeometryLimitException)
-            {return new StairBuildPlan{plot=plot,stairs=stairs,error=T("Stair enclosure is too complex to calculate safely","El cerramiento de la escalera es demasiado complejo para calcularlo con seguridad")};}
+            {return new StairBuildPlan{plot=plot,stairs=stairs,error=T("Stair opening is too complex to calculate safely","El hueco de la escalera es demasiado complejo para calcularlo con seguridad")};}
         }
         static StairBuildPlan PlanGeometry(BuildCatalog catalog,BuildPlot plot,BuildRecord stairs)
         {
@@ -239,109 +267,64 @@ namespace JuegoCriminal.Construction
             // module, never a ceiling or a wall that this transaction may remove.
             if(!SpaceAvailable(catalog,plot,stairs,plan.blockers))
             {plan.error=T("Staircases overlap or need a 4 m landing between their fronts","Las escaleras se solapan o necesitan una casilla de 4 m entre sus frentes");return plan;}
-            if(!Passage(catalog,plot,stairs,out var opening,out float level)){plan.error=T("No wall template for staircase enclosure","Falta una pared base para cerrar la escalera");return plan;}
-            var manager=plot.GetComponent<RoomConstruction>();
-            if(!manager){plan.error=T("Plot has no room system","El solar no tiene sistema de salas");return plan;}
-            // A sale may have invalidated the graph earlier in this frame, before
-            // RoomConstruction.LateUpdate. Never reuse a stale closed-room cache.
-            manager.RefreshForEditing();
-            var hole=Rectangle(opening);
+            if(!Passage(catalog,plot,stairs,out var opening,out float level)){plan.error=T("Cannot determine staircase storey height","No se puede determinar la altura de planta de la escalera");return plan;}
+            // Stairs use only their authored prefab. Do not generate an enclosure
+            // or refresh the room graph while moving the placement preview.
+            var flightHoles=FloorOpenings(catalog,plot,stairs);
+            CutFloors(plan,level,flightHoles);
+            if(!Landing(catalog,plot,stairs,out var landing,out _))
+            {plan.error=T("Cannot locate the upper stair exit","No se encuentra la salida superior de la escalera");return plan;}
+            // Only clear existing geometry obstructing the passage. No walls,
+            // landing tiles, supports or roof pieces are purchased with the stair.
+            // The ceiling of the NEXT storey is not crossed by this staircase.
+            return plan;
+        }
+        static void CutFloors(StairBuildPlan plan,float cutHeight,List<List<Vector2>> holes)
+        {
+            var plot=plan.plot;
             foreach(var item in plot.GetComponentsInChildren<PlacedBuildObject>())
             {
                 if(item.deleted || !item.ProtectedFloor)continue;
-                var pieces=Tile(item,plot.Grid,out float top);if(Mathf.Abs(top-level)>.06f)continue;
-                var remaining=RoomGeometry.Subtract(pieces,hole);
+                var pieces=Tile(item,plot.Grid,out float top);if(Mathf.Abs(top-cutHeight)>.06f)continue;
+                var remaining=pieces;
+                foreach(var cut in holes)remaining=RoomGeometry.Subtract(remaining,cut);
                 float oldArea=pieces.Sum(p=>Mathf.Abs(RoomGeometry.SignedArea(p))),newArea=remaining.Sum(p=>Mathf.Abs(RoomGeometry.SignedArea(p)));
                 if(oldArea-newArea<.00001f)continue;
                 var before=item.Capture();var after=JsonUtility.FromJson<BuildRecord>(JsonUtility.ToJson(before));
-                if(newArea<.00001f)after.deleted=true;
+                // This is a temporary stair opening, not a deliberate permanent
+                // roof deletion. Once the stair is sold it may close again.
+                if(newArea<.00001f){after.deleted=true;after.allowAutomaticRebuild=true;}
                 else
                 {
                     // Cut at the actual surface height without moving its pivot.
                     var matrix=Matrix4x4.TRS(after.position,after.rotation,after.scale).inverse;var triangles=new List<Vector3>();
                     foreach(var polygon in remaining)for(int i=1;i<polygon.Count-1;i++)foreach(var p in new[]{polygon[0],polygon[i],polygon[i+1]})
                         triangles.Add(matrix.MultiplyPoint3x4(plot.Grid.TransformPoint(new Vector3(p.x,top,p.y))));
-                    after.floorTriangles=triangles.ToArray();
+                    after.floorTriangles=triangles.ToArray();after.hasFloorPatch=true;
                 }
                 plan.edits.Add((item,before,after));
             }
-            if(!Landing(catalog,plot,stairs,out var landing,out _))
-            {plan.error=T("Cannot locate the upper stair exit","No se encuentra la salida superior de la escalera");return plan;}
-            var existingRoom=manager.rooms.FirstOrDefault(r=>Mathf.Abs(r.floor-level)<.06f &&
-                RoomGeometry.AreaInRectangle(r.shape,opening.min,opening.max)>=opening.width*opening.height-.0001f &&
-                RoomGeometry.AreaInRectangle(r.shape,landing.min,landing.max)>=landing.width*landing.height-.0001f);
-            // Add one tile only in front of the upper exit. The stairwell itself
-            // supplies the other three enclosure edges: no side/back landing ring.
-            // Landing is derived from the highest ramp, so quarter turns retain
-            // the same exit direction instead of assuming a world-space front.
-            var enclosure=Rect.MinMaxRect(Mathf.Min(opening.xMin,landing.xMin),Mathf.Min(opening.yMin,landing.yMin),
-                Mathf.Max(opening.xMax,landing.xMax),Mathf.Max(opening.yMax,landing.yMax));
-            // Facing modules with touching/overlapping landing areas form one
-            // upper hall. Its old internal partitions must not block either exit.
-            bool sharedLanding=false;
-            foreach(var other in plot.GetComponentsInChildren<PlacedBuildObject>())
+        }
+        // Initial world restore only, never a per-frame scan or a paid sale.
+        // Reuse construction's exact cut operation for roofs saved under old rules.
+        public static int RefreshExistingOpenings(BuildPlot plot)
+        {
+            if(!plot || !plot.catalog)return 0;
+            var openings=new Dictionary<float,List<List<Vector2>>>();
+            foreach(var item in plot.GetComponentsInChildren<PlacedBuildObject>())
             {
-                if(other.deleted || other.propertyId!=plot.propertyId || other.GetComponentInParent<BuildPlot>()!=plot || !IsStairs(catalog.Find(other.definitionId)))continue;
-                var r=other.Capture();
-                if(!Facing(catalog,plot,stairs,r,out float gap,out bool aligned)||!aligned||gap<BuildPlot.CellSize-.02f||gap>BuildPlot.CellSize*2+.02f)continue;
-                sharedLanding=true;
-                Passage(catalog,plot,r,out var otherOpening,out _);Landing(catalog,plot,r,out var otherLanding,out _);
-                enclosure=Rect.MinMaxRect(Mathf.Min(enclosure.xMin,Mathf.Min(otherOpening.xMin,otherLanding.xMin)),Mathf.Min(enclosure.yMin,Mathf.Min(otherOpening.yMin,otherLanding.yMin)),
-                    Mathf.Max(enclosure.xMax,Mathf.Max(otherOpening.xMax,otherLanding.xMax)),Mathf.Max(enclosure.yMax,Mathf.Max(otherOpening.yMax,otherLanding.yMax)));
+                if(item.deleted || !IsStairs(plot.catalog.Find(item.definitionId)))continue;
+                var record=item.Capture();
+                if(!Passage(plot.catalog,plot,record,out _,out float top))continue;
+                if(!openings.TryGetValue(top,out var holes))openings.Add(top,holes=new());
+                holes.AddRange(FloorOpenings(plot.catalog,plot,record));
             }
-            var upper=existingRoom!=null?existingRoom.shape:Region(enclosure);var wallEntry=Wall(catalog);var template=wallEntry.prefab.GetComponent<WallTopology>();
-            float height=template.WorldHeight;
-            foreach(var point in upper.outline)
-                if(!plot.Contains(plot.Grid.TransformPoint(new Vector3(point.x,level+height,point.y))))
-                {plan.error=T("The plot has no space for the upper staircase enclosure","El solar no tiene espacio para el cerramiento superior de la escalera");return plan;}
-            var local=WallGeometry.At(template,Vector3.zero,Quaternion.identity,wallEntry.prefab.transform.localScale).Single();
-            var existingSpans=plot.GetComponentsInChildren<WallTopology>()
-                .Where(w=>w.isActiveAndEnabled && w.GetComponentInParent<BuildPlot>()==plot && (!w.GetComponent<PlacedBuildObject>() || !w.GetComponent<PlacedBuildObject>().deleted))
-                .SelectMany(WallGeometry.World).ToArray();
-            for(int side=0;existingRoom==null && side<4;side++)
-            {
-                var a=upper.outline[side];var b=upper.outline[(side+1)%4];int count=Mathf.RoundToInt(Vector2.Distance(a,b)/4);
-                for(int step=0;step<count;step++)
-                {
-                    var start=Vector2.Lerp(a,b,(float)step/count);var end=Vector2.Lerp(a,b,(float)(step+1)/count);
-                    var from=plot.Grid.TransformPoint(new Vector3(start.x,level,start.y));var to=plot.Grid.TransformPoint(new Vector3(end.x,level,end.y));
-                    // A long glass/window/door section can cover several modules.
-                    // Keep it intact, including the installed door and its identity.
-                    bool exists=existingSpans.Any(e=>e.Distance3D(from)<.06f && e.Distance3D(to)<.06f);
-                    if(exists)continue;
-                    var rotation=Quaternion.AngleAxis(Vector3.SignedAngle(local.b-local.a,to-from,Vector3.up),Vector3.up);
-                    var position=from-rotation*local.a;
-                    plan.additions.Add(new BuildRecord{definitionId=wallEntry.id,propertyId=plot.propertyId,sceneName=plot.gameObject.scene.name,position=position,rotation=rotation,scale=wallEntry.prefab.transform.localScale,finish=-1});
-                }
-            }
-            StairAdaptation.Prepare(plan,catalog,wallEntry,opening,enclosure,level,height,sharedLanding);
-            if(!string.IsNullOrEmpty(plan.error))return plan;
-            var removed=plan.edits.Where(e=>e.after.deleted&&e.item.GetComponent<WallTopology>()).Select(e=>e.item).ToArray();
-            var joined=WallReconfiguration.Enclosure(catalog,plot,plan.additions,plot.Grid.rotation,removed);
-            joined.removed.AddRange(removed.Where(p=>!joined.removed.Contains(p)));
-            if(!WallReconfiguration.Validate(joined,catalog,out var wallError,plan.blockers)){plan.error=wallError;return plan;}
-            plan.additions.Clear();plan.additions.AddRange(joined.added);
-            foreach(var item in joined.removed)
-            {
-                StairAdaptation.Remove(plan,item);
-            }
-            var floor=catalog.entries.First(e=>e.prefab && e.prefab.GetComponent<BuildFloorCoverage>());
-            // Never mutate the cached room outline/holes while preparing a preview.
-            var floorRegion=WithPassages(upper,plot,level);floorRegion.holes.Add(hole);
-            // Evaluate the POST-cut floor, not the current world. Historical
-            // holes remain elsewhere, but must never erase a newly required exit.
-            var coverage=RoomGeometry.Subtract(manager.SurfacesAt(level,false),hole);
-            coverage.AddRange(PrefabFloors(catalog.Find(stairs.definitionId),plot,stairs,level));
-            var missing=RoomGeometry.Missing(floorRegion,coverage);
-            var exitRegion=Region(landing);
-            var livePassages=WithPassages(exitRegion,plot,level,false);
-            if(livePassages.holes.Any(h=>RoomGeometry.Subtract(new List<List<Vector2>>{exitRegion.outline},h).Sum(p=>Mathf.Abs(RoomGeometry.SignedArea(p)))<landing.width*landing.height-.001f))
-            {plan.error=T("Another staircase blocks the upper landing","Otra escalera ocupa el desembarco superior");return plan;}
-            missing.AddRange(RoomGeometry.Missing(exitRegion,coverage.Concat(missing).ToArray()));
-            plan.additions.AddRange(manager.PlanTiles(missing,level,floor));
-            float roof=existingRoom!=null?existingRoom.ceiling:level+height;
-            plan.additions.AddRange(manager.PlanTiles(RoomGeometry.Missing(WithPassages(upper,plot,roof),manager.SurfacesAt(roof,true)),roof,floor));
-            return plan;
+            var plan=new StairBuildPlan{plot=plot};
+            try { foreach(var level in openings)CutFloors(plan,level.Key,level.Value); }
+            catch(RoomGeometry.GeometryLimitException)
+            {Debug.LogWarning("Stair opening repair exceeded geometry budget; existing floors left unchanged",plot);return 0;}
+            foreach(var edit in plan.edits)edit.item.Restore(edit.after,plot.catalog);
+            return plan.edits.Count;
         }
         public static bool TouchesUpperStorey(BuildEntry entry,BuildPlot plot,Vector3 position,Quaternion rotation,WallTopology wall)
         {
@@ -421,6 +404,9 @@ namespace JuegoCriminal.Construction
         {
             var plan=Plan(catalog,plot,record);
             int cost=plan.Cost(catalog);
+            var properties=money?money.GetComponent<JuegoCriminal.Services.PropertyService>():null;
+            if(!ConstructionPermissions.CanEdit(plot,record,properties)||plan.additions.Any(r=>!ConstructionPermissions.CanEdit(plot,r,properties))||
+                plan.edits.Any(e=>!ConstructionPermissions.CanEdit(e.item,properties)||(!e.after.deleted&&!ConstructionPermissions.CanEdit(plot,e.after,properties))))return null;
             if(!Validate(plan,catalog) || !money.TrySpend(Math.Max(0,cost)))return null;
             var created=new List<PlacedBuildObject>();
             try
@@ -433,7 +419,10 @@ namespace JuegoCriminal.Construction
                     if(!item)throw new InvalidOperationException("Staircase construction failed");created.Add(item);
                 }
                 if(cost<0)money.AddMoney(-cost);
-                WallTopology.RefreshScene(plot.gameObject.scene);WallTopology.MarkDirty();return created[0];
+                // In play mode the registered walls are refreshed by the shared
+                // frame budget; do not force a synchronous whole-scene pass here.
+                if(!Application.isPlaying)WallTopology.RefreshScene(plot.gameObject.scene);
+                WallTopology.MarkDirty();return created[0];
             }
             catch(Exception e)
             {

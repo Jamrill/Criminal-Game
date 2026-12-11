@@ -165,6 +165,7 @@ namespace JuegoCriminal.Construction
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)] static void Clear() => Active=null;
         private void Start()
         {
+            if (!PlayerContext.AcceptsLocalInput(this)) return;
             movement=GetComponent<ThirdPersonController>(); interactor=GetComponent<InteractorRaycast>(); inventory=GetComponent<InventoryMenuUI>();
             capsule=GetComponent<CharacterController>();
             view=embeddedUI ? embeddedUI : uiPrefab ? Instantiate(uiPrefab,transform,false) : BuildMenuView.Create();
@@ -184,16 +185,17 @@ namespace JuegoCriminal.Construction
         }
         private void Update()
         {
+            if (!PlayerContext.AcceptsLocalInput(this)) return;
             UpdatePreviewColor(validMaterial,validPreviewColor);
             UpdatePreviewColor(invalidMaterial,invalidPreviewColor);
             editing.Clear();
             foreach(var preview in floorPreviews)if(preview.Root)preview.Root.SetActive(false);
             placementBlockers.Clear();
             if(!view || !catalog) return;
-            if(!properties) properties=FindAnyObjectByType<PropertyService>();
-            if(!economy) economy=FindAnyObjectByType<EconomyService>();
+            if(!properties) properties=JuegoCriminal.Player.PlayerContext.PropertiesFor(this);
+            if(!economy) economy=JuegoCriminal.Player.PlayerContext.EconomyFor(this);
             var occupied=BuildPlot.Active.Where(p=>p && p.gameObject.scene==gameObject.scene && p.ContainsPlayer(transform,capsule)).ToArray();
-            plot=occupied.FirstOrDefault(p=>p.CanBuild(properties));
+            plot=occupied.FirstOrDefault(CanBuildHere);
             contextPlot=plot?plot:occupied.FirstOrDefault(p=>p.propertyId>=0);
             RefreshContextPrompt();
             if(wallStroke.Active && wallStroke.Plot!=plot)CancelWallStroke();
@@ -220,15 +222,9 @@ namespace JuegoCriminal.Construction
                 return;
             }
             if(floorStrokeStart.HasValue && (Mouse.current==null || !Mouse.current.leftButton.isPressed))CancelWallStroke();
-            if(wallStroke.Active && Mouse.current!=null && Mouse.current.leftButton.wasReleasedThisFrame)
-            {
-                editing.Clear();
-                bool placed=ConstructionEconomy.BuildWalls(catalog,pendingWalls,plot,economy);
-                CancelWallStroke();
-                if(!placed)view.status.text=T("Walls not built: occupied space or insufficient funds","Paredes no construidas: espacio ocupado o saldo insuficiente");
-                return;
-            }
-            if(wallStroke.Active && (Mouse.current==null || !Mouse.current.leftButton.isPressed))CancelWallStroke();
+            // Release is committed after processing this frame's pointer below;
+            // committing here lost the final section when aim and release coincided.
+            if(wallStroke.Active && (Mouse.current==null || (!Mouse.current.leftButton.isPressed&&!Mouse.current.leftButton.wasReleasedThisFrame)))CancelWallStroke();
             if(menuOpen)
             {
                 if(view.buildButton)view.buildButton.interactable=building || plot;
@@ -241,7 +237,7 @@ namespace JuegoCriminal.Construction
             // even when the pointer is outside a button or over an empty UI area.
             if(freeCursor) return;
             guides?.Hide();
-            var camera=Camera.main; if(!camera) return;
+            var camera=JuegoCriminal.Player.PlayerContext.CameraFor(this); if(!camera) return;
             bool overUI=freeCursor && EventSystem.current && EventSystem.current.IsPointerOverGameObject();
             Ray ray=freeCursor ? camera.ScreenPointToRay(Mouse.current.position.ReadValue()) : camera.ViewportPointToRay(new Vector3(.5f,.5f,0));
             bool aimedReplacement=!wallStroke.Active && finish<0 && selected?.prefab && selected.mount==BuildMount.Ground && selected.prefab.GetComponent<WallTopology>() &&
@@ -262,7 +258,7 @@ namespace JuegoCriminal.Construction
                     if(surface && plot.Contains(hit.point))
                     {
                         var marker=surface.GetComponentInParent<PlacedBuildObject>();
-                        if(marker && marker.propertyId==plot.propertyId) { surface.Apply(catalog.finishes[finish]); marker.finish=finish; }
+                        if(marker && marker.propertyId==plot.propertyId && ConstructionPermissions.CanEdit(marker,properties)) { surface.Apply(catalog.finishes[finish]); marker.finish=finish; }
                     }
                 }
                 return;
@@ -303,14 +299,14 @@ namespace JuegoCriminal.Construction
                 }
             }
             var rotation=plot.Grid.rotation*Quaternion.Euler(0,rotationSteps*90,0);
-            if(BuildFootprint.Uses(selected) || FloorEditing.IsFloor(selected))cellCenter=BuildFootprint.SnapAnchor(selected,plot,point,rotation);
+            if(!StairConstruction.IsStairs(selected) && (BuildFootprint.Uses(selected) || FloorEditing.IsFloor(selected)))cellCenter=BuildFootprint.SnapAnchor(selected,plot,point,rotation);
             var position=BuildPlacement.Position(selected,cellCenter,rotation);
             position=BuildPlacement.ClampToPlot(selected,plot,position,rotation);
             if(StairConstruction.IsStairs(selected))
             {
                 position=StairConstruction.SnapToStorey(plot,position);
                 position=StairConstruction.SnapBoundary(selected,plot,position,rotation);
-                position=StairConstruction.SnapVacatedPosition(selected,plot,position,rotation);
+                position=StairConstruction.SnapGrid(plot,StairConstruction.SnapVacatedPosition(selected,plot,position,rotation));
                 cellCenter=BuildFootprint.Anchor(selected,position,rotation);
             }
             if(selectedWall && !wallStroke.Active)
@@ -321,7 +317,9 @@ namespace JuegoCriminal.Construction
                 position=BuildPlacement.ClampToPlot(selected,plot,position,rotation);
                 cellCenter=position+rotation*Vector3.Scale(selectedWall.bottomCenter,selected.prefab.transform.localScale);
             }
-            var strokeTarget=position;
+            // Keep the pointer's actual cell: clamping the whole prefab before
+            // selecting a span can retreat the target at a plot boundary.
+            var strokeTarget=wallStroke.Active?wallStroke.Target(point):position;
             int strokeIndex=0;bool strokeCandidate=!wallStroke.Active || wallStroke.Next(position,out position,out strokeIndex);
             if(wallStroke.Active)
             {
@@ -330,8 +328,9 @@ namespace JuegoCriminal.Construction
                 for(int i=0;i<1024 && wallStroke.Next(strokeTarget,out var next,out int index);i++)
                 {
                     var anchor=next+rotation*Vector3.Scale(selectedWall.bottomCenter,selected.prefab.transform.localScale);
-                    var join=WallReconfiguration.Placement(catalog,plot,selected,next,rotation);
-                    if(join!=null?!WallReconfiguration.Validate(join,catalog,out _,placementBlockers):!BuildPlacement.IsValid(selected,plot,next,rotation,anchor,placementBlockers))break;
+                    // Solid walls are validated as one consolidated stroke below,
+                    // including both end corners and every pending section.
+                    if(!WallGeometry.Solid(selected) && !BuildPlacement.IsValid(selected,plot,next,rotation,anchor,placementBlockers))break;
                     if(!QueueAffordableWall(next,rotation,anchor))break;
                     wallStroke.Commit(index);
                 }
@@ -343,6 +342,14 @@ namespace JuegoCriminal.Construction
                 bool pendingValid=pendingWallPlan==null||WallReconfiguration.Validate(pendingWallPlan,catalog,out _,placementBlockers);
                 long cost=pendingWallPlan!=null?pendingWallPlan.Difference(catalog):(long)catalog.Cost(selected)*pendingWalls.Count;
                 bool canPay=pendingValid&&economy&&(cost<=0||cost<=economy.Money);
+                if(Mouse.current!=null && Mouse.current.leftButton.wasReleasedThisFrame)
+                {
+                    editing.Clear();
+                    bool placed=ConstructionEconomy.BuildWalls(catalog,pendingWalls,plot,economy);
+                    CancelWallStroke();
+                    if(!placed)view.status.text=T("Walls not built: occupied space or insufficient funds","Paredes no construidas: espacio ocupado o saldo insuficiente");
+                    return;
+                }
                 if(pendingWallPlan!=null)editing.ShowPlan(pendingWallPlan,catalog,canPay?validMaterial:invalidMaterial);
                 foreach(var preview in pendingPreviews)preview.SetMaterial(canPay?validMaterial:invalidMaterial);
                 ghost.SetActive(false);
@@ -387,9 +394,10 @@ namespace JuegoCriminal.Construction
                 editing.ShowStairPlan(stairPlan,catalog,validMaterial,invalidMaterial);
             }
             if(!valid)editing.HighlightBlockers(placementBlockers,invalidMaterial);
-            bool affordable=economy && economy.CanAfford(placementCost);
+            bool affordable=economy && (placementCost<=0 || economy.CanAfford(placementCost));
             ShowGuides(position,rotation,cellCenter,valid && affordable);
             ghostVisual.SetMaterial(valid && affordable ? validMaterial : invalidMaterial);
+            // A negative net price is a refund from the removed floor pieces.
             view.status.text=ConstructionText.Title(selected)+" | $"+placementCost+"\n"+(!affordable ? T("Insufficient funds","Saldo insuficiente") : valid ? T("Green: click to place","Verde: clic para colocar") : StairConstruction.IsStairs(selected) && !string.IsNullOrEmpty(stairPlan.error)?stairPlan.error:T("Red: occupied or outside the plot","Rojo: ocupado o fuera del solar"))+T("\nAlt: cursor · R: rotate\nWheel: distance · Esc: exit","\nAlt: cursor · R: girar\nRueda: distancia · Esc: salir");
             if(!overUI && valid && affordable && (Mouse.current.leftButton.wasPressedThisFrame || (wallStroke.Active && Mouse.current.leftButton.isPressed)) && plot.CanBuild(properties))
             {
@@ -483,7 +491,7 @@ namespace JuegoCriminal.Construction
         private void RefreshContextPrompt()
         {
             if(!view || !view.contextPrompt)return;
-            bool owned=contextPlot&&properties&&properties.IsOwned(contextPlot.propertyId);
+            bool owned=CanBuildHere(contextPlot);
             bool show=!menuOpen&&!building&&Time.timeScale>0&&contextPlot&&properties&&(!owned||contextPlot.buildable);
             view.contextPrompt.gameObject.SetActive(show);
             if(show)view.contextPrompt.text=GameInput.GetBindingDisplayString(GameInputAction.BuildOrBuy,0)+"  "+(owned?T("Build","Construir"):T("Buy","Comprar"));
@@ -495,11 +503,16 @@ namespace JuegoCriminal.Construction
             if(!view || !contextPlot || !properties)return;
             CancelWallStroke();editing.Clear();
             if(building){Exit();return;}
-            if(contextPlot.CanBuild(properties))
+            if(CanBuildHere(contextPlot))
             {plot=contextPlot;building=true;menuOpen=false;SetCaptured(true);RefreshUI();return;}
-            if(properties.IsOwned(contextPlot.propertyId))return;
             building=false;menuOpen=true;SetCaptured(true);RefreshUI();
             if(view.tablet)view.tablet.OpenProperty(contextPlot);else view.SetPropertiesVisible(true);
+        }
+        bool CanBuildHere(BuildPlot candidate)
+        {
+            if(!candidate||!candidate.buildable||!properties)return false;
+            var unit=candidate.GetComponent<BuildingUnits>()?.At(transform.position+candidate.Grid.up*.2f);
+            return unit!=null?properties.IsOwned(unit.Id):properties.IsOwned(candidate.propertyId);
         }
         private void UpdateControlMode()
         {

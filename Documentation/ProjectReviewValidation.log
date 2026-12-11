@@ -1,0 +1,2257 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.3/staging' branch; Version is '6000.3.8f1 (1c7db571dde0) revision 1867189'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26200) Professional' Language: 'es' Physical Memory: 15750 MB
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-adm_mgarciajavier" at "2026-12-10T12:50:20.9270037Z"
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-10T12:50:20Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.3.8f1\Editor\Unity.exe
+-batchmode
+-nographics
+-projectPath
+C:/Users/adm_mgarciajavier/Documents/Unity projects/Criminal-Game
+-executeMethod
+ProjectReviewValidation.Run
+-quit
+-logFile
+C:/Users/adm_mgarciajavier/Documents/Unity projects/Criminal-Game/Documentation/ProjectReviewValidation.log
+Successfully changed project path to: C:/Users/adm_mgarciajavier/Documents/Unity projects/Criminal-Game
+C:/Users/adm_mgarciajavier/Documents/Unity projects/Criminal-Game
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+Player connection [18912]  Target information:
+
+Player connection [18912]  * "[IP] 10.232.22.11 [Port] 55504 [Flags] 2 [Guid] 755836714 [EditorId] 755836714 [Version] 1048832 [Id] WindowsEditor(7,SEP02003ECP4) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [18912]  * "[IP] 169.254.83.107 [Port] 55504 [Flags] 2 [Guid] 755836714 [EditorId] 755836714 [Version] 1048832 [Id] WindowsEditor(7,SEP02003ECP4) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [18912] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [18912] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-24496" after 0.4 seconds.
+[Licensing::Module] Licensing is not yet initialized.
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.17.4+4293ba1
+  Session Id:              66c9bc6671334d70a43cbb2c6390c662
+  Correlation Id:          e2b570ace844e376c5bd04664eacdf0f
+  External correlation Id: 4736059677935090196
+  Machine Id:              /vGJGymoPSYuLyiSLmM/5/OP03Q=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-adm_mgarciajavier" (connect: 0.00s, validation: 0.00s, handshake: 1.78s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-adm_mgarciajavier-notifications" at "2026-12-10T12:50:22.7089693Z"
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 6872099004708-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.01
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 1.81s
+[Licensing::Module] Licensing is initialized (took 0.88s).
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 4.99 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.3.8f1 (1c7db571dde0)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.3.8f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/adm_mgarciajavier/Documents/Unity projects/Criminal-Game/Assets
+Forcing GfxDevice: Null
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+NullGfxDevice:
+    Version:  NULL 1.0 [1.0]
+    Renderer: Null Device
+    Vendor:   Unity Technologies
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.3.8f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.3.8f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.3.8f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56496
+Using cacheserver namespaces - metadata:defaultmetadata, artifacts:defaultartifacts
+Using cacheserver namespaces - metadata:defaultmetadata, artifacts:defaultartifacts
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.8f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.003230 seconds.
+- Loaded All Assemblies, in  0.499 seconds
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.482 seconds
+Domain Reload Profiling: 977ms
+	BeginReloadAssembly (170ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (9ms)
+	RebuildCommonClasses (41ms)
+	RebuildNativeTypeToScriptingClass (14ms)
+	initialDomainReloadingComplete (61ms)
+	LoadAllAssembliesAndSetupDomain (208ms)
+		LoadAssemblies (156ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (204ms)
+			TypeCache.Refresh (202ms)
+				TypeCache.ScanAssembly (187ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (1ms)
+	FinalizeReload (483ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (442ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (59ms)
+			SetLoadedEditorAssemblies (5ms)
+			BeforeProcessingInitializeOnLoad (111ms)
+			ProcessInitializeOnLoadAttributes (184ms)
+			ProcessInitializeOnLoadMethodAttributes (83ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+Package Manager log level set to [2]
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 61 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.ai.navigation@2.0.10 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.ai.navigation@c33a115e9883)
+    com.unity.collab-proxy@2.11.3 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.collab-proxy@e566cd3e7623)
+    com.unity.formats.fbx@5.1.5 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.formats.fbx@86d1698ebb13)
+    com.unity.ide.rider@3.0.39 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.ide.rider@4504839d03f7)
+    com.unity.ide.visualstudio@2.0.26 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.ide.visualstudio@a99d56dec63f)
+    com.unity.inputsystem@1.18.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.inputsystem@57d0e36f6123)
+    com.unity.postprocessing@3.5.1 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.postprocessing@4a41da475b74)
+    com.unity.timeline@1.8.10 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.timeline@7f8b2fb101b6)
+    com.unity.visualscripting@1.9.9 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.visualscripting@191c0d7e3b69)
+    com.unity.searcher@4.9.4 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.searcher@d45a78918735)
+    com.autodesk.fbx@5.1.3 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.autodesk.fbx@90432ec06ab5)
+    com.unity.burst@1.8.27 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.burst@973857688024)
+    com.unity.mathematics@1.3.3 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.mathematics@19a9377c4ffa)
+    com.unity.collections@2.6.2 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.collections@aea9d3bd5e19)
+    com.unity.nuget.mono-cecil@1.11.6 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff)
+    com.unity.test-framework.performance@3.2.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.test-framework.performance@0840f58e4562)
+  Built-in packages:
+    com.unity.multiplayer.center@1.0.1 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.multiplayer.center@f01f4ba8d00a)
+    com.unity.render-pipelines.universal@17.3.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.render-pipelines.universal@a6e30d1f59f5)
+    com.unity.shadergraph@17.3.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.shadergraph@d44b48771ebb)
+    com.unity.test-framework@1.6.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.test-framework@0b7a23ab2e1d)
+    com.unity.ugui@2.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.ugui@bb329a87fcdc)
+    com.unity.modules.accessibility@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.particlesystem@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.screencapture@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.terrain@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tilemap@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.ui@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.vr@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.vr)
+    com.unity.modules.wind@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.ext.nunit@2.0.5 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.ext.nunit@d8c07649098d)
+    com.unity.render-pipelines.core@17.3.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.render-pipelines.core@d6dfd1e235d5)
+    com.unity.render-pipelines.universal-config@17.0.3 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.render-pipelines.universal-config@8dc1aab4af1d)
+  Embedded packages:
+    com.rlabrecque.steamworks.net@file:C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Packages\com.rlabrecque.steamworks.net (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Packages\com.rlabrecque.steamworks.net)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.05 seconds
+[ScriptCompilation] Requested script compilation because: Assetdatabase observed changes in script compilation related files
+Starting: C:\Program Files\Unity\Hub\Editor\6000.3.8f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/adm_mgarciajavier/Documents/Unity projects/Criminal-Game
+DisplayProgressbar: Compiling Scripts
+Starting: C:\Program Files\Unity\Hub\Editor\6000.3.8f1\Editor\Data\netcorerun\netcorerun.exe "C:\Program Files\Unity\Hub\Editor\6000.3.8f1\Editor\Data\Tools\BuildPipeline\ScriptCompilationBuildProgram.exe" "Library/Bee/1900b0aE.dag.json" "Library/Bee/1900b0aE-inputdata.json" "Library\Bee\buildprogram0.traceevents"
+WorkingDir: C:/Users/adm_mgarciajavier/Documents/Unity projects/Criminal-Game
+ExitCode: 4 Duration: 0s628ms
+Rebuilding DAG because FileSignature timestamp changed: Library/Bee/1900b0aE-inputdata.json
+[670/952    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+*** Tundra requires additional run (0.53 seconds), 1 items updated, 664 evaluated
+ExitCode: 0 Duration: 1s246ms
+Starting: C:\Program Files\Unity\Hub\Editor\6000.3.8f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --dagfilejson="Library\Bee\1900b0aE.dag.json" --profile="Library/Bee/backend2.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/adm_mgarciajavier/Documents/Unity projects/Criminal-Game
+ExitCode: 0 Duration: 4s713ms
+Finished compiling graph: 956 nodes, 17678 flattened edges (14682 ToBuild, 150 ToUse), maximum node priority 1001
+[524/952    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.rsp
+[742/952    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[944/952    3s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
+Assets\Scripts\Player\PlayerLocomotionAnimation.cs(19,56): warning CS0414: The field 'PlayerLocomotionAnimation.diagonalBodyAngle' is assigned but its value is never used
+[945/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+[946/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll, with 138 defines and 341 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[947/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll, with 140 defines and 322 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[948/952    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+[949/952    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+[950/952    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[951/952    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+*** Tundra build success (4.56 seconds), 10 items updated, 952 evaluated
+Assets\Scripts\Player\PlayerLocomotionAnimation.cs(19,56): warning CS0414: The field 'PlayerLocomotionAnimation.diagonalBodyAngle' is assigned but its value is never used
+AssetDatabase: script compilation time: 7.348376s
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  1.315 seconds
+Refreshing native plugins compatible for Editor in 9.05 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 7.45 ms, found 5 plugins.
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  3.787 seconds
+Domain Reload Profiling: 5090ms
+	BeginReloadAssembly (370ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (15ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (166ms)
+	RebuildCommonClasses (40ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (43ms)
+	LoadAllAssembliesAndSetupDomain (835ms)
+		LoadAssemblies (674ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (298ms)
+			TypeCache.Refresh (204ms)
+				TypeCache.ScanAssembly (193ms)
+			BuildScriptInfoCaches (78ms)
+			ResolveRequiredComponents (12ms)
+	FinalizeReload (3788ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (3396ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (35ms)
+			SetLoadedEditorAssemblies (6ms)
+			BeforeProcessingInitializeOnLoad (264ms)
+			ProcessInitializeOnLoadAttributes (2956ms)
+			ProcessInitializeOnLoadMethodAttributes (120ms)
+			AfterProcessingInitializeOnLoad (14ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (20ms)
+Start importing Assets/Materials/Pelo.mat using Guid(70c4465b41b031f4f9fd5aaa47ef7af5) (NativeFormatImporter) -> (artifact id: 'f6a1a70c29ebb231c024a31654d10e80') in 0.026401 seconds
+Start importing Assets/Materials/Metal_Container.mat using Guid(228a4a460c409d64fbae19dd21bd1451) (NativeFormatImporter) -> (artifact id: 'a18a65ef615a5fa823bbc102ff98540d') in 0.0094934 seconds
+Start importing Assets/Materials/Plastic_2.mat using Guid(65f2375bf0958714d90c00ebf4074dc8) (NativeFormatImporter) -> (artifact id: 'c84e44c7b89173a44149d1db9e383054') in 0.0046787 seconds
+Start importing Assets/Materials/cloth.mat using Guid(56595a0fb8e94d64f8455245682b2d1e) (NativeFormatImporter) -> (artifact id: 'cd76ee5bde776e0e8e390cd03b738f0a') in 0.004891 seconds
+Start importing Assets/Materials/Furniture/Madera_Miel.mat using Guid(b71490f824bb4d04aa41be610aae0001) (NativeFormatImporter) -> (artifact id: 'bd8d9586a20cb785b2df2121cc19cd74') in 0.0077092 seconds
+Start importing Assets/Materials/Furniture/Metal_Grafito_Satinado.mat using Guid(b71490f824bb4d04aa41be610aae0002) (NativeFormatImporter) -> (artifact id: '2124747d52ad438ca3b922256634983e') in 0.0091938 seconds
+Start importing Assets/Materials/Leather.mat using Guid(79f1e04017d9d2a4485eb7d3130878ce) (NativeFormatImporter) -> (artifact id: 'f629e8d61081d2d569af6cb2b60ce341') in 0.0078631 seconds
+Start importing Assets/Materials/Wood.mat using Guid(8ade6b4dbbfae0a4189c237dfd5bda75) (NativeFormatImporter) -> (artifact id: '890f8804f821eff95f13f0af19974ee7') in 0.0042282 seconds
+Start importing Assets/Materials/ATM/ATM_Shell.mat using Guid(4dfb022839ed06d4d80cef6ce3ca90f8) (NativeFormatImporter) -> (artifact id: '909abb6a284477c9e6a81c9a90684b59') in 0.0045195 seconds
+Start importing Assets/Materials/Skin.mat using Guid(0e2a3fc1c3a61dd499d7b633d36d50c6) (NativeFormatImporter) -> (artifact id: '4075ffbf70ce7850a6f4a5ef4570dc42') in 0.0056226 seconds
+Refreshing native plugins compatible for Editor in 6.17 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=ae66385be8d3c864dab97cb73e208a8d): Total: 13.952 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=5 ms, native=4728 ms
+		Asset DB Callback time: managed=355 ms, native=74 ms
+		Scripting: domain reloads=1, domain reload time=1315 ms, compile time=7402 ms, other=69 ms
+		Project Asset Count: scripts=1505, non-scripts=3466
+		Asset File Changes: new=1, changed=11, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokeCustomDependenciesCallbacks: 0.002ms
+	InvokePackagesCallback: 67.301ms
+	ApplyChangesToAssetFolders: 1.035ms
+	Scan: 161.550ms
+	OnSourceAssetsModified: 0.964ms
+	CategorizeAssetsWithTransientArtifact: 66.206ms
+	ProcessAssetsWithTransientArtifactChanges: 103.595ms
+	CategorizeAssets: 230.032ms
+	ImportOutOfDateAssets: 3923.711ms (-3581.395ms without children)
+		ImportManagerImport: 99.297ms (2.461ms without children)
+			ImportInProcess: 96.836ms
+		CompileScripts: 7402.102ms
+		ReloadNativeAssets: 0.066ms
+		UnloadImportedAssets: 1.213ms
+		ReloadImportedAssets: 0.002ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.383ms
+		InitializingProgressBar: 0.007ms
+		PostProcessAllAssetNotificationsAddChangedAssets: 0.002ms
+		OnDemandSchedulerStart: 1.033ms
+	PostProcessAllAssets: 360.054ms
+	Hotreload: 10.692ms
+	GatherAllCurrentPrimaryArtifactRevisions: 0.002ms
+	UnloadStreamsBegin: 2.464ms
+	PersistCurrentRevisions: 0.451ms
+	UnloadStreamsEnd: 0.002ms
+	GenerateScriptTypeHashes: 19.644ms
+	Untracked: 9024.011ms
+
+Application.AssetDatabase Initial Refresh End
+Scanning for USB devices : 6.021ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-Criminal Bussines
+Unloading 52 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6954 unused Assets / (3.9 MB). Loaded Objects now: 7779.
+Memory consumption went from 214.7 MB to 210.8 MB.
+Total: 16.689700 ms (FindLiveObjects: 0.774000 ms CreateObjectMapping: 1.324000 ms MarkObjects: 10.389400 ms  DeleteObjects: 4.200700 ms)
+
+Unloading 1 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 1 unused Assets / (2.7 KB). Loaded Objects now: 7782.
+Memory consumption went from 201.0 MB to 201.0 MB.
+Total: 9.184900 ms (FindLiveObjects: 0.467600 ms CreateObjectMapping: 0.312100 ms MarkObjects: 8.366800 ms  DeleteObjects: 0.037100 ms)
+
+PROJECT_REVIEW_SOURCES 283
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:AuditSources () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:99)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:41)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 99)
+
+PROJECT_REVIEW_PASS Furniture/Metal_Grafito_Satinado URP Lit
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:45)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Furniture/Metal_Grafito_Satinado intended finish
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:46)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Furniture/Metal_Grafito_Satinado retains physically useful reflections/highlights
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:48)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS cloth URP Lit
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:45)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS cloth intended finish
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:46)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS cloth retains physically useful reflections/highlights
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:48)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Skin URP Lit
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:45)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Skin intended finish
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:46)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Skin retains physically useful reflections/highlights
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:48)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Pelo URP Lit
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:45)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Pelo intended finish
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:46)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Pelo retains physically useful reflections/highlights
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:48)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Leather URP Lit
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:45)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Leather intended finish
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:46)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Leather retains physically useful reflections/highlights
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:48)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Furniture/Madera_Miel URP Lit
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:45)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Furniture/Madera_Miel intended finish
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:46)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Furniture/Madera_Miel retains physically useful reflections/highlights
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:48)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Wood URP Lit
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:45)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Wood intended finish
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:46)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Wood retains physically useful reflections/highlights
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:48)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Plastic_2 URP Lit
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:45)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Plastic_2 intended finish
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:46)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Plastic_2 retains physically useful reflections/highlights
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:48)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Metal_Container URP Lit
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:45)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Metal_Container intended finish
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:46)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS Metal_Container retains physically useful reflections/highlights
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:48)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS ATM/ATM_Shell URP Lit
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:45)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS ATM/ATM_Shell intended finish
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:46)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS ATM/ATM_Shell retains physically useful reflections/highlights
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:48)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/Cartel_Se_Vende.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/Construction/Completes/+_wall_complete.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/Construction/Completes/Corner_Wall.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/Construction/Completes/Diagonal_Wall.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/Construction/Completes/Glass_wall.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/Construction/Completes/Glass_Wall_door_complete.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/Construction/Completes/T_wall_complete.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/Construction/Completes/Wall_complete.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/Construction/Completes/Wall_door_hole.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/Construction/Completes/Window_Wall.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/Construction/Door.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/Construction/Incompletes/+_Wall_incomplete.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/Construction/Incompletes/Corner_Wall_incomplete.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/Construction/Incompletes/Diagonal_Wall_incomplete.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/Construction/Incompletes/Glass_Wall_door_incomplete.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/Construction/Incompletes/Glass_Wall_incomplete.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/Construction/Incompletes/T_Wall_incomplete.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/Construction/Incompletes/Wall_door_hole_incomplete.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/Construction/Incompletes/Wall_incomplete.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/Construction/Incompletes/Window_wall_incomplete.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/Construction/Main_Door_Commercial.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/Construction/Main_Door_Housing.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/Construction/Semincompletes/+_wall_semincomplete.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/Construction/Semincompletes/Corner_Wall_semincomplete.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/Construction/Semincompletes/Diagonal_Wall_semincomplete.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/Construction/Semincompletes/Glass_Wall_door_semincomplete.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/Construction/Semincompletes/Glass_wall_semincomplete.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/Construction/Semincompletes/T_wall_semincomplete.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/Construction/Semincompletes/Wall_door_hole_semincomplete.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/Construction/Semincompletes/Wall_semincomplete.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/Construction/Semincompletes/Window_Wall_semincomplete.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/Container.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/Floor.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/Furniture/Bathtub.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/Furniture/Bed.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/Furniture/Central_display_unit.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/Furniture/Chair.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/Furniture/Counter.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/Furniture/Display_shelving_unit.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/Furniture/Floor_lamp.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/Furniture/Kitchen cabinet.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/Furniture/Light_point.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/Furniture/Light_point_Cold.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/Furniture/Sink.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/Furniture/Sofa.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/Furniture/Table.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/Furniture/Toilet.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/Interaction/ATM.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/old/Asphalt.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/old/External_round_sidewalk.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/old/External_round_sidewalk_with_extra_border.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/old/Fence.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/old/Internal_round_sidewalk.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/old/Median.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/old/Señal_Tráfico_Parking.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/old/Sidewalk.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/old/Sidewalk_Corner_Round.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/old/Signal_Traffic_Lane.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/old/Tree_sidewalk.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/Player.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/Printers/New_Cheap_3D_Printer.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/SideWalk_big_round_incomplete.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/SideWalk_incomplete.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/SideWalk_inner_incomplete.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/SideWalk_large_incomplete.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/SideWalk_round_incomplete.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/Stairs.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/Streetlight.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/UI/ATM_Prompt.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/UI/Button_sample.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/UI/Button_sample_small.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/UI/Button_Tablet.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/UI/ConstructionUI.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/UI/InventoryUI.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/UI/OptionsPanel.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/UI/SlotRow.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/UI/SlotRowCoop.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/UI/SlotsPanel.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_PASS No missing scripts: Assets/Prefabs/UI/Text_Prefab.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:58)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+[ScriptCompilation] Requested script compilation because: Recompiling all scripts before compiling player scripts because Auto Refresh is disabled.
+Starting: C:\Program Files\Unity\Hub\Editor\6000.3.8f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/adm_mgarciajavier/Documents/Unity projects/Criminal-Game
+ExitCode: 0 Duration: 0s504ms
+[744/952    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+*** Tundra build success (0.41 seconds), 1 items updated, 952 evaluated
+[ScriptCompilation] Requested script compilation because: Compiling scripts for player
+Starting: C:\Program Files\Unity\Hub\Editor\6000.3.8f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/19d0c00P.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssembliesAndTypeDB
+WorkingDir: C:/Users/adm_mgarciajavier/Documents/Unity projects/Criminal-Game
+ExitCode: 4 Duration: 0s535ms
+[413/635    0s] WriteResponseFile Library/Bee/artifacts/rsp/4747638433968585886.rsp
+Rebuilding DAG because FileSignature timestamp changed: Library/Bee/19d0c00P-inputdata.json
+[523/635    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+*** Tundra requires additional run (0.42 seconds), 2 items updated, 517 evaluated
+Starting: C:\Program Files\Unity\Hub\Editor\6000.3.8f1\Editor\Data\netcorerun\netcorerun.exe "C:\Program Files\Unity\Hub\Editor\6000.3.8f1\Editor\Data\Tools\BuildPipeline\ScriptCompilationBuildProgram.exe" "Library/Bee/19d0c00P.dag.json" "Library/Bee/19d0c00P-inputdata.json" "Library\Bee\buildprogram0.traceevents"
+WorkingDir: C:/Users/adm_mgarciajavier/Documents/Unity projects/Criminal-Game
+Total cache size 198409316
+Total cache size after purge 198409316, took 00:00:00.9771406
+ExitCode: 0 Duration: 0s697ms
+Starting: C:\Program Files\Unity\Hub\Editor\6000.3.8f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/19d0c00P.dag" --continue-on-failure --dagfilejson="Library\Bee\19d0c00P.dag.json" --profile="Library/Bee/backend2.traceevents" ScriptAssembliesAndTypeDB
+WorkingDir: C:/Users/adm_mgarciajavier/Documents/Unity projects/Criminal-Game
+ExitCode: 0 Duration: 26s
+Finished compiling graph: 646 nodes, 7098 flattened edges (5904 ToBuild, 82 ToUse), maximum node priority 329
+[           0s] Delete 63 artifact files that are no longer in use. (like Documentation\ScriptOrganizationPlayerCompilation)
+[259/645    0s] WriteText Library/Bee/artifacts/StandaloneWindows64_CodeGen/UnityEngine.TestRunner.rsp
+[260/645    0s] WriteText Library/Bee/artifacts/StandaloneWindows64_CodeGen/UnityEngine.UI.rsp
+[261/645    0s] WriteText Library/Bee/artifacts/StandaloneWindows64_CodeGen/Unity.Burst.rsp
+[262/645    0s] WriteText Library/Bee/artifacts/StandaloneWindows64_CodeGen/UnityEditor.UI.rsp
+[266/645    0s] WriteText Library/Bee/artifacts/StandaloneWindows64_CodeGen/Unity.Mathematics.rsp
+[267/645    0s] WriteText Library/Bee/artifacts/19d0c00P.dag/UnityEngine.UI.rsp
+[274/645    0s] WriteText Library/Bee/artifacts/19d0c00P.dag/Unity.Burst.rsp
+[277/645    0s] WriteText Library/Bee/artifacts/StandaloneWindows64_CodeGen/UnityEditor.TestRunner.rsp
+[288/645    0s] WriteText Library/Bee/artifacts/19d0c00P.dag/Unity.Mathematics.rsp
+[289/645    0s] WriteText Library/Bee/artifacts/StandaloneWindows64_CodeGen/Unity.Collections.rsp
+[290/645    0s] WriteText Library/Bee/artifacts/19d0c00P.dag/Unity.Collections.rsp
+[296/645    0s] WriteText Library/Bee/artifacts/19d0c00P.dag/Unity.InputSystem.rsp
+[306/645    0s] WriteText Library/Bee/artifacts/StandaloneWindows64_CodeGen/Unity.Collections.CodeGen.rsp
+[311/645    0s] WriteText Library/Bee/artifacts/19d0c00P.dag/Unity.RenderPipelines.Core.Runtime.rsp
+[312/645    0s] WriteText Library/Bee/artifacts/StandaloneWindows64_CodeGen/Unity.Burst.CodeGen.rsp
+[313/645    0s] WriteText Library/Bee/artifacts/19d0c00P.dag/Unity.VisualScripting.Core.rsp
+[314/645    0s] WriteText Library/Bee/artifacts/19d0c00P.dag/Unity.RenderPipeline.Universal.ShaderLibrary.rsp
+[320/645    0s] WriteText Library/Bee/artifacts/19d0c00P.dag/Unity.UnifiedRayTracing.Runtime.rsp
+[326/645    0s] WriteText Library/Bee/artifacts/19d0c00P.dag/Unity.RenderPipelines.GPUDriven.Runtime.rsp
+[327/645    0s] WriteText Library/Bee/artifacts/19d0c00P.dag/Unity.RenderPipelines.Core.Runtime.Shared.rsp
+[337/645    0s] WriteText Library/Bee/artifacts/19d0c00P.dag/Unity.RenderPipelines.Universal.Config.Runtime.rsp
+[367/645    0s] WriteText Library/Bee/artifacts/19d0c00P.dag/Unity.InternalAPIEngineBridge.004.rsp
+[368/645    0s] WriteText Library/Bee/artifacts/19d0c00P.dag/Unity.RenderPipelines.Universal.Runtime.rsp
+[369/645    0s] WriteText Library/Bee/artifacts/19d0c00P.dag/Unity.VisualScripting.Flow.rsp
+[370/645    0s] WriteText Library/Bee/artifacts/19d0c00P.dag/Unity.TextMeshPro.rsp
+[371/645    0s] WriteText Library/Bee/artifacts/19d0c00P.dag/Unity.RenderPipelines.Universal.Shaders.rsp
+[372/645    0s] WriteText Library/Bee/artifacts/19d0c00P.dag/Unity.AI.Navigation.rsp
+[373/645    0s] WriteText Library/Bee/artifacts/19d0c00P.dag/Unity.RenderPipelines.Universal.2D.Runtime.rsp
+[374/645    0s] WriteText Library/Bee/artifacts/19d0c00P.dag/Unity.Formats.Fbx.Runtime.rsp
+[375/645    0s] WriteText Library/Bee/artifacts/19d0c00P.dag/Unity.Multiplayer.Center.Common.rsp
+[376/645    0s] WriteText Library/Bee/artifacts/19d0c00P.dag/Unity.InputSystem.ForUI.rsp
+[377/645    0s] WriteText Library/Bee/artifacts/19d0c00P.dag/Unity.Postprocessing.Runtime.rsp
+[379/645    0s] WriteText Library/Bee/artifacts/19d0c00P.dag/Unity.VisualScripting.State.rsp
+[380/645    0s] WriteText Library/Bee/artifacts/19d0c00P.dag/com.rlabrecque.steamworks.net.rsp2
+[381/645    0s] WriteText Library/Bee/artifacts/19d0c00P.dag/Unity.Timeline.rsp
+[382/645    0s] WriteText Library/Bee/artifacts/19d0c00P.dag/com.rlabrecque.steamworks.net.UnityAdditionalFile.txt
+[383/645    0s] WriteText Library/Bee/artifacts/19d0c00P.dag/Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.rsp
+[393/645    0s] WriteText Library/Bee/artifacts/19d0c00P.dag/Autodesk.Fbx.rsp
+[394/645    0s] WriteText Library/Bee/artifacts/19d0c00P.dag/com.rlabrecque.steamworks.net.rsp
+[395/645    0s] WriteText Library/Bee/artifacts/19d0c00P.dag/Unity.VisualScripting.DocCodeExamples.rsp
+[396/645    0s] WriteText Library/Bee/artifacts/19d0c00P.dag/Autodesk.Fbx.BuildTestAssets.rsp
+[397/645    0s] WriteText Library/Bee/artifacts/19d0c00P.dag/Unity.RenderPipelines.Core.ShaderLibrary.rsp
+[398/645    0s] WriteText Library/Bee/artifacts/19d0c00P.dag/Assembly-CSharp.rsp
+[399/645    0s] WriteResponseFile Library/Bee/artifacts/rsp/10692270139188822220.rsp
+[400/645    0s] WriteResponseFile Library/Bee/artifacts/rsp/12362636066987723603.rsp
+[401/645    0s] WriteResponseFile Library/Bee/artifacts/rsp/13768636669109363927.rsp
+[402/645    0s] WriteResponseFile Library/Bee/artifacts/rsp/32894240066753865.rsp
+[403/645    0s] WriteResponseFile Library/Bee/artifacts/rsp/2636947979695225538.rsp
+[404/645    0s] WriteResponseFile Library/Bee/artifacts/rsp/587430158705183776.rsp
+[405/645    0s] WriteResponseFile Library/Bee/artifacts/rsp/15871781932453371214.rsp
+[406/645    0s] WriteResponseFile Library/Bee/artifacts/rsp/2338232360635105562.rsp
+[407/645    0s] WriteResponseFile Library/Bee/artifacts/rsp/8454677204542361214.rsp
+[408/645    0s] WriteResponseFile Library/Bee/artifacts/rsp/14576354783304252547.rsp
+[409/645    0s] WriteResponseFile Library/Bee/artifacts/rsp/3887822417675732726.rsp
+[410/645    0s] WriteResponseFile Library/Bee/artifacts/rsp/11123504901683379742.rsp
+[411/645    0s] WriteResponseFile Library/Bee/artifacts/rsp/3438379445251782502.rsp
+[412/645    0s] WriteResponseFile Library/Bee/artifacts/rsp/17842716184187606326.rsp
+[413/645    0s] WriteText Library/Bee/artifacts/19d0c00P.dag/com.rlabrecque.steamworks.net.dll.mvfrm.rsp
+[414/645    0s] WriteResponseFile Library/Bee/artifacts/rsp/10477580866674467465.rsp
+[415/645    0s] WriteResponseFile Library/Bee/artifacts/rsp/11084205969140169423.rsp
+[416/645    0s] WriteResponseFile Library/Bee/artifacts/rsp/6916152916060024264.rsp
+[417/645    0s] WriteResponseFile Library/Bee/artifacts/rsp/17026404448019075659.rsp
+[418/645    0s] WriteResponseFile Library/Bee/artifacts/rsp/16135697666860307022.rsp
+[419/645    0s] WriteResponseFile Library/Bee/artifacts/rsp/1298260818312780408.rsp
+[420/645    0s] WriteResponseFile Library/Bee/artifacts/rsp/17753076975080521786.rsp
+[421/645    0s] WriteResponseFile Library/Bee/artifacts/rsp/1968557896156128413.rsp
+[422/645    0s] WriteResponseFile Library/Bee/artifacts/rsp/12430404722161324859.rsp
+[423/645    0s] WriteResponseFile Library/Bee/artifacts/rsp/11524381084900561913.rsp
+[424/645    0s] WriteResponseFile Library/Bee/artifacts/rsp/16482157087101471040.rsp
+[425/645    0s] WriteResponseFile Library/Bee/artifacts/rsp/15229710991967674500.rsp
+[426/645    0s] WriteResponseFile Library/Bee/artifacts/rsp/8233675451445964398.rsp
+[427/645    0s] WriteResponseFile Library/Bee/artifacts/rsp/10128746638868206108.rsp
+[428/645    0s] WriteResponseFile Library/Bee/artifacts/rsp/1014583349498767225.rsp
+[429/645    0s] WriteResponseFile Library/Bee/artifacts/rsp/3915493620804696129.rsp
+[430/645    0s] WriteResponseFile Library/Bee/artifacts/rsp/4785370087603955865.rsp
+[431/645    0s] WriteResponseFile Library/Bee/artifacts/rsp/3865823120260162099.rsp
+[432/645    0s] WriteResponseFile Library/Bee/artifacts/rsp/4315404852578458422.rsp
+[433/645    1s] Csc Library/Bee/artifacts/StandaloneWindows64_CodeGen/UnityEngine.TestRunner.dll (+2 others)
+[434/645    1s] Csc Library/Bee/artifacts/19d0c00P.dag/UnityEngine.UI.dll (+2 others)
+[435/645    1s] Csc Library/Bee/artifacts/StandaloneWindows64_CodeGen/UnityEngine.UI.dll (+2 others)
+[           0s] Csc Library/Bee/artifacts/StandaloneWindows64_CodeGen/UnityEngine.TestRunner.dll (+2 others) [CacheWrite 00000000000000000000000000000005]
+[           0s] Csc Library/Bee/artifacts/19d0c00P.dag/UnityEngine.UI.dll (+2 others) [CacheWrite 00000000000000000000000000000005]
+[           0s] Csc Library/Bee/artifacts/StandaloneWindows64_CodeGen/UnityEngine.UI.dll (+2 others) [CacheWrite 00000000000000000000000000000005]
+[452/645    1s] Csc Library/Bee/artifacts/19d0c00P.dag/Unity.InternalAPIEngineBridge.004.dll (+2 others)
+[453/645    1s] Csc Library/Bee/artifacts/19d0c00P.dag/Unity.Multiplayer.Center.Common.dll (+2 others)
+[454/645    2s] Csc Library/Bee/artifacts/19d0c00P.dag/Unity.AI.Navigation.dll (+2 others)
+[455/645    2s] Csc Library/Bee/artifacts/StandaloneWindows64_CodeGen/UnityEditor.TestRunner.dll (+2 others)
+[456/645    2s] Csc Library/Bee/artifacts/19d0c00P.dag/Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.dll (+2 others)
+[           1s] Csc Library/Bee/artifacts/19d0c00P.dag/Unity.InternalAPIEngineBridge.004.dll (+2 others) [CacheWrite 00000000000000000000000000000005]
+[           0s] Csc Library/Bee/artifacts/19d0c00P.dag/Unity.Multiplayer.Center.Common.dll (+2 others) [CacheWrite 00000000000000000000000000000005]
+[           0s] Csc Library/Bee/artifacts/19d0c00P.dag/Unity.AI.Navigation.dll (+2 others) [CacheWrite 00000000000000000000000000000005]
+[           0s] Csc Library/Bee/artifacts/StandaloneWindows64_CodeGen/UnityEditor.TestRunner.dll (+2 others) [CacheWrite 00000000000000000000000000000005]
+[           1s] Csc Library/Bee/artifacts/19d0c00P.dag/Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.dll (+2 others) [CacheWrite 00000000000000000000000000000005]
+[461/645    3s] Csc Library/Bee/artifacts/19d0c00P.dag/Unity.Burst.dll (+2 others)
+[           0s] Csc Library/Bee/artifacts/19d0c00P.dag/Unity.Burst.dll (+2 others) [CacheWrite 00000000000000000000000000000005]
+[463/645    4s] Csc Library/Bee/artifacts/19d0c00P.dag/Unity.InputSystem.dll (+2 others)
+[464/645    1s] Csc Library/Bee/artifacts/19d0c00P.dag/Unity.RenderPipelines.Universal.Shaders.dll (+2 others)
+[           0s] Csc Library/Bee/artifacts/19d0c00P.dag/Unity.InputSystem.dll (+2 others) [CacheWrite 00000000000000000000000000000005]
+[467/645    5s] Csc Library/Bee/artifacts/19d0c00P.dag/Unity.Mathematics.dll (+2 others)
+[468/645    1s] Csc Library/Bee/artifacts/StandaloneWindows64_CodeGen/UnityEditor.UI.dll (+2 others)
+[469/645    1s] Csc Library/Bee/artifacts/19d0c00P.dag/Unity.RenderPipelines.Core.ShaderLibrary.dll (+2 others)
+[           0s] Csc Library/Bee/artifacts/19d0c00P.dag/Unity.RenderPipelines.Universal.Shaders.dll (+2 others) [CacheWrite 00000000000000000000000000000005]
+[471/645    2s] Csc Library/Bee/artifacts/19d0c00P.dag/Unity.Postprocessing.Runtime.dll (+2 others)
+[           0s] Csc Library/Bee/artifacts/19d0c00P.dag/Unity.Mathematics.dll (+2 others) [CacheWrite 00000000000000000000000000000005]
+[           0s] Csc Library/Bee/artifacts/StandaloneWindows64_CodeGen/UnityEditor.UI.dll (+2 others) [CacheWrite 00000000000000000000000000000005]
+[           0s] Csc Library/Bee/artifacts/19d0c00P.dag/Unity.RenderPipelines.Core.ShaderLibrary.dll (+2 others) [CacheWrite 00000000000000000000000000000005]
+[           0s] Csc Library/Bee/artifacts/19d0c00P.dag/Unity.Postprocessing.Runtime.dll (+2 others) [CacheWrite 00000000000000000000000000000005]
+[477/645    2s] Csc Library/Bee/artifacts/19d0c00P.dag/Unity.TextMeshPro.dll (+2 others)
+[478/645    1s] Csc Library/Bee/artifacts/19d0c00P.dag/Unity.Formats.Fbx.Runtime.dll (+2 others)
+[           0s] Csc Library/Bee/artifacts/19d0c00P.dag/Unity.TextMeshPro.dll (+2 others) [CacheWrite 00000000000000000000000000000005]
+[           0s] Csc Library/Bee/artifacts/19d0c00P.dag/Unity.Formats.Fbx.Runtime.dll (+2 others) [CacheWrite 00000000000000000000000000000005]
+[480/645    0s] MovedFromExtractor-Combine Library/Bee/artifacts/19d0c00P.dag/com.rlabrecque.steamworks.net.dll.mvfrm
+[489/645    1s] Csc Library/Bee/artifacts/19d0c00P.dag/Unity.InputSystem.ForUI.dll (+2 others)
+[490/645    2s] Csc Library/Bee/artifacts/19d0c00P.dag/Unity.VisualScripting.Core.dll (+2 others)
+[491/645    2s] Csc Library/Bee/artifacts/19d0c00P.dag/Unity.Timeline.dll (+2 others)
+[492/645    2s] Csc Library/Bee/artifacts/19d0c00P.dag/Autodesk.Fbx.dll (+2 others)
+[493/645    3s] Csc Library/Bee/artifacts/StandaloneWindows64_CodeGen/Unity.Burst.dll (+2 others)
+[           0s] Csc Library/Bee/artifacts/19d0c00P.dag/Unity.VisualScripting.Core.dll (+2 others) [CacheWrite 00000000000000000000000000000005]
+[           1s] Csc Library/Bee/artifacts/19d0c00P.dag/Unity.InputSystem.ForUI.dll (+2 others) [CacheWrite 00000000000000000000000000000005]
+[           0s] Csc Library/Bee/artifacts/19d0c00P.dag/Unity.Timeline.dll (+2 others) [CacheWrite 00000000000000000000000000000005]
+[           1s] Csc Library/Bee/artifacts/19d0c00P.dag/Autodesk.Fbx.dll (+2 others) [CacheWrite 00000000000000000000000000000005]
+[           0s] Csc Library/Bee/artifacts/StandaloneWindows64_CodeGen/Unity.Burst.dll (+2 others) [CacheWrite 00000000000000000000000000000005]
+[501/645    4s] Csc Library/Bee/artifacts/19d0c00P.dag/Unity.Collections.dll (+2 others)
+[           0s] Csc Library/Bee/artifacts/19d0c00P.dag/Unity.Collections.dll (+2 others) [CacheWrite 00000000000000000000000000000005]
+[505/645    4s] Csc Library/Bee/artifacts/StandaloneWindows64_CodeGen/Unity.Mathematics.dll (+2 others)
+[           0s] Csc Library/Bee/artifacts/StandaloneWindows64_CodeGen/Unity.Mathematics.dll (+2 others) [CacheWrite 00000000000000000000000000000005]
+[506/645    3s] Csc Library/Bee/artifacts/19d0c00P.dag/com.rlabrecque.steamworks.net.dll (+2 others)
+[509/645    1s] Csc Library/Bee/artifacts/19d0c00P.dag/Autodesk.Fbx.BuildTestAssets.dll (+2 others)
+[           0s] Csc Library/Bee/artifacts/19d0c00P.dag/com.rlabrecque.steamworks.net.dll (+2 others) [CacheWrite 00000000000000000000000000000005]
+[510/645    1s] Csc Library/Bee/artifacts/StandaloneWindows64_CodeGen/Unity.Burst.CodeGen.dll (+2 others)
+[511/645    2s] Csc Library/Bee/artifacts/19d0c00P.dag/Unity.VisualScripting.Flow.dll (+2 others)
+[           0s] Csc Library/Bee/artifacts/19d0c00P.dag/Autodesk.Fbx.BuildTestAssets.dll (+2 others) [CacheWrite 00000000000000000000000000000005]
+[           0s] Csc Library/Bee/artifacts/StandaloneWindows64_CodeGen/Unity.Burst.CodeGen.dll (+2 others) [CacheWrite 00000000000000000000000000000005]
+[           0s] Csc Library/Bee/artifacts/19d0c00P.dag/Unity.VisualScripting.Flow.dll (+2 others) [CacheWrite 00000000000000000000000000000005]
+[512/645    1s] Csc Library/Bee/artifacts/19d0c00P.dag/Unity.UnifiedRayTracing.Runtime.dll (+2 others)
+[           0s] Csc Library/Bee/artifacts/19d0c00P.dag/Unity.UnifiedRayTracing.Runtime.dll (+2 others) [CacheWrite 00000000000000000000000000000005]
+[517/645    1s] Csc Library/Bee/artifacts/19d0c00P.dag/Unity.VisualScripting.DocCodeExamples.dll (+2 others)
+[518/645    3s] Csc Library/Bee/artifacts/19d0c00P.dag/Unity.RenderPipelines.Core.Runtime.dll (+2 others)
+[519/645    1s] Csc Library/Bee/artifacts/19d0c00P.dag/Unity.VisualScripting.State.dll (+2 others)
+[           0s] Csc Library/Bee/artifacts/19d0c00P.dag/Unity.RenderPipelines.Core.Runtime.dll (+2 others) [CacheWrite 00000000000000000000000000000005]
+[           0s] Csc Library/Bee/artifacts/19d0c00P.dag/Unity.VisualScripting.DocCodeExamples.dll (+2 others) [CacheWrite 00000000000000000000000000000005]
+[           0s] Csc Library/Bee/artifacts/19d0c00P.dag/Unity.VisualScripting.State.dll (+2 others) [CacheWrite 00000000000000000000000000000005]
+[526/645    3s] Csc Library/Bee/artifacts/StandaloneWindows64_CodeGen/Unity.Collections.dll (+2 others)
+[           0s] Csc Library/Bee/artifacts/StandaloneWindows64_CodeGen/Unity.Collections.dll (+2 others) [CacheWrite 00000000000000000000000000000005]
+[529/645    0s] Csc Library/Bee/artifacts/19d0c00P.dag/Unity.RenderPipelines.Core.Runtime.Shared.dll (+2 others)
+[530/645    0s] Csc Library/Bee/artifacts/19d0c00P.dag/Unity.RenderPipelines.Universal.Config.Runtime.dll (+2 others)
+[531/645    0s] Csc Library/Bee/artifacts/19d0c00P.dag/Unity.RenderPipeline.Universal.ShaderLibrary.dll (+2 others)
+[           0s] Csc Library/Bee/artifacts/19d0c00P.dag/Unity.RenderPipelines.Core.Runtime.Shared.dll (+2 others) [CacheWrite 00000000000000000000000000000005]
+[           0s] Csc Library/Bee/artifacts/19d0c00P.dag/Unity.RenderPipeline.Universal.ShaderLibrary.dll (+2 others) [CacheWrite 00000000000000000000000000000005]
+[           0s] Csc Library/Bee/artifacts/19d0c00P.dag/Unity.RenderPipelines.Universal.Config.Runtime.dll (+2 others) [CacheWrite 00000000000000000000000000000005]
+[534/645    1s] Csc Library/Bee/artifacts/19d0c00P.dag/Unity.RenderPipelines.GPUDriven.Runtime.dll (+2 others)
+[           0s] Csc Library/Bee/artifacts/19d0c00P.dag/Unity.RenderPipelines.GPUDriven.Runtime.dll (+2 others) [CacheWrite 00000000000000000000000000000005]
+[538/645    0s] Csc Library/Bee/artifacts/StandaloneWindows64_CodeGen/Unity.Collections.CodeGen.dll (+2 others)
+[           0s] Csc Library/Bee/artifacts/StandaloneWindows64_CodeGen/Unity.Collections.CodeGen.dll (+2 others) [CacheWrite 00000000000000000000000000000005]
+[539/645    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[540/645    0s] ILPostProcess Library/Bee/artifacts/19d0c00P.dag/post-processed/Unity.RenderPipelines.Universal.Config.Runtime.dll (+pdb)
+Processing assembly Library/Bee/artifacts/19d0c00P.dag/Unity.RenderPipelines.Universal.Config.Runtime.dll, with 129 defines and 208 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[541/645    0s] ILPostProcess Library/Bee/artifacts/19d0c00P.dag/post-processed/Unity.InternalAPIEngineBridge.004.dll (+pdb)
+Processing assembly Library/Bee/artifacts/19d0c00P.dag/Unity.InternalAPIEngineBridge.004.dll, with 129 defines and 207 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[542/645    0s] ILPostProcess Library/Bee/artifacts/19d0c00P.dag/post-processed/Unity.RenderPipelines.Core.Runtime.Shared.dll (+pdb)
+Processing assembly Library/Bee/artifacts/19d0c00P.dag/Unity.RenderPipelines.Core.Runtime.Shared.dll, with 129 defines and 208 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[543/645    0s] ILPostProcess Library/Bee/artifacts/19d0c00P.dag/post-processed/Autodesk.Fbx.dll (+pdb)
+Processing assembly Library/Bee/artifacts/19d0c00P.dag/Autodesk.Fbx.dll, with 129 defines and 207 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[544/645    0s] ILPostProcess Library/Bee/artifacts/19d0c00P.dag/post-processed/Unity.AI.Navigation.dll (+pdb)
+Processing assembly Library/Bee/artifacts/19d0c00P.dag/Unity.AI.Navigation.dll, with 130 defines and 207 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[545/645    0s] ILPostProcess Library/Bee/artifacts/19d0c00P.dag/post-processed/Unity.RenderPipelines.Universal.Shaders.dll (+pdb)
+Processing assembly Library/Bee/artifacts/19d0c00P.dag/Unity.RenderPipelines.Universal.Shaders.dll, with 129 defines and 207 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[546/645    1s] Csc Library/Bee/artifacts/19d0c00P.dag/Unity.RenderPipelines.Universal.Runtime.dll (+2 others)
+[547/645    0s] ILPostProcess Library/Bee/artifacts/19d0c00P.dag/post-processed/Unity.InputSystem.ForUI.dll (+pdb)
+Processing assembly Library/Bee/artifacts/19d0c00P.dag/Unity.InputSystem.ForUI.dll, with 129 defines and 208 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[548/645    0s] ILPostProcess Library/Bee/artifacts/19d0c00P.dag/post-processed/Unity.Formats.Fbx.Runtime.dll (+pdb)
+Processing assembly Library/Bee/artifacts/19d0c00P.dag/Unity.Formats.Fbx.Runtime.dll, with 129 defines and 207 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[           0s] Csc Library/Bee/artifacts/19d0c00P.dag/Unity.RenderPipelines.Universal.Runtime.dll (+2 others) [CacheWrite 00000000000000000000000000000005]
+[549/645    0s] ILPostProcess Library/Bee/artifacts/19d0c00P.dag/post-processed/com.rlabrecque.steamworks.net.dll (+pdb)
+Processing assembly Library/Bee/artifacts/19d0c00P.dag/com.rlabrecque.steamworks.net.dll, with 129 defines and 202 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[550/645    0s] ILPostProcess Library/Bee/artifacts/19d0c00P.dag/post-processed/Unity.Multiplayer.Center.Common.dll (+pdb)
+Processing assembly Library/Bee/artifacts/19d0c00P.dag/Unity.Multiplayer.Center.Common.dll, with 129 defines and 207 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[553/645    0s] ILPostProcess Library/Bee/artifacts/19d0c00P.dag/post-processed/Unity.TextMeshPro.dll (+pdb)
+Processing assembly Library/Bee/artifacts/19d0c00P.dag/Unity.TextMeshPro.dll, with 130 defines and 208 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[554/645    0s] ILPostProcess Library/Bee/artifacts/19d0c00P.dag/post-processed/Unity.VisualScripting.Core.dll (+pdb)
+Processing assembly Library/Bee/artifacts/19d0c00P.dag/Unity.VisualScripting.Core.dll, with 134 defines and 208 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[555/645    0s] ILPostProcess Library/Bee/artifacts/19d0c00P.dag/post-processed/Unity.Timeline.dll (+pdb)
+Processing assembly Library/Bee/artifacts/19d0c00P.dag/Unity.Timeline.dll, with 130 defines and 207 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[556/645    0s] ILPostProcess Library/Bee/artifacts/19d0c00P.dag/post-processed/Unity.InputSystem.dll (+pdb)
+Processing assembly Library/Bee/artifacts/19d0c00P.dag/Unity.InputSystem.dll, with 140 defines and 207 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[557/645    0s] ILPostProcess Library/Bee/artifacts/19d0c00P.dag/post-processed/UnityEngine.UI.dll (+pdb)
+Processing assembly Library/Bee/artifacts/19d0c00P.dag/UnityEngine.UI.dll, with 135 defines and 206 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[558/645    0s] ILPostProcess Library/Bee/artifacts/19d0c00P.dag/post-processed/Unity.VisualScripting.Flow.dll (+pdb)
+Processing assembly Library/Bee/artifacts/19d0c00P.dag/Unity.VisualScripting.Flow.dll, with 137 defines and 209 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[559/645    0s] Csc Library/Bee/artifacts/19d0c00P.dag/Unity.RenderPipelines.Universal.2D.Runtime.dll (+2 others)
+[           0s] Csc Library/Bee/artifacts/19d0c00P.dag/Unity.RenderPipelines.Universal.2D.Runtime.dll (+2 others) [CacheWrite 00000000000000000000000000000005]
+[562/645    1s] Csc Library/Bee/artifacts/19d0c00P.dag/Assembly-CSharp.dll (+2 others)
+Assets\Scripts\Player\PlayerLocomotionAnimation.cs(19,56): warning CS0414: The field 'PlayerLocomotionAnimation.diagonalBodyAngle' is assigned but its value is never used
+[563/645    1s] ILPostProcess Library/Bee/artifacts/19d0c00P.dag/post-processed/Unity.VisualScripting.State.dll (+pdb)
+Processing assembly Library/Bee/artifacts/19d0c00P.dag/Unity.VisualScripting.State.dll, with 129 defines and 209 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[564/645    2s] ILPostProcess Library/Bee/artifacts/19d0c00P.dag/post-processed/Unity.RenderPipelines.Core.Runtime.dll (+pdb)
+Processing assembly Library/Bee/artifacts/19d0c00P.dag/Unity.RenderPipelines.Core.Runtime.dll, with 132 defines and 211 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[565/645    2s] ILPostProcess Library/Bee/artifacts/19d0c00P.dag/post-processed/Unity.RenderPipelines.Universal.Runtime.dll (+pdb)
+Processing assembly Library/Bee/artifacts/19d0c00P.dag/Unity.RenderPipelines.Universal.Runtime.dll, with 136 defines and 215 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[566/645    2s] ILPostProcess Library/Bee/artifacts/19d0c00P.dag/post-processed/Unity.Burst.dll (+pdb)
+Processing assembly Library/Bee/artifacts/19d0c00P.dag/Unity.Burst.dll, with 129 defines and 203 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[567/645    4s] ILPostProcess Library/Bee/artifacts/19d0c00P.dag/post-processed/Unity.UnifiedRayTracing.Runtime.dll (+pdb)
+Processing assembly Library/Bee/artifacts/19d0c00P.dag/Unity.UnifiedRayTracing.Runtime.dll, with 130 defines and 210 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[568/645    2s] ILPostProcess Library/Bee/artifacts/19d0c00P.dag/post-processed/Unity.Collections.dll (+pdb)
+Processing assembly Library/Bee/artifacts/19d0c00P.dag/Unity.Collections.dll, with 131 defines and 209 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[569/645    1s] ILPostProcess Library/Bee/artifacts/19d0c00P.dag/post-processed/Unity.RenderPipeline.Universal.ShaderLibrary.dll (+pdb)
+Processing assembly Library/Bee/artifacts/19d0c00P.dag/Unity.RenderPipeline.Universal.ShaderLibrary.dll, with 129 defines and 208 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[570/645    0s] ILPostProcess Library/Bee/artifacts/19d0c00P.dag/post-processed/Unity.Mathematics.dll (+pdb)
+Processing assembly Library/Bee/artifacts/19d0c00P.dag/Unity.Mathematics.dll, with 129 defines and 207 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[571/645    0s] ILPostProcess Library/Bee/artifacts/19d0c00P.dag/post-processed/Unity.VisualScripting.DocCodeExamples.dll (+pdb)
+Processing assembly Library/Bee/artifacts/19d0c00P.dag/Unity.VisualScripting.DocCodeExamples.dll, with 129 defines and 204 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[572/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/Unity.Mathematics.dll
+[573/645    0s] ILPostProcess Library/Bee/artifacts/19d0c00P.dag/post-processed/Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.dll (+pdb)
+Processing assembly Library/Bee/artifacts/19d0c00P.dag/Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.dll, with 129 defines and 207 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[574/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/Unity.Timeline.dll
+[575/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/Unity.VisualScripting.DocCodeExamples.dll
+[576/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/Unity.VisualScripting.Core.dll
+[577/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/Unity.Collections.dll
+[578/645    0s] ILPostProcess Library/Bee/artifacts/19d0c00P.dag/post-processed/Unity.Postprocessing.Runtime.dll (+pdb)
+Processing assembly Library/Bee/artifacts/19d0c00P.dag/Unity.Postprocessing.Runtime.dll, with 132 defines and 207 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[579/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/Unity.AI.Navigation.dll
+[580/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/Unity.UnifiedRayTracing.Runtime.dll
+[581/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/Unity.TextMeshPro.dll
+[582/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/Unity.RenderPipeline.Universal.ShaderLibrary.dll
+[583/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.dll
+[584/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/Unity.InputSystem.ForUI.dll
+[585/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/Unity.RenderPipelines.Universal.Runtime.dll
+[586/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/Unity.RenderPipelines.Core.Runtime.dll
+[587/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/Unity.RenderPipelines.Universal.Shaders.dll
+[588/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/Unity.VisualScripting.State.dll
+[589/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/Unity.Burst.dll
+[590/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/Unity.InternalAPIEngineBridge.004.dll
+[591/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/Unity.Formats.Fbx.Runtime.dll
+[592/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/com.rlabrecque.steamworks.net.dll
+[593/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/Unity.RenderPipelines.Core.Runtime.Shared.dll
+[594/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/Unity.Postprocessing.Runtime.dll
+[595/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/Unity.InputSystem.dll
+[596/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/Unity.RenderPipelines.Universal.Config.Runtime.dll
+[597/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/UnityEngine.UI.dll
+[598/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/Autodesk.Fbx.dll
+[599/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/Unity.VisualScripting.Flow.dll
+[600/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/Unity.Multiplayer.Center.Common.dll
+[601/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/Unity.Postprocessing.Runtime.pdb
+[602/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.pdb
+[603/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/Unity.VisualScripting.DocCodeExamples.pdb
+[604/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/Unity.Mathematics.pdb
+[605/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/Unity.Collections.pdb
+[606/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/Unity.UnifiedRayTracing.Runtime.pdb
+[607/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/Unity.RenderPipelines.Universal.Runtime.pdb
+[608/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/Unity.RenderPipelines.Core.Runtime.pdb
+[609/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/Unity.Burst.pdb
+[610/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/Unity.RenderPipeline.Universal.ShaderLibrary.pdb
+[611/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/Unity.VisualScripting.State.pdb
+[612/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/Unity.VisualScripting.Flow.pdb
+[613/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/UnityEngine.UI.pdb
+[614/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/Unity.InputSystem.pdb
+[615/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/Unity.Timeline.pdb
+[616/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/Unity.VisualScripting.Core.pdb
+[617/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/Unity.TextMeshPro.pdb
+[618/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/com.rlabrecque.steamworks.net.pdb
+[619/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/Unity.Multiplayer.Center.Common.pdb
+[620/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/Unity.InputSystem.ForUI.pdb
+[621/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/Unity.Formats.Fbx.Runtime.pdb
+[622/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/Unity.RenderPipelines.Universal.Shaders.pdb
+[623/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/Unity.InternalAPIEngineBridge.004.pdb
+[624/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/Unity.RenderPipelines.Universal.Config.Runtime.pdb
+[625/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/Autodesk.Fbx.pdb
+[626/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/Unity.AI.Navigation.pdb
+[627/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/Unity.RenderPipelines.Core.Runtime.Shared.pdb
+[628/645    0s] ILPostProcess Library/Bee/artifacts/19d0c00P.dag/post-processed/Unity.RenderPipelines.Core.ShaderLibrary.dll (+pdb)
+Processing assembly Library/Bee/artifacts/19d0c00P.dag/Unity.RenderPipelines.Core.ShaderLibrary.dll, with 129 defines and 207 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[629/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/Unity.RenderPipelines.Core.ShaderLibrary.pdb
+[630/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/Unity.RenderPipelines.Core.ShaderLibrary.dll
+[631/645    0s] ILPostProcess Library/Bee/artifacts/19d0c00P.dag/post-processed/Autodesk.Fbx.BuildTestAssets.dll (+pdb)
+Processing assembly Library/Bee/artifacts/19d0c00P.dag/Autodesk.Fbx.BuildTestAssets.dll, with 129 defines and 204 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[632/645    1s] ILPostProcess Library/Bee/artifacts/19d0c00P.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/19d0c00P.dag/Assembly-CSharp.dll, with 129 defines and 235 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[633/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/Autodesk.Fbx.BuildTestAssets.pdb
+[634/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/Assembly-CSharp.pdb
+[635/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/Autodesk.Fbx.BuildTestAssets.dll
+[636/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/Assembly-CSharp.dll
+[637/645    0s] ILPostProcess Library/Bee/artifacts/19d0c00P.dag/post-processed/Unity.RenderPipelines.Universal.2D.Runtime.dll (+pdb)
+Processing assembly Library/Bee/artifacts/19d0c00P.dag/Unity.RenderPipelines.Universal.2D.Runtime.dll, with 132 defines and 212 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[638/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/Unity.RenderPipelines.Universal.2D.Runtime.pdb
+[639/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/Unity.RenderPipelines.Universal.2D.Runtime.dll
+[640/645    0s] ILPostProcess Library/Bee/artifacts/19d0c00P.dag/post-processed/Unity.RenderPipelines.GPUDriven.Runtime.dll (+pdb)
+Processing assembly Library/Bee/artifacts/19d0c00P.dag/Unity.RenderPipelines.GPUDriven.Runtime.dll, with 129 defines and 211 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[641/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/Unity.RenderPipelines.GPUDriven.Runtime.pdb
+[642/645    0s] CopyFiles Documentation/ProjectReview_20261210/PlayerCompilation/Unity.RenderPipelines.GPUDriven.Runtime.dll
+[644/645    1s] BuildPlayerDataGenerator Library/BuildPlayerData/Player/RuntimeInitializeOnLoads.json (+1 other)
+*** Tundra build success (26.85 seconds), 217 items updated, 645 evaluated
+Assets\Scripts\Player\PlayerLocomotionAnimation.cs(19,56): warning CS0414: The field 'PlayerLocomotionAnimation.diagonalBodyAngle' is assigned but its value is never used
+Starting: C:\Program Files\Unity\Hub\Editor\6000.3.8f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssembliesAndTypeDB
+WorkingDir: C:/Users/adm_mgarciajavier/Documents/Unity projects/Criminal-Game
+Total cache size 218260672
+Total cache size after purge 218260672, took 00:00:00.6969300
+ExitCode: 0 Duration: 2s548ms
+[414/955    0s] WriteResponseFile Library/Bee/artifacts/rsp/4747638433968585886.rsp
+[525/955    0s] WriteResponseFile Library/Bee/artifacts/rsp/6097564273297756792.rsp
+[745/955    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[954/955    1s] BuildPlayerDataGenerator Library/BuildPlayerData/Editor/TypeDb-All.json
+*** Tundra build success (2.42 seconds), 4 items updated, 955 evaluated
+PROJECT_REVIEW_PASS Windows player scripts compile
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Check (bool,string) (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:34)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:64)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 34)
+
+PROJECT_REVIEW_VALIDATION_OK
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ProjectReviewValidation:Run () (at Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs:66)
+
+(Filename: Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs Line: 66)
+
+Batchmode quit successfully invoked - shutting down!
+Start importing Assets/Materials/Brick_wall.mat using Guid(2fe6800d294515742811a0361906821e) (NativeFormatImporter) -> (artifact id: 'da95c6330d0ceda8546272926019916f') in 0.0058583 seconds
+Refreshing native plugins compatible for Editor in 8.85 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=46e8eba71f0f9ed4e8f6f3a539a338fc): Total: 0.161 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Total cache size 218260672
+Total cache size after purge 218260672, took 00:00:00.8586275
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input System polling thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-adm_mgarciajavier-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-adm_mgarciajavier channel disconnected successfully.
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+Exiting batchmode successfully now!
+Exiting without the bug reporter. Application will terminate with return code 0

@@ -1,0 +1,24 @@
+PASS No deposit without a loaded game
+PASS New game starts with cash 1000 and bank 0
+PASS Invalid deposits rejected
+PASS Rejected deposits have no side effects
+PASS Deposit transfers cash atomically
+PASS Both balances notify exactly once
+PASS Cannot duplicate deposits or spend bank as cash
+PASS Future death hook only removes cash
+PASS Save JSON roundtrip preserves both balances
+PASS Legacy saves preserve cash and initialize bank
+PASS Overflow rejected without losing cash
+PASS Authored HUD references exist
+PASS Reticle centered and does not block clicks
+PASS Cash and property prompt occupy separate rows
+PASS Enemy detected at screen centre
+PASS Non-hostile marker does not turn dot red
+PASS Walls occlude enemy detection
+PASS Player-owned collider excluded from aiming
+PASS ATM reachable from its front
+PASS Real ATM prefab deposits all cash
+PASS Repeated ATM use cannot create money
+PASS Distance prevents remote deposits
+PASS Cannot use ATM through a wall
+PASS ATM interaction prompt and model replacement anchor authored

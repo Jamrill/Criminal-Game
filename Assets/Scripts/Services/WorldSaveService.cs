@@ -15,6 +15,7 @@ namespace JuegoCriminal.Services
     {
         public bool CaptureCurrentWorld(SaveService save)
         {
+            if(JuegoCriminal.Networking.SteamCoopSession.IsGuest)return false;
             if (save == null || !save.HasCurrentGame) return false;
 
             CapturePlayers(save);
@@ -39,7 +40,8 @@ namespace JuegoCriminal.Services
                     players[i].transform.position,
                     players[i].transform.eulerAngles.y,
                     controller != null ? controller.LookPitch : 0f,
-                    controller != null));
+                    controller != null,
+                    players[i].GetComponent<PlayerContext>()?.PlayerId));
             }
 
             save.UpdatePlayerStates(states);

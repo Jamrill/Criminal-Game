@@ -3,7 +3,12 @@ guid: 692d4f3a73834aa4aa82b13acc853f13
 ModelImporter:
   serializedVersion: 24200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Bordillo
+    second: {fileID: 2100000, guid: 5a4c17c805c526046adbf8d40e87933f, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

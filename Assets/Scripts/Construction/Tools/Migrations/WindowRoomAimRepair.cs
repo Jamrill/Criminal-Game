@@ -109,7 +109,7 @@ public static class WindowRoomAimRepair
         foreach(var wall in walls)
         {
             wall.transform.localScale=new Vector3(2,1,1);
-            typeof(WallTopology).GetMethod("LateUpdate",BindingFlags.Instance|BindingFlags.NonPublic).Invoke(wall,null);
+            typeof(WallTopology).GetMethod("Update",BindingFlags.Instance|BindingFlags.NonPublic).Invoke(wall,null);
         }
         Check(RoomConstruction.Revision>revision,"Moving/scaling walls invalidates room detection");
         typeof(RoomConstruction).GetMethod("LateUpdate",BindingFlags.Instance|BindingFlags.NonPublic).Invoke(manager,null);

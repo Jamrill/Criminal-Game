@@ -40,6 +40,7 @@ namespace JuegoCriminal.Construction
                 // Keep authored storey pivots, even when the ray hits the slab's
                 // top face a centimetre above them. Dragging never changes level.
                 float level=plot.Grid.InverseTransformPoint(StairConstruction.SnapToStorey(plot,first)).y;
+                if(level>plot.RooftopHeight+.06f){plan.error=T("The rooftop is the last buildable floor","La azotea es el último suelo construible");return plan;}
                 var region=new RoomGeometry.Region{min=min,max=max,outline=new(){min,new(max.x,min.y),max,new(min.x,max.y)}};
                 foreach(var p in region.outline)
                     if(!plot.Contains(plot.Grid.TransformPoint(new Vector3(p.x,level,p.y))))
@@ -110,11 +111,13 @@ namespace JuegoCriminal.Construction
 
         public static bool Build(FloorBuildPlan preview,BuildCatalog catalog,EconomyService money)
         {
+            if(JuegoCriminal.Networking.SteamCoopSession.IsGuest)return preview!=null&&JuegoCriminal.Networking.CoopWorldCommands.Send(new(){operation="floor",plot=preview.plot.propertyId,definition=preview.entry.id,first=preview.first,last=preview.last});
             if(preview==null || !money || !preview.plot || !preview.plot.CanBuild(money.GetComponent<PropertyService>()))return false;
             // Re-plan on release: sales/construction since the preview must not
             // leave stale prices, duplicate tiles or newly obstructed stair holes.
             var plan=Plan(preview.entry,preview.plot,preview.first,preview.last);
             long cost=plan.Cost(catalog);
+            if(plan.additions.Any(r=>!ConstructionPermissions.CanEdit(plan.plot,r,money.GetComponent<PropertyService>())))return false;
             if(plan.additions.Count==0 || !Validate(plan) || cost>int.MaxValue || !money.TrySpend((int)cost))return false;
             var created=new List<PlacedBuildObject>();bool complete=false;
             try

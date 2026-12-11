@@ -5,7 +5,6 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 using static JuegoCriminal.Localization.GameLanguage;
-
 namespace JuegoCriminal.Construction
 {
     public sealed class PropertyListView : MonoBehaviour
@@ -13,52 +12,77 @@ namespace JuegoCriminal.Construction
         public Transform content;
         public TMP_Text message;
         public JuegoCriminal.UI.TabletView tablet;
-        private PropertyService properties;
-        private EconomyService economy;
-        private BuildPlot[] plots = Array.Empty<BuildPlot>();
-        private Button[] rows = Array.Empty<Button>();
-        private TMP_Text[] labels = Array.Empty<TMP_Text>();
-
-        private void OnEnable() => Refresh();
-        private void Update() => Refresh();
+        public Button housingButton,commercialButton;
+        public TMP_InputField searchInput;
+        PropertyService properties;
+        PropertyListing[] listings=Array.Empty<PropertyListing>();
+        Button[] rows=Array.Empty<Button>();
+        TMP_Text[] labels=Array.Empty<TMP_Text>();
+        PropertyCategory category=PropertyCategory.Housing;
+        string query="";
+        float nextRefresh;
+        void OnEnable()
+        {
+            if(housingButton)housingButton.onClick.AddListener(SelectHousing);
+            if(commercialButton)commercialButton.onClick.AddListener(SelectCommercial);
+            if(searchInput)searchInput.onValueChanged.AddListener(SetSearch);
+            Refresh();
+        }
+        void OnDisable()
+        {
+            if(housingButton)housingButton.onClick.RemoveListener(SelectHousing);
+            if(commercialButton)commercialButton.onClick.RemoveListener(SelectCommercial);
+            if(searchInput)searchInput.onValueChanged.RemoveListener(SetSearch);
+        }
+        void SelectHousing()=>SetCategory(PropertyCategory.Housing);
+        void SelectCommercial()=>SetCategory(PropertyCategory.Commercial);
+        void Update(){if(Time.unscaledTime>=nextRefresh){nextRefresh=Time.unscaledTime+.5f;Refresh();}}
+        public void SetCategory(PropertyCategory value){category=value;Refresh();}
+        public void SetSearch(string value){query=(value??"").Trim();Refresh();}
         public void Refresh()
         {
-            if (!content || !message) return;
-            if (!properties) properties=FindAnyObjectByType<PropertyService>();
-            if (!economy) economy=FindAnyObjectByType<EconomyService>();
-            var current=BuildPlot.Active.Where(p=>p && p.gameObject.scene==gameObject.scene)
-                .OrderBy(p=>p.propertyId).ThenBy(p=>p.name).ToArray();
-            if (!current.SequenceEqual(plots))
+            if(!content||!message)return;
+            if(!properties)properties=JuegoCriminal.Player.PlayerContext.PropertiesFor(this);
+            var current=PropertyMarket.Listings().Where(p=>p.plot.gameObject.scene==gameObject.scene)
+                .OrderBy(p=>p.plot.propertyId).ThenBy(p=>p.unit==null?0:1).ThenBy(p=>p.Id).ToArray();
+            bool changed=!current.Select(p=>p.Id).SequenceEqual(listings.Select(p=>p.Id));listings=current;
+            if(changed)
             {
-                foreach (Transform child in content) { child.gameObject.SetActive(false); Destroy(child.gameObject); }
-                plots=current; rows=new Button[plots.Length]; labels=new TMP_Text[plots.Length];
-                for (int i=0;i<plots.Length;i++)
+                foreach(Transform child in content){child.gameObject.SetActive(false);Destroy(child.gameObject);}
+                rows=new Button[listings.Length];labels=new TMP_Text[listings.Length];
+                for(int i=0;i<listings.Length;i++)
                 {
-                    var target=plots[i]; rows[i]=tablet?JuegoCriminal.UI.TabletLayout.CreateButton(content,"Property_"+target.propertyId,target.DisplayName,target.DisplayName,Vector2.zero,new Vector2(235,70),tablet.buttonTemplate):BuildMenuView.Button(target.DisplayName,content);
-                    labels[i]=rows[i].GetComponentInChildren<TMP_Text>(); labels[i].fontSize=18;
-                    rows[i].GetComponent<LayoutElement>().preferredHeight=70;
-                    rows[i].onClick.AddListener(()=>{if(tablet)tablet.SelectProperty(target);else Buy(target);});
+                    int id=listings[i].Id;
+                    rows[i]=tablet?JuegoCriminal.UI.TabletLayout.CreateButton(content,"Property_"+id,"","",Vector2.zero,new Vector2(235,95),tablet.buttonTemplate):BuildMenuView.Button("",content);
+                    labels[i]=rows[i].GetComponentInChildren<TMP_Text>();labels[i].fontSize=15;labels[i].textWrappingMode=TextWrappingModes.Normal;
+                    labels[i].richText=false;rows[i].GetComponent<LayoutElement>().preferredHeight=95;
+                    rows[i].onClick.AddListener(()=>{var item=PropertyMarket.Find(id);if(item==null)return;if(tablet)tablet.SelectListing(item);});
                 }
             }
-            message.text=plots.Length==0 ? T("No properties available","No hay propiedades") : tablet?T("Select a property","Selecciona un inmueble"):T("Balance: ${0} | Select a plot to buy it","Saldo: ${0} | Selecciona un solar para comprarlo",economy ? economy.Money : 0);
-            for (int i=0;i<plots.Length;i++)
+            int visible=0;
+            for(int i=0;i<listings.Length;i++)
             {
-                var p=plots[i]; bool owned=properties && properties.IsOwned(p.propertyId);
-                bool valid=p.propertyId>=0 && p.price>=0 && plots.Count(other=>other.propertyId==p.propertyId)==1;
-                int value=p.TotalValue;
-                bool affordable=economy && economy.CanAfford(value);
-                rows[i].interactable=tablet?valid:valid && !owned && affordable && properties;
-                string state=!valid ? T("Check ID/price in Inspector","Revisar ID/precio en Inspector") : owned ? T("Owned","En propiedad") : affordable ? T("Buy","Comprar") : T("Insufficient funds","Saldo insuficiente");
-                labels[i].text=tablet?p.DisplayName+"\n"+T("${0:N0} · {1}","${0:N0} · {1}",value,owned?T("Owned","En propiedad"):T("For sale","En venta")):
-                    p.DisplayName+T(" | Value: ${0}\n"," | Valor: ${0}\n",value)+state+(p.buildable ? "" : T(" (not buildable)"," (no construible)"));
+                var item=listings[i];bool show=Matches(item);rows[i].gameObject.SetActive(show);if(!show)continue;visible++;
+                bool owned=properties&&properties.IsOwned(item.Id);string nickname=properties?properties.GetNickname(item.Id):"";
+                int price=properties?properties.GetPurchasePrice(item.Id,item.BasePrice):item.BasePrice;
+                string state=owned?T("Owned","En propiedad"):properties&&properties.HasForeignOwner(item.Id)?T("Offer required","Requiere oferta"):
+                    properties&&properties.IsListed(item.Id)?T("For sale","En venta"):T("Off market (+50% NPC)","Fuera de venta (+50% NPC)");
+                labels[i].text=(item.unit==null?T("Building · ","Edificio · "):"↳ ")+(string.IsNullOrWhiteSpace(nickname)?item.Name:nickname)+"\n"+item.plot.Address+"\n"+T("${0:N0} · {1}","${0:N0} · {1}",price,state);
+                rows[i].interactable=PropertyMarket.Find(item.Id)!=null;
             }
+            SetButtonState(housingButton,category==PropertyCategory.Housing);SetButtonState(commercialButton,category==PropertyCategory.Commercial);
+            message.text=visible==0?T("No matching properties","No hay propiedades coincidentes"):T("{0} properties / sections","{0} inmuebles / secciones",visible);
         }
-        private void Buy(BuildPlot target)
+        bool Matches(PropertyListing item)
         {
-            if (!target || !target.isActiveAndEnabled || !properties || target.gameObject.scene!=gameObject.scene) return;
-            if (BuildPlot.Active.Count(p=>p && p.gameObject.scene==gameObject.scene && p.propertyId==target.propertyId)!=1) return;
-            properties.TryBuy(target.propertyId,target.TotalValue);
-            Refresh();
+            if(item.unit!=null&&item.Category!=category)return false;
+            string search=string.Join(" ",properties?properties.GetNickname(item.Id):"",item.Name,item.plot.DisplayName,item.plot.Address,item.Id.ToString());
+            return query.Split((char[])null,StringSplitOptions.RemoveEmptyEntries).All(t=>search.IndexOf(t,StringComparison.OrdinalIgnoreCase)>=0);
+        }
+        static void SetButtonState(Button button,bool selected)
+        {
+            if(!button)return;var colors=button.colors;colors.normalColor=selected?new Color(.36f,.26f,.12f):new Color(.055f,.075f,.08f);
+            colors.highlightedColor=new Color(.42f,.31f,.16f);button.colors=colors;
         }
     }
 }
