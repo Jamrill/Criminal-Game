@@ -129,9 +129,8 @@ namespace JuegoCriminal.UI
             if(!roomStatus)roomStatus=TabletLayout.CreateRoomAnnex(dataPanel);
             if(Time.unscaledTime<nextRoomStatus)return;
             nextRoomStatus=Time.unscaledTime+.2f;
-            var point=plot.Grid.InverseTransformPoint(roomController.transform.position);
             var rooms=plot.GetComponent<RoomConstruction>();
-            var room=rooms?rooms.rooms.FirstOrDefault(r=>r.shape!=null && point.y>=r.floor-.25f && point.y<r.ceiling && r.shape.Contains(new Vector2(point.x,point.z))):null;
+            var room=rooms?rooms.At(roomController.transform.position):null;
             roomStatus.text=plot.IsRooftop(roomController.transform.position)?T("Rooftop","Azotea"):room==null?T("Outside an enclosed room","Fuera de una habitación cerrada"):RoomUseAnalysis.StatusLabel(room.type);
         }
         static string Title(TabletSection section)=>section switch {

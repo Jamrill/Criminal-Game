@@ -1,0 +1,480 @@
+SCRIPTS POR SISTEMA - 15/12/2026
+
+Alcance
+Los 167 archivos solicitados: 130 propios fuera del grupo de herramientas/pruebas
+y 37 externos. No incluye Packages ni Library ni los 121 archivos propios de editor.
+Es una clasificacion funcional, no un traslado fisico ni una garantia de que todos
+sean imprescindibles. Cada archivo se cuenta una sola vez por responsabilidad principal.
+La UI del inventario y del cooperativo cuenta como interfaz; los comandos de red
+cuentan como cooperativo; las herramientas de construccion siguen en construccion.
+ReadmeEditor pertenece al grupo externo, pero es exclusivo del editor.
+StandalonePreviewScene es apoyo a escenas de prueba; se conserva en estos 130 por
+coherencia con el inventario previo, no porque sea una mecanica de la partida.
+
+RESUMEN
+ 34 | Construccion y habitaciones
+ 34 | Ejemplos externos de TextMesh Pro
+ 31 | Interfaz y menus
+ 13 | Personajes, animacion y camara
+ 10 | Arranque, escenas y configuracion
+  7 | Cooperativo y red
+  6 | Inventario y equipamiento
+  6 | Impresion 3D
+  5 | Propiedades y mercado inmobiliario
+  4 | Audio y musica
+  4 | Iluminacion y reflejos
+  3 | Idioma y formatos
+  3 | Guardado y persistencia
+  3 | Demo y documentacion del agua
+  2 | Dinero y banco
+  2 | Interaccion y puertas
+
+167 | TOTAL
+
+LISTADO COMPLETO
+
+CONSTRUCCION Y HABITACIONES (34)
+- BuildCatalog.cs
+  Assets/Scripts/Construction/BuildCatalog.cs
+- BuildDeletionLedger.cs
+  Assets/Scripts/Construction/BuildDeletionLedger.cs
+- BuildFloorCoverage.cs
+  Assets/Scripts/Construction/BuildFloorCoverage.cs
+- BuildFootprint.cs
+  Assets/Scripts/Construction/BuildFootprint.cs
+- BuildGeometry.cs
+  Assets/Scripts/Construction/BuildGeometry.cs
+- BuildMounting.cs
+  Assets/Scripts/Construction/BuildMounting.cs
+- BuildPlacement.cs
+  Assets/Scripts/Construction/BuildPlacement.cs
+- BuildPlacementGuides.cs
+  Assets/Scripts/Construction/BuildPlacementGuides.cs
+- BuildPlot.cs
+  Assets/Scripts/Construction/BuildPlot.cs
+- BuildSurface.cs
+  Assets/Scripts/Construction/BuildSurface.cs
+- ConstructionController.cs
+  Assets/Scripts/Construction/ConstructionController.cs
+- ConstructionEconomy.cs
+  Assets/Scripts/Construction/ConstructionEconomy.cs
+- ConstructionEditing.cs
+  Assets/Scripts/Construction/ConstructionEditing.cs
+- ConstructionPermissions.cs
+  Assets/Scripts/Construction/ConstructionPermissions.cs
+- ConstructionPersistence.cs
+  Assets/Scripts/Construction/ConstructionPersistence.cs
+- ConstructionText.cs
+  Assets/Scripts/Construction/ConstructionText.cs
+- ConstructionWork.cs
+  Assets/Scripts/Construction/ConstructionWork.cs
+- FloorConstruction.cs
+  Assets/Scripts/Construction/FloorConstruction.cs
+- FloorEditing.cs
+  Assets/Scripts/Construction/FloorEditing.cs
+- MeshPreview.cs
+  Assets/Scripts/Construction/MeshPreview.cs
+- PlacedBuildObject.cs
+  Assets/Scripts/Construction/PlacedBuildObject.cs
+- RoomConstruction.cs
+  Assets/Scripts/Construction/RoomConstruction.cs
+- RoomFloorPatch.cs
+  Assets/Scripts/Construction/RoomFloorPatch.cs
+- RoomGeometry.cs
+  Assets/Scripts/Construction/RoomGeometry.cs
+- RoomUseAnalysis.cs
+  Assets/Scripts/Construction/RoomUseAnalysis.cs
+- StairAdaptation.cs
+  Assets/Scripts/Construction/StairAdaptation.cs
+- StairChangePreview.cs
+  Assets/Scripts/Construction/StairChangePreview.cs
+- StairConstruction.cs
+  Assets/Scripts/Construction/StairConstruction.cs
+- StructuralDemolition.cs
+  Assets/Scripts/Construction/StructuralDemolition.cs
+- WallBuildStroke.cs
+  Assets/Scripts/Construction/WallBuildStroke.cs
+- WallChangePreview.cs
+  Assets/Scripts/Construction/WallChangePreview.cs
+- WallGeometry.cs
+  Assets/Scripts/Construction/WallGeometry.cs
+- WallReconfiguration.cs
+  Assets/Scripts/Construction/WallReconfiguration.cs
+- WallTopology.cs
+  Assets/Scripts/Construction/WallTopology.cs
+
+EJEMPLOS EXTERNOS DE TEXTMESH PRO (34)
+- Benchmark01.cs
+  Assets/TextMesh Pro/Examples & Extras/Scripts/Benchmark01.cs
+- Benchmark01_UGUI.cs
+  Assets/TextMesh Pro/Examples & Extras/Scripts/Benchmark01_UGUI.cs
+- Benchmark02.cs
+  Assets/TextMesh Pro/Examples & Extras/Scripts/Benchmark02.cs
+- Benchmark03.cs
+  Assets/TextMesh Pro/Examples & Extras/Scripts/Benchmark03.cs
+- Benchmark04.cs
+  Assets/TextMesh Pro/Examples & Extras/Scripts/Benchmark04.cs
+- CameraController.cs
+  Assets/TextMesh Pro/Examples & Extras/Scripts/CameraController.cs
+- ChatController.cs
+  Assets/TextMesh Pro/Examples & Extras/Scripts/ChatController.cs
+- DropdownSample.cs
+  Assets/TextMesh Pro/Examples & Extras/Scripts/DropdownSample.cs
+- EnvMapAnimator.cs
+  Assets/TextMesh Pro/Examples & Extras/Scripts/EnvMapAnimator.cs
+- ObjectSpin.cs
+  Assets/TextMesh Pro/Examples & Extras/Scripts/ObjectSpin.cs
+- ShaderPropAnimator.cs
+  Assets/TextMesh Pro/Examples & Extras/Scripts/ShaderPropAnimator.cs
+- SimpleScript.cs
+  Assets/TextMesh Pro/Examples & Extras/Scripts/SimpleScript.cs
+- SkewTextExample.cs
+  Assets/TextMesh Pro/Examples & Extras/Scripts/SkewTextExample.cs
+- TeleType.cs
+  Assets/TextMesh Pro/Examples & Extras/Scripts/TeleType.cs
+- TextConsoleSimulator.cs
+  Assets/TextMesh Pro/Examples & Extras/Scripts/TextConsoleSimulator.cs
+- TextMeshProFloatingText.cs
+  Assets/TextMesh Pro/Examples & Extras/Scripts/TextMeshProFloatingText.cs
+- TextMeshSpawner.cs
+  Assets/TextMesh Pro/Examples & Extras/Scripts/TextMeshSpawner.cs
+- TMP_DigitValidator.cs
+  Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_DigitValidator.cs
+- TMP_ExampleScript_01.cs
+  Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_ExampleScript_01.cs
+- TMP_FrameRateCounter.cs
+  Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_FrameRateCounter.cs
+- TMP_PhoneNumberValidator.cs
+  Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_PhoneNumberValidator.cs
+- TMP_TextEventCheck.cs
+  Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_TextEventCheck.cs
+- TMP_TextEventHandler.cs
+  Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_TextEventHandler.cs
+- TMP_TextInfoDebugTool.cs
+  Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_TextInfoDebugTool.cs
+- TMP_TextSelector_A.cs
+  Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_TextSelector_A.cs
+- TMP_TextSelector_B.cs
+  Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_TextSelector_B.cs
+- TMP_UiFrameRateCounter.cs
+  Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_UiFrameRateCounter.cs
+- TMPro_InstructionOverlay.cs
+  Assets/TextMesh Pro/Examples & Extras/Scripts/TMPro_InstructionOverlay.cs
+- VertexColorCycler.cs
+  Assets/TextMesh Pro/Examples & Extras/Scripts/VertexColorCycler.cs
+- VertexJitter.cs
+  Assets/TextMesh Pro/Examples & Extras/Scripts/VertexJitter.cs
+- VertexShakeA.cs
+  Assets/TextMesh Pro/Examples & Extras/Scripts/VertexShakeA.cs
+- VertexShakeB.cs
+  Assets/TextMesh Pro/Examples & Extras/Scripts/VertexShakeB.cs
+- VertexZoom.cs
+  Assets/TextMesh Pro/Examples & Extras/Scripts/VertexZoom.cs
+- WarpTextExample.cs
+  Assets/TextMesh Pro/Examples & Extras/Scripts/WarpTextExample.cs
+
+INTERFAZ Y MENUS (31)
+- BuildCatalogGrid.cs
+  Assets/Scripts/Construction/BuildCatalogGrid.cs
+- BuildMenuView.cs
+  Assets/Scripts/Construction/BuildMenuView.cs
+- ButtonTemplate.cs
+  Assets/Scripts/UI/ButtonTemplate.cs
+- ButtonTextStateColors.cs
+  Assets/Scripts/UI/ButtonTextStateColors.cs
+- ControlRebindButtonUI.cs
+  Assets/Scripts/UI/Main_Menu/ControlRebindButtonUI.cs
+- ControlsMenuUI.cs
+  Assets/Scripts/UI/Main_Menu/ControlsMenuUI.cs
+- CoopMenuUI.cs
+  Assets/Scripts/Networking/CoopMenuUI.cs
+- CoopPauseCode.cs
+  Assets/Scripts/Networking/CoopPauseCode.cs
+- GameplayHUD.cs
+  Assets/Scripts/UI/GameplayHUD.cs
+- InventoryItemViewUI.cs
+  Assets/Scripts/Inventory/InventoryItemViewUI.cs
+- InventoryMenuUI.cs
+  Assets/Scripts/Inventory/InventoryMenuUI.cs
+- LanguageSettingsUI.cs
+  Assets/Scripts/UI/Main_Menu/LanguageSettingsUI.cs
+- LoadingScreenUI.cs
+  Assets/Scripts/UI/Main_Menu/LoadingScreenUI.cs
+- MainMenuUI.cs
+  Assets/Scripts/UI/Main_Menu/MainMenuUI.cs
+- MenuTransitionController.cs
+  Assets/Scripts/UI/Main_Menu/MenuTransitionController.cs
+- MoneyHUD.cs
+  Assets/Scripts/UI/MoneyHUD.cs
+- NewGameDialogUI.cs
+  Assets/Scripts/UI/Main_Menu/NewGameDialogUI.cs
+- OptionsPanelNavigation.cs
+  Assets/Scripts/UI/OptionsPanelNavigation.cs
+- PauseMenuUI.cs
+  Assets/Scripts/UI/PauseMenuUI.cs
+- PlayerReticle.cs
+  Assets/Scripts/UI/PlayerReticle.cs
+- PlayerStatusHUD.cs
+  Assets/Scripts/UI/PlayerStatusHUD.cs
+- PropertyListView.cs
+  Assets/Scripts/Construction/PropertyListView.cs
+- SaveSlotNameEditor.cs
+  Assets/Scripts/UI/Main_Menu/SaveSlotNameEditor.cs
+- SaveSlotRowUI.cs
+  Assets/Scripts/UI/Main_Menu/SaveSlotRowUI.cs
+- SettingsRowLayout.cs
+  Assets/Scripts/UI/SettingsRowLayout.cs
+- SlotsPanelUI.cs
+  Assets/Scripts/UI/Main_Menu/SlotsPanelUI.cs
+- TabletLayout.cs
+  Assets/Scripts/UI/Tablet/TabletLayout.cs
+- TabletView.cs
+  Assets/Scripts/UI/Tablet/TabletView.cs
+- UIHoverFX.cs
+  Assets/Scripts/UI/UIHoverFX.cs
+- VideoMenuUI.cs
+  Assets/Scripts/UI/Main_Menu/VideoMenuUI.cs
+- WorldPromptUI.cs
+  Assets/Scripts/UI/WorldPromptUI.cs
+
+PERSONAJES, ANIMACION Y CAMARA (13)
+- CameraBoomCollision.cs
+  Assets/Scripts/Camera/CameraBoomCollision.cs
+- CameraFollow.cs
+  Assets/Scripts/Camera/CameraFollow.cs
+- EnemyTarget.cs
+  Assets/Scripts/Player/EnemyTarget.cs
+- InteractorRaycast.cs
+  Assets/Scripts/Player/InteractorRaycast.cs
+- LocalPlayerMarker.cs
+  Assets/Scripts/Player/LocalPlayerMarker.cs
+- PlayerAimHands.cs
+  Assets/Scripts/Player/PlayerAimHands.cs
+- PlayerContext.cs
+  Assets/Scripts/Player/PlayerContext.cs
+- PlayerFootGrounding.cs
+  Assets/Scripts/Player/PlayerFootGrounding.cs
+- PlayerHeadLook.cs
+  Assets/Scripts/Player/PlayerHeadLook.cs
+- PlayerLocomotionAnimation.cs
+  Assets/Scripts/Player/PlayerLocomotionAnimation.cs
+- PlayerSpawner.cs
+  Assets/Scripts/Scenes/PlayerSpawner.cs
+- ShopEmployee.cs
+  Assets/Scripts/Construction/ShopEmployee.cs
+- ThirdPersonController.cs
+  Assets/Scripts/Player/ThirdPersonController.cs
+
+ARRANQUE, ESCENAS Y CONFIGURACION (10)
+- Bootstrapper.cs
+  Assets/Scripts/Core/Bootstrapper.cs
+- DisplaySettings.cs
+  Assets/Scripts/Core/DisplaySettings.cs
+- GameInput.cs
+  Assets/Scripts/Core/GameInput.cs
+- GameStateMachine.cs
+  Assets/Scripts/Core/GameStateMachine.cs
+- LoadingShaderPreparation.cs
+  Assets/Scripts/Core/LoadingShaderPreparation.cs
+- SceneContext.cs
+  Assets/Scripts/Core/SceneContext.cs
+- SceneLoader.cs
+  Assets/Scripts/Core/SceneLoader.cs
+- StandalonePreviewScene.cs
+  Assets/Scripts/Core/StandalonePreviewScene.cs
+- VideoSettings.cs
+  Assets/Scripts/Core/VideoSettings.cs
+- WorldModeController.cs
+  Assets/Scripts/States/WorldModeController.cs
+
+COOPERATIVO Y RED (7)
+- CoopInventoryCommands.cs
+  Assets/Scripts/Networking/CoopInventoryCommands.cs
+- CoopOrganization.cs
+  Assets/Scripts/Services/CoopOrganization.cs
+- CoopPrinterCommands.cs
+  Assets/Scripts/Networking/CoopPrinterCommands.cs
+- CoopSnapshotAssembler.cs
+  Assets/Scripts/Networking/CoopSnapshotAssembler.cs
+- CoopStateSync.cs
+  Assets/Scripts/Networking/CoopStateSync.cs
+- CoopWorldCommands.cs
+  Assets/Scripts/Networking/CoopWorldCommands.cs
+- SteamCoopSession.cs
+  Assets/Scripts/Networking/SteamCoopSession.cs
+
+INVENTARIO Y EQUIPAMIENTO (6)
+- ClothingItemDefinition.cs
+  Assets/Scripts/Inventory/ClothingItemDefinition.cs
+- ConsumableItemDefinition.cs
+  Assets/Scripts/Inventory/ConsumableItemDefinition.cs
+- InventoryGrid.cs
+  Assets/Scripts/Inventory/InventoryGrid.cs
+- InventoryItemCatalog.cs
+  Assets/Scripts/Inventory/InventoryItemCatalog.cs
+- InventoryItemDefinition.cs
+  Assets/Scripts/Inventory/InventoryItemDefinition.cs
+- PlayerInventory.cs
+  Assets/Scripts/Inventory/PlayerInventory.cs
+
+IMPRESION 3D (6)
+- PrintablePartDefinition.cs
+  Assets/Scripts/Printing/Definitions/PrintablePartDefinition.cs
+- PrintableProductDefinition.cs
+  Assets/Scripts/Printing/Definitions/PrintableProductDefinition.cs
+- PrintedPartPickup.cs
+  Assets/Scripts/Printing/PrintedPartPickup.cs
+- Printer3DAnimation.cs
+  Assets/Scripts/Printing/Printer3DAnimation.cs
+- Printer3DController.cs
+  Assets/Scripts/Printing/Printer3DController.cs
+- Printer3DProfile.cs
+  Assets/Scripts/Printing/Printer3DProfile.cs
+
+PROPIEDADES Y MERCADO INMOBILIARIO (5)
+- BuildingUnits.cs
+  Assets/Scripts/Construction/BuildingUnits.cs
+- PropertyEntrance.cs
+  Assets/Scripts/Construction/PropertyEntrance.cs
+- PropertyMarker.cs
+  Assets/Scripts/Services/PropertyMarker.cs
+- PropertyMarket.cs
+  Assets/Scripts/Services/PropertyMarket.cs
+- PropertyService.cs
+  Assets/Scripts/Services/PropertyService.cs
+
+AUDIO Y MUSICA (4)
+- AmbientMusicDirector.cs
+  Assets/Scripts/Audio/AmbientMusicDirector.cs
+- AmbientMusicSettings.cs
+  Assets/Scripts/Audio/AmbientMusicSettings.cs
+- UIButtonAudio.cs
+  Assets/Scripts/UI/UIButtonAudio.cs
+- UIButtonSoundSettings.cs
+  Assets/Scripts/UI/UIButtonSoundSettings.cs
+
+ILUMINACION Y REFLEJOS (4)
+- BlendedReflectionCapture.cs
+  Assets/Scripts/Environment/Reflections/BlendedReflectionCapture.cs
+- DayNightCycle.cs
+  Assets/Scripts/Environment/DayNightCycle.cs
+- ReflectionQualityController.cs
+  Assets/Scripts/Environment/Reflections/ReflectionQualityController.cs
+- ReflectionZone.cs
+  Assets/Scripts/Environment/Reflections/ReflectionZone.cs
+
+IDIOMA Y FORMATOS (3)
+- DateFormatUtil.cs
+  Assets/Scripts/Localization/DateFormatUtil.cs
+- GameLanguage.cs
+  Assets/Scripts/Localization/GameLanguage.cs
+- LocalizedText.cs
+  Assets/Scripts/Localization/LocalizedText.cs
+
+GUARDADO Y PERSISTENCIA (3)
+- PlayerSaveData.cs
+  Assets/Scripts/Services/PlayerSaveData.cs
+- SaveService.cs
+  Assets/Scripts/Services/SaveService.cs
+- WorldSaveService.cs
+  Assets/Scripts/Services/WorldSaveService.cs
+
+DEMO Y DOCUMENTACION DEL AGUA (3)
+- Readme.cs
+  Assets/Assets_externos_free/IgniteCoders/Simple Water Shader/Info/Scripts/Readme.cs
+- ReadmeEditor.cs
+  Assets/Assets_externos_free/IgniteCoders/Simple Water Shader/Info/Scripts/Editor/ReadmeEditor.cs
+- WaterReflection.cs
+  Assets/Assets_externos_free/IgniteCoders/Simple Water Shader/Resources/WaterReflection.cs
+
+DINERO Y BANCO (2)
+- BankATM.cs
+  Assets/Scripts/Interaction/BankATM.cs
+- EconomyService.cs
+  Assets/Scripts/Services/EconomyService.cs
+
+INTERACCION Y PUERTAS (2)
+- DoorController.cs
+  Assets/Scripts/Interaction/DoorController.cs
+- InteractableObject.cs
+  Assets/Scripts/Interaction/InteractableObject.cs
+
+VALORACION DE POSIBLES UNIONES
+
+1. Candidato razonable, bajo riesgo relativo: previews de construccion
+   MeshPreview.cs + WallChangePreview.cs + StairChangePreview.cs
+   Podrian convivir en ConstructionPreviews.cs: tres archivos pasan a uno.
+   Son clases C# normales, no componentes ni ScriptableObjects. No se encontraron
+   referencias serializadas a los GUID de esos ocho archivos candidatos revisados.
+   Se conservarian las tres clases, sus nombres, namespace y API.
+   No conviene convertirlas en una sola clase: muros y escaleras calculan
+   previsualizaciones diferentes. Ya reutilizan MeshPreview.
+   El beneficio seria agrupar codigo relacionado, no corregir una duplicacion.
+
+2. Posible, pero no necesario: geometria auxiliar
+   BuildGeometry.cs + BuildFootprint.cs -> BuildGeometryUtilities.cs
+   Dos archivos pasan a uno, manteniendo las dos clases estaticas.
+   BuildGeometry calcula limites de modelos; BuildFootprint trabaja con ocupacion
+   y ajuste a cuadricula. Sus responsabilidades son distintas pero cercanas.
+   Riesgo relativo bajo si solo cambia el archivo, sin cambiar tipos ni metodos.
+
+3. Posible, poco recomendable: comandos cooperativos
+   CoopInventoryCommands.cs + CoopPrinterCommands.cs + CoopWorldCommands.cs
+   Tres archivos podrian pasar a uno manteniendo tipos y contratos JSON.
+   Actualmente cada dominio tiene validaciones diferentes. Mantenerlos separados
+   dentro de Networking/Commands resulta mas claro que unificarlos.
+   No modificar nombres de campos, tipos ni protocolo como parte de una limpieza.
+
+Estos son candidatos de organizacion, no cambios ya aplicados. Unir las opciones
+1 y 2 reduciria el total de archivos en tres (167 -> 164), no los sistemas ni clases.
+Bajo riesgo no significa riesgo cero: hay que compilar y probar tras cada cambio.
+
+QUE NO JUNTARIA
+- MonoBehaviours: cada componente conserva archivo, nombre y .meta.
+  Ejemplos: BuildCatalogGrid, BuildMenuView, PlayerContext, LocalPlayerMarker,
+  SceneContext, CameraFollow y CameraBoomCollision.
+  LocalPlayerMarker es pequeno y vacio a proposito: PlayerSpawner lo agrega y
+  otros sistemas lo buscan para identificar al jugador local.
+- ScriptableObjects y definiciones de assets: ClothingItemDefinition,
+  ConsumableItemDefinition, InventoryItemDefinition, BuildCatalog,
+  AmbientMusicSettings, UIButtonSoundSettings y definiciones de impresion.
+  Que tengan pocas lineas no hace aconsejable mezclarlos en un archivo.
+- RoomConstruction, RoomGeometry, StairConstruction y WallReconfiguration:
+  algoritmos separados con bastante responsabilidad; juntarlos dificultaria
+  aislar fallos y mantener pruebas.
+- SaveService y WorldSaveService: gestion del guardado frente a captura del mundo.
+- Controlador de impresora y animacion: logica de produccion frente a representacion.
+- Scripts externos de demostracion: son candidatos a retirar con sus demos,
+  no a mezclarlos con el codigo propio. No se ha eliminado ninguno.
+
+ORGANIZACION RECOMENDADA SIN FUSIONAR CLASES
+- Construction: dividir en Placement, Walls, FloorsRooms, Stairs, Preview,
+  Persistence, PermissionsTransactions y UI.
+- Properties: agrupar BuildingUnits, PropertyEntrance, PropertyMarker,
+  PropertyMarket y PropertyService; PropertyListView puede vivir en Properties/UI.
+- UI: distinguir MainMenu, GameplayHUD, Tablet, Inventory y Coop.
+- Networking: separar Session, StateSync y Commands.
+- Mantener audio de botones junto a Audio/UI y la configuracion junto a su sistema.
+Estas son propuestas de carpetas. Los recuentos funcionales no obligan a que todos
+los archivos de cada sistema tengan que vivir en una sola carpeta.
+
+SEGURIDAD PARA UNA REORGANIZACION POSTERIOR
+1. Hacerla con el proyecto guardado y con una base recuperable.
+2. Mover cada asset junto con su .meta conservando el GUID; no recrear componentes.
+3. No cruzar carpetas Editor, Resources ni limites de ensamblados sin revisar efectos.
+4. Buscar rutas literales en herramientas de configuracion/importacion y actualizarlas.
+5. Conservar nombres completos de tipos, campos serializados y formatos de guardado/red.
+6. Compilar editor y jugador; comprobar que no aparecen componentes o scripts perdidos.
+7. Probar carga de partida, construccion/previews, inventario, menus y cooperativo
+   segun los archivos afectados. No guardar sobre partidas reales durante pruebas.
+8. Si se fusionan componentes (no propuesto), requiere migracion explicita de
+   referencias y datos; mover clases a otro archivo no sustituye esa migracion.
+
+Comprobaciones de esta revision
+- Se relevaron los 167 archivos del inventario previo y se leyeron los candidatos.
+- Los candidatos de los puntos 1, 2 y 3 no son componentes y no tienen referencias
+  GUID serializadas encontradas en Assets.
+- No se encontraron usos de SerializeReference en el codigo propio revisado.
+- No se han movido, fusionado ni eliminado scripts, ni tocado escenas o partidas.
+- No se ha ejecutado Unity ni hecho una compilacion nueva para este informe.
+

@@ -34,6 +34,7 @@ namespace JuegoCriminal.Construction
         Vector3 cachedAnchor;
         int cachedRadius;
         bool cachedCeiling;
+        float cachedStep;
         float refreshedAt=-1;
         public int GridSegments {get;private set;}
         public int FootprintSegments {get;private set;}
@@ -157,12 +158,14 @@ namespace JuegoCriminal.Construction
             }
             return false;
         }
-        void RebuildGrid(BuildPlot plot,Vector3 anchor,bool ceiling,int radius,Transform player)
+        void RebuildGrid(BuildPlot plot,Vector3 anchor,bool ceiling,int radius,Transform player,float step)
         {
             var local=plot.Grid.InverseTransformPoint(anchor);
-            var cell=plot.FurnitureCell(anchor);var origin=plot.FurnitureGridOffset;
-            var key=plot.Grid.TransformPoint(new Vector3(origin.x+cell.x*4,local.y,origin.y+cell.y*4));
-            if(cachedPlot==plot && cachedRadius==radius && cachedCeiling==ceiling && (cachedAnchor-key).sqrMagnitude<.0001f && Time.unscaledTime-refreshedAt<.25f)return;
+            var origin=plot.FurnitureGridOffset;
+            var cell=new Vector2Int(Mathf.FloorToInt((local.x-origin.x)/step),Mathf.FloorToInt((local.z-origin.y)/step));
+            var key=plot.Grid.TransformPoint(new Vector3(origin.x+cell.x*step,local.y,origin.y+cell.y*step));
+            if(cachedPlot==plot && cachedStep==step && cachedRadius==radius && cachedCeiling==ceiling && (cachedAnchor-key).sqrMagnitude<.0001f && Time.unscaledTime-refreshedAt<.25f)return;
+            cachedStep=step;
             grid.Clear();cachedPlot=plot;cachedAnchor=key;cachedRadius=radius;cachedCeiling=ceiling;refreshedAt=Time.unscaledTime;
             // Sampling is cached by vertex/edge midpoint during this rebuild.
             var supports=new Dictionary<Vector2,bool>();
@@ -177,9 +180,9 @@ namespace JuegoCriminal.Construction
             }
             for(int x=cell.x-radius;x<=cell.x+radius;x++)for(int z=cell.y-radius;z<=cell.y+radius;z++)
             {
-                Edge(x*4,z*4,(x+1)*4,z*4);Edge(x*4,z*4,x*4,(z+1)*4);
-                if(x==cell.x+radius)Edge((x+1)*4,z*4,(x+1)*4,(z+1)*4);
-                if(z==cell.y+radius)Edge(x*4,(z+1)*4,(x+1)*4,(z+1)*4);
+                Edge(x*step,z*step,(x+1)*step,z*step);Edge(x*step,z*step,x*step,(z+1)*step);
+                if(x==cell.x+radius)Edge((x+1)*step,z*step,(x+1)*step,(z+1)*step);
+                if(z==cell.y+radius)Edge(x*step,(z+1)*step,(x+1)*step,(z+1)*step);
             }
         }
         public static bool TryAlignment(Rect a,Rect b,out Vector2 start,out Vector2 end)
@@ -200,7 +203,7 @@ namespace JuegoCriminal.Construction
         {
             colors??=defaultColors;
             bool ceiling=entry.mount==BuildMount.Ceiling;var normal=ceiling?-plot.Grid.up:plot.Grid.up;
-            RebuildGrid(plot,anchor,ceiling,Mathf.Clamp(radius,1,8),player);
+            RebuildGrid(plot,anchor,ceiling,Mathf.Clamp(radius,1,8),player,entry.modular?1:BuildPlot.CellSize);
             vertices.Clear();foreach(var list in indices)list.Clear();GridSegments=grid.Count;FootprintSegments=AlignmentSegments=AccessArrowCount=0;HasFrontArrow=false;
             var offset=normal*.025f;
             foreach(var line in grid)Line(line.a+offset,line.b+offset,normal,.025f,0);
@@ -223,10 +226,43 @@ namespace JuegoCriminal.Construction
                 foreach(var line in contour)Line(Point(line.a),Point(line.b),normal,.055f,1);
                 FootprintSegments=contour.Count;
             }
+            else if(entry.modular && entry.occupiedVolumes!=null && entry.occupiedVolumes.Length>0)
+            {
+                foreach(var volume in entry.occupiedVolumes)
+                {
+                    var corners=new[]{new Vector3(volume.min.x,0,volume.min.z),new Vector3(volume.max.x,0,volume.min.z),new Vector3(volume.max.x,0,volume.max.z),new Vector3(volume.min.x,0,volume.max.z)};
+                    var points=corners.Select(p=>{var w=plot.Grid.InverseTransformPoint(position+rotation*p);return Point(new Vector2(w.x,w.z));}).ToArray();
+                    Polygon(points,3);for(int i=0;i<4;i++)Line(points[i],points[(i+1)%4],normal,.055f,1);FootprintSegments+=4;
+                }
+            }
             else
             {
                 Rectangle(footprint,1,true);
                 Polygon(new[]{Point(footprint.min),Point(new Vector2(footprint.xMax,footprint.yMin)),Point(footprint.max),Point(new Vector2(footprint.xMin,footprint.yMax))},3);
+            }
+            if(entry.useAuthoredOrigin)
+            {
+                var p=anchor+offset;Line(p-plot.Grid.right*.15f,p+plot.Grid.right*.15f,normal,.05f,4);Line(p-plot.Grid.forward*.15f,p+plot.Grid.forward*.15f,normal,.05f,4);
+                if(entry.modular && entry.connectionPoints!=null)foreach(var connector in entry.connectionPoints)
+                {
+                    var c=plot.Grid.InverseTransformPoint(position+rotation*connector);var center=Point(new Vector2(c.x,c.z));
+                    var a=plot.Grid.right*.13f;var b=plot.Grid.forward*.13f;Polygon(new[]{center+a,center+b,center-a,center-b},4);
+                }
+            }
+            if(entry.prefab.TryGetComponent<PropertyEntrance>(out var entrance))
+            {
+                // Use the same authored interior point as unit detection, not
+                // a guessed forward axis of the Blender model.
+                var plane=entrance.interiorPoint;
+                if(entry.bounds.size.x<entry.bounds.size.z)plane.x=entry.bounds.center.x;
+                else plane.z=entry.bounds.center.z;
+                var direction=Vector3.ProjectOnPlane(rotation*Vector3.Scale(entrance.interiorPoint-plane,entry.prefab.transform.localScale),normal).normalized;
+                var start=position+rotation*Vector3.Scale(plane,entry.prefab.transform.localScale);
+                start+=normal*(Vector3.Dot(anchor-start,normal)+.045f);
+                var tip=start+direction*2;var side=Vector3.Cross(normal,direction)*.5f;
+                Line(start,tip-direction*.4f,normal,.15f,4);
+                Polygon(new[]{tip,tip-direction*.7f+side,tip-direction*.7f-side},4);
+                HasFrontArrow=true;AccessArrowCount++;
             }
             if(BuildFootprint.Uses(entry))
             {

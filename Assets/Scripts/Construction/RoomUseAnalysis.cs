@@ -61,8 +61,10 @@ namespace JuegoCriminal.Construction
                 if(item.deleted || item.GetComponentInParent<BuildPlot>()!=plot)continue;
                 var entry=plot.catalog.Find(item.definitionId);
                 if(entry==null || entry.roomUse==RoomUse.None)continue;
-                var center=plot.Grid.InverseTransformPoint(item.transform.TransformPoint(entry.bounds.center));
-                float bottom=plot.Grid.InverseTransformPoint(item.transform.TransformPoint(new Vector3(entry.bounds.center.x,entry.bounds.min.y,entry.bounds.center.z))).y;
+                var center=plot.Grid.InverseTransformPoint(entry.useAuthoredOrigin?item.transform.position+item.transform.rotation*entry.bounds.center:item.transform.TransformPoint(entry.bounds.center));
+                // Authored origins remain the supporting storey even for raised
+                // sinks and upper kitchen cabinets; their mesh bottom is not a floor.
+                float bottom=plot.Grid.InverseTransformPoint(entry.useAuthoredOrigin?item.transform.position:item.transform.TransformPoint(new Vector3(entry.bounds.center.x,entry.bounds.min.y,entry.bounds.center.z))).y;
                 var room=rooms.FirstOrDefault(r=>r.shape!=null && Mathf.Abs(r.floor-bottom)<.25f && r.shape.Contains(new Vector2(center.x,center.z)));
                 if(room==null)continue;
                 foreach(var use in uses)

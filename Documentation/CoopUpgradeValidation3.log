@@ -1,0 +1,1226 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.3/staging' branch; Version is '6000.3.8f1 (1c7db571dde0) revision 1867189'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26200) Professional' Language: 'es' Physical Memory: 15750 MB
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-adm_mgarciajavier" at "2026-12-14T13:11:11.6648599Z"
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-14T13:11:11Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.3.8f1\Editor\Unity.exe
+-batchmode
+-nographics
+-projectPath
+C:/Users/adm_mgarciajavier/Documents/Unity projects/Criminal-Game
+-executeMethod
+CoopValidation.Upgrade
+-quit
+-logFile
+C:/Users/adm_mgarciajavier/Documents/Unity projects/Criminal-Game/Documentation/CoopUpgradeValidation3.log
+Successfully changed project path to: C:/Users/adm_mgarciajavier/Documents/Unity projects/Criminal-Game
+C:/Users/adm_mgarciajavier/Documents/Unity projects/Criminal-Game
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+Player connection [11176]  Target information:
+
+Player connection [11176]  * "[IP] 10.232.22.11 [Port] 55504 [Flags] 2 [Guid] 3607877158 [EditorId] 3607877158 [Version] 1048832 [Id] WindowsEditor(7,SEP02003ECP4) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [11176]  * "[IP] 169.254.83.107 [Port] 55504 [Flags] 2 [Guid] 3607877158 [EditorId] 3607877158 [Version] 1048832 [Id] WindowsEditor(7,SEP02003ECP4) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [11176] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [11176] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-18216" after 0.4 seconds.
+[Licensing::Module] Licensing is not yet initialized.
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.17.4+4293ba1
+  Session Id:              0946feb4b8ea4e939c876796b5e827b3
+  Correlation Id:          e2b570ace844e376c5bd04664eacdf0f
+  External correlation Id: 1900770132919049649
+  Machine Id:              /vGJGymoPSYuLyiSLmM/5/OP03Q=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-adm_mgarciajavier" (connect: 0.00s, validation: 0.00s, handshake: 1.89s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-adm_mgarciajavier-notifications" at "2026-12-14T13:11:13.5602719Z"
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 6872099004708-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 1.91s
+[Licensing::Module] Licensing is initialized (took 1.10s).
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Artifact Garbage Collection - Removed 1 unused hashed content files
+Refreshing native plugins compatible for Editor in 6.50 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.3.8f1 (1c7db571dde0)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.3.8f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/adm_mgarciajavier/Documents/Unity projects/Criminal-Game/Assets
+Forcing GfxDevice: Null
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+NullGfxDevice:
+    Version:  NULL 1.0 [1.0]
+    Renderer: Null Device
+    Vendor:   Unity Technologies
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.3.8f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.3.8f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.3.8f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56216
+Using cacheserver namespaces - metadata:defaultmetadata, artifacts:defaultartifacts
+Using cacheserver namespaces - metadata:defaultmetadata, artifacts:defaultartifacts
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.8f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.003916 seconds.
+- Loaded All Assemblies, in  0.545 seconds
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.475 seconds
+Domain Reload Profiling: 1016ms
+	BeginReloadAssembly (231ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (13ms)
+	RebuildCommonClasses (47ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (61ms)
+	LoadAllAssembliesAndSetupDomain (189ms)
+		LoadAssemblies (214ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (185ms)
+			TypeCache.Refresh (183ms)
+				TypeCache.ScanAssembly (167ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (1ms)
+	FinalizeReload (476ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (433ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (54ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (95ms)
+			ProcessInitializeOnLoadAttributes (179ms)
+			ProcessInitializeOnLoadMethodAttributes (101ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+Package Manager log level set to [2]
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 61 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.ai.navigation@2.0.10 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.ai.navigation@c33a115e9883)
+    com.unity.collab-proxy@2.11.3 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.collab-proxy@e566cd3e7623)
+    com.unity.formats.fbx@5.1.5 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.formats.fbx@86d1698ebb13)
+    com.unity.ide.rider@3.0.39 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.ide.rider@4504839d03f7)
+    com.unity.ide.visualstudio@2.0.26 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.ide.visualstudio@a99d56dec63f)
+    com.unity.inputsystem@1.18.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.inputsystem@57d0e36f6123)
+    com.unity.postprocessing@3.5.1 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.postprocessing@4a41da475b74)
+    com.unity.timeline@1.8.10 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.timeline@7f8b2fb101b6)
+    com.unity.visualscripting@1.9.9 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.visualscripting@191c0d7e3b69)
+    com.unity.searcher@4.9.4 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.searcher@d45a78918735)
+    com.autodesk.fbx@5.1.3 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.autodesk.fbx@90432ec06ab5)
+    com.unity.burst@1.8.27 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.burst@973857688024)
+    com.unity.mathematics@1.3.3 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.mathematics@19a9377c4ffa)
+    com.unity.collections@2.6.2 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.collections@aea9d3bd5e19)
+    com.unity.nuget.mono-cecil@1.11.6 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff)
+    com.unity.test-framework.performance@3.2.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.test-framework.performance@0840f58e4562)
+  Built-in packages:
+    com.unity.multiplayer.center@1.0.1 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.multiplayer.center@f01f4ba8d00a)
+    com.unity.render-pipelines.universal@17.3.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.render-pipelines.universal@a6e30d1f59f5)
+    com.unity.shadergraph@17.3.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.shadergraph@d44b48771ebb)
+    com.unity.test-framework@1.6.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.test-framework@0b7a23ab2e1d)
+    com.unity.ugui@2.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.ugui@bb329a87fcdc)
+    com.unity.modules.accessibility@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.particlesystem@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.screencapture@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.terrain@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tilemap@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.ui@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.vr@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.vr)
+    com.unity.modules.wind@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.ext.nunit@2.0.5 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.ext.nunit@d8c07649098d)
+    com.unity.render-pipelines.core@17.3.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.render-pipelines.core@d6dfd1e235d5)
+    com.unity.render-pipelines.universal-config@17.0.3 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.render-pipelines.universal-config@8dc1aab4af1d)
+  Embedded packages:
+    com.rlabrecque.steamworks.net@file:C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Packages\com.rlabrecque.steamworks.net (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Packages\com.rlabrecque.steamworks.net)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.05 seconds
+[ScriptCompilation] Requested script compilation because: Assetdatabase observed changes in script compilation related files
+Starting: C:\Program Files\Unity\Hub\Editor\6000.3.8f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/adm_mgarciajavier/Documents/Unity projects/Criminal-Game
+DisplayProgressbar: Compiling Scripts
+ExitCode: 0 Duration: 4s320ms
+[742/952    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[944/952    3s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
+Assets\Scripts\Player\PlayerLocomotionAnimation.cs(19,56): warning CS0414: The field 'PlayerLocomotionAnimation.diagonalBodyAngle' is assigned but its value is never used
+[945/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+[946/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll, with 138 defines and 341 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[947/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll, with 140 defines and 322 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[948/952    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+[949/952    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+[950/952    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[951/952    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+*** Tundra build success (4.23 seconds), 9 items updated, 952 evaluated
+Assets\Scripts\Player\PlayerLocomotionAnimation.cs(19,56): warning CS0414: The field 'PlayerLocomotionAnimation.diagonalBodyAngle' is assigned but its value is never used
+AssetDatabase: script compilation time: 5.078940s
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  1.348 seconds
+Refreshing native plugins compatible for Editor in 8.81 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 6.27 ms, found 5 plugins.
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  3.321 seconds
+Domain Reload Profiling: 4661ms
+	BeginReloadAssembly (418ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (13ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (178ms)
+	RebuildCommonClasses (46ms)
+	RebuildNativeTypeToScriptingClass (16ms)
+	initialDomainReloadingComplete (40ms)
+	LoadAllAssembliesAndSetupDomain (819ms)
+		LoadAssemblies (688ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (300ms)
+			TypeCache.Refresh (203ms)
+				TypeCache.ScanAssembly (190ms)
+			BuildScriptInfoCaches (81ms)
+			ResolveRequiredComponents (12ms)
+	FinalizeReload (3322ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (2961ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (23ms)
+			SetLoadedEditorAssemblies (5ms)
+			BeforeProcessingInitializeOnLoad (190ms)
+			ProcessInitializeOnLoadAttributes (2462ms)
+			ProcessInitializeOnLoadMethodAttributes (272ms)
+			AfterProcessingInitializeOnLoad (9ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (28ms)
+Refreshing native plugins compatible for Editor in 6.51 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=0fd2b6bae3128c941b61da41a3654568): Total: 11.078 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=4141 ms
+		Asset DB Callback time: managed=370 ms, native=70 ms
+		Scripting: domain reloads=1, domain reload time=1349 ms, compile time=5081 ms, other=66 ms
+		Project Asset Count: scripts=1506, non-scripts=3486
+		Asset File Changes: new=0, changed=4, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokeCustomDependenciesCallbacks: 0.002ms
+	InvokePackagesCallback: 57.233ms
+	ApplyChangesToAssetFolders: 1.132ms
+	Scan: 198.060ms
+	OnSourceAssetsModified: 1.192ms
+	CategorizeAssetsWithTransientArtifact: 94.741ms
+	ProcessAssetsWithTransientArtifactChanges: 108.712ms
+	CategorizeAssets: 149.671ms
+	ImportOutOfDateAssets: 3351.140ms (-1732.245ms without children)
+		CompileScripts: 5080.680ms
+		ReloadNativeAssets: 0.026ms
+		UnloadImportedAssets: 1.140ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.015ms
+		InitializingProgressBar: 0.001ms
+		PostProcessAllAssetNotificationsAddChangedAssets: 0.002ms
+		OnDemandSchedulerStart: 0.522ms
+	PostProcessAllAssets: 377.499ms
+	Hotreload: 10.751ms
+	GatherAllCurrentPrimaryArtifactRevisions: 0.002ms
+	UnloadStreamsBegin: 2.700ms
+	PersistCurrentRevisions: 0.143ms
+	UnloadStreamsEnd: 0.002ms
+	GenerateScriptTypeHashes: 4.482ms
+	Untracked: 6725.404ms
+
+Application.AssetDatabase Initial Refresh End
+Scanning for USB devices : 5.621ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-Criminal Bussines
+Unloading 31 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6928 unused Assets / (3.8 MB). Loaded Objects now: 7782.
+Memory consumption went from 213.1 MB to 209.3 MB.
+Total: 13.490900 ms (FindLiveObjects: 0.722900 ms CreateObjectMapping: 0.941600 ms MarkObjects: 8.670900 ms  DeleteObjects: 3.154200 ms)
+
+COOP_PASS: First update restores a complete world
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopValidation.cs:14)
+CoopValidation:Replication () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:36)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopValidation.cs Line: 14)
+
+COOP_PASS: 100 idle ticks reuse buildings and send no state despite market clock advancing within a day
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopValidation.cs:14)
+CoopValidation:Replication () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:41)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopValidation.cs Line: 14)
+
+COOP_PASS: Paint sends one record, not full SaveData
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopValidation.cs:14)
+CoopValidation:Replication () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:45)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopValidation.cs Line: 14)
+
+COOP_PASS: One-piece delta is less than one percent of 5000-piece full state
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopValidation.cs:14)
+CoopValidation:Replication () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:46)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopValidation.cs Line: 14)
+
+COOP_PASS: Compressed delta round trip applies paint
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopValidation.cs:14)
+CoopValidation:Replication () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:49)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopValidation.cs Line: 14)
+
+COOP_PASS: Unchanged records are not reparsed or rebuilt
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopValidation.cs:14)
+CoopValidation:Replication () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:50)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopValidation.cs Line: 14)
+
+COOP_PASS: Duplicate revision is ignored
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopValidation.cs:14)
+CoopValidation:Replication () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:51)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopValidation.cs Line: 14)
+
+COOP_PASS: Money changes send metadata only
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopValidation.cs:14)
+CoopValidation:Replication () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:54)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopValidation.cs Line: 14)
+
+COOP_PASS: Shared bank and individual cash remain correct
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopValidation.cs:14)
+CoopValidation:Replication () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:55)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopValidation.cs Line: 14)
+
+COOP_PASS: Printer progress does not resend players or buildings
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopValidation.cs:14)
+CoopValidation:Replication () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:58)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopValidation.cs Line: 14)
+
+COOP_PASS: Printer update applies
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopValidation.cs:14)
+CoopValidation:Replication () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:59)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopValidation.cs Line: 14)
+
+COOP_PASS: Demolition propagates a tombstone
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopValidation.cs:14)
+CoopValidation:Replication () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:61)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopValidation.cs Line: 14)
+
+COOP_PASS: Removed identities cannot leave ghost objects
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopValidation.cs:14)
+CoopValidation:Replication () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:63)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopValidation.cs Line: 14)
+
+COOP_PASS: Revision gap requests resync without applying partial state
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopValidation.cs:14)
+CoopValidation:Replication () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:66)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopValidation.cs Line: 14)
+
+COOP_PASS: Forced full state recovers a revision gap
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopValidation.cs:14)
+CoopValidation:Replication () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:68)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopValidation.cs Line: 14)
+
+COOP_PASS: Late join includes prior demolition
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopValidation.cs:14)
+CoopValidation:Replication () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:70)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopValidation.cs Line: 14)
+
+COOP_PASS: Daily market availability follows the host day
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopValidation.cs:14)
+CoopValidation:Replication () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:72)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopValidation.cs Line: 14)
+
+COOP_REPLICATION_BYTES full=2667753 delta=593
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopValidation:Replication () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:75)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopValidation.cs Line: 75)
+
+Unloading 2 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 1 unused Assets / (4.9 KB). Loaded Objects now: 7787.
+Memory consumption went from 189.8 MB to 189.8 MB.
+Total: 8.297900 ms (FindLiveObjects: 0.371100 ms CreateObjectMapping: 0.426900 ms MarkObjects: 7.464300 ms  DeleteObjects: 0.034300 ms)
+
+COOP_PASS: Unowned paint rejected
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopValidation.cs:14)
+CoopValidation:Authority () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:92)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopValidation.cs Line: 14)
+
+COOP_PASS: Fixture organization owns plot
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopValidation.cs:14)
+CoopValidation:Authority () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:93)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopValidation.cs Line: 14)
+
+COOP_PASS: Host applies authorized paint
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopValidation.cs:14)
+CoopValidation:Authority () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:94)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopValidation.cs Line: 14)
+
+COOP_PASS: Repeated paint is idempotent
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopValidation.cs:14)
+CoopValidation:Authority () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:96)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopValidation.cs Line: 14)
+
+COOP_PASS: Applying paint delta keeps geometry and room graph untouched
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopValidation.cs:14)
+CoopValidation:Authority () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:102)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopValidation.cs Line: 14)
+
+COOP_PASS: Invalid finish and missing target rejected
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopValidation.cs:14)
+CoopValidation:Authority () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:103)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopValidation.cs Line: 14)
+
+COOP_PASS: Replacement from outside plot rejected
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopValidation.cs:14)
+CoopValidation:Authority () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:105)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopValidation.cs Line: 14)
+
+COOP_PASS: Unknown replacement rejected
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopValidation.cs:14)
+CoopValidation:Authority () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:106)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopValidation.cs Line: 14)
+
+COOP_PASS: Occupied replacement preserves object and cash
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopValidation.cs:14)
+CoopValidation:Authority () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:109)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopValidation.cs Line: 14)
+
+COOP_PASS: Valid host replacement succeeds
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopValidation.cs:14)
+CoopValidation:Authority () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:111)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopValidation.cs Line: 14)
+
+COOP_PASS: Replacement charges host catalogue difference exactly once
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopValidation.cs:14)
+CoopValidation:Authority () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:112)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopValidation.cs Line: 14)
+
+COOP_PASS: Stale replaced identity cannot be sold or converted again
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopValidation.cs:14)
+CoopValidation:Authority () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:113)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopValidation.cs Line: 14)
+
+COOP_PASS: Unsupported replacement rejected
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopValidation.cs:14)
+CoopValidation:Authority () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:115)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopValidation.cs Line: 14)
+
+COOP_PASS: Overlapping replacement records rejected
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopValidation.cs:14)
+CoopValidation:Authority () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:117)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopValidation.cs Line: 14)
+
+COOP_PASS: Guest cannot inject patch metadata
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopValidation.cs:14)
+CoopValidation:Authority () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:118)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopValidation.cs Line: 14)
+
+COOP_PASS: Malformed command is rejected without mutation
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopValidation.cs:14)
+CoopValidation:Authority () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:119)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopValidation.cs Line: 14)
+
+Unloading 177 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 1 unused Assets / (22.4 KB). Loaded Objects now: 8830.
+Memory consumption went from 207.2 MB to 207.2 MB.
+Total: 10.472600 ms (FindLiveObjects: 0.662700 ms CreateObjectMapping: 0.729400 ms MarkObjects: 9.035000 ms  DeleteObjects: 0.044300 ms)
+
+COOP_AUTHORITY_OK
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopValidation:Authority () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:122)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopValidation.cs Line: 122)
+
+COOP_PASS: Lobby code round trip 1
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopValidation.cs:14)
+CoopValidation:Transport () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:132)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopValidation.cs Line: 14)
+
+COOP_PASS: Lobby code round trip 109775241000000000
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopValidation.cs:14)
+CoopValidation:Transport () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:132)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopValidation.cs Line: 14)
+
+COOP_PASS: Lobby code round trip 18446744073709551615
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopValidation.cs:14)
+CoopValidation:Transport () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:132)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopValidation.cs Line: 14)
+
+COOP_PASS: Invalid and zero lobby codes rejected
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopValidation.cs:14)
+CoopValidation:Transport () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:133)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopValidation.cs Line: 14)
+
+COOP_PASS: Large world is split into bounded packets
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopValidation.cs:14)
+CoopValidation:Transport () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:135)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopValidation.cs Line: 14)
+
+COOP_PASS: Duplicate chunk does not complete transfer
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopValidation.cs:14)
+CoopValidation:Transport () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:137)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopValidation.cs Line: 14)
+
+COOP_PASS: Out-of-order compressed world round trip preserves UTF-8
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopValidation.cs:14)
+CoopValidation:Transport () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:139)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopValidation.cs Line: 14)
+
+COOP_PASS: Oversized transfer rejected before allocation
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopValidation.cs:14)
+CoopValidation:Transport () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:141)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopValidation.cs Line: 14)
+
+Assertion failed on expression: 'ShouldRunBehaviour()'
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Component:SendMessage (string,object,UnityEngine.SendMessageOptions)
+UnityEngine.Component:SendMessage (string)
+CoopInventoryValidation:<Run>g__Make|1_0 (string,CoopInventoryValidation/<>c__DisplayClass1_0&) (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:34)
+CoopInventoryValidation:Run () (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:37)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+[Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs line 34]
+
+Assertion failed on expression: 'ShouldRunBehaviour()'
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Component:SendMessage (string,object,UnityEngine.SendMessageOptions)
+UnityEngine.Component:SendMessage (string)
+CoopInventoryValidation:<Run>g__Make|1_0 (string,CoopInventoryValidation/<>c__DisplayClass1_0&) (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:34)
+CoopInventoryValidation:Run () (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:37)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+[Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs line 34]
+
+Assertion failed on expression: 'ShouldRunBehaviour()'
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Component:SendMessage (string,object,UnityEngine.SendMessageOptions)
+UnityEngine.Component:SendMessage (string)
+CoopInventoryValidation:<Run>g__Make|1_0 (string,CoopInventoryValidation/<>c__DisplayClass1_0&) (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:34)
+CoopInventoryValidation:Run () (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:37)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+[Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs line 34]
+
+Assertion failed on expression: 'ShouldRunBehaviour()'
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Component:SendMessage (string,object,UnityEngine.SendMessageOptions)
+UnityEngine.Component:SendMessage (string)
+CoopInventoryValidation:<Run>g__Make|1_0 (string,CoopInventoryValidation/<>c__DisplayClass1_0&) (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:34)
+CoopInventoryValidation:Run () (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:37)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+[Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs line 34]
+
+Assertion failed on expression: 'ShouldRunBehaviour()'
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Component:SendMessage (string,object,UnityEngine.SendMessageOptions)
+UnityEngine.Component:SendMessage (string)
+CoopInventoryValidation:<Run>g__Make|1_0 (string,CoopInventoryValidation/<>c__DisplayClass1_0&) (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:34)
+CoopInventoryValidation:Run () (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:37)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+[Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs line 34]
+
+Assertion failed on expression: 'ShouldRunBehaviour()'
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Component:SendMessage (string,object,UnityEngine.SendMessageOptions)
+UnityEngine.Component:SendMessage (string)
+CoopInventoryValidation:<Run>g__Make|1_0 (string,CoopInventoryValidation/<>c__DisplayClass1_0&) (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:34)
+CoopInventoryValidation:Run () (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:37)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+[Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs line 34]
+
+COOP_INVENTORY_PASS: Host grants an existing item
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopInventoryValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:15)
+CoopInventoryValidation:Run () (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:39)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs Line: 15)
+
+COOP_INVENTORY_PASS: Another player cannot move the owner's item
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopInventoryValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:15)
+CoopInventoryValidation:Run () (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:43)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs Line: 15)
+
+COOP_INVENTORY_PASS: Owner move is committed by host
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopInventoryValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:15)
+CoopInventoryValidation:Run () (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:44)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs Line: 15)
+
+COOP_INVENTORY_PASS: Out-of-bounds moves are rejected
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopInventoryValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:15)
+CoopInventoryValidation:Run () (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:45)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs Line: 15)
+
+COOP_INVENTORY_PASS: Client cannot mint items
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopInventoryValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:15)
+CoopInventoryValidation:Run () (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:46)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs Line: 15)
+
+COOP_INVENTORY_PASS: Cannot equip an unowned item
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopInventoryValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:15)
+CoopInventoryValidation:Run () (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:47)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs Line: 15)
+
+COOP_INVENTORY_PASS: Owned equipment is accepted
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopInventoryValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:15)
+CoopInventoryValidation:Run () (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:48)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs Line: 15)
+
+COOP_INVENTORY_PASS: Equipped item cannot be deleted without unequipping
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopInventoryValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:15)
+CoopInventoryValidation:Run () (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:49)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs Line: 15)
+
+COOP_INVENTORY_PASS: Unequip is committed by host
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopInventoryValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:15)
+CoopInventoryValidation:Run () (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:51)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs Line: 15)
+
+COOP_INVENTORY_PASS: Empty equipment snapshot clears previously equipped items
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopInventoryValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:15)
+CoopInventoryValidation:Run () (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:53)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs Line: 15)
+
+COOP_INVENTORY_PASS: Unchanged snapshots do not rebuild inventory UI
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopInventoryValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:15)
+CoopInventoryValidation:Run () (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:55)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs Line: 15)
+
+COOP_INVENTORY_PASS: Other inventory remains isolated
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopInventoryValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:15)
+CoopInventoryValidation:Run () (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:56)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs Line: 15)
+
+COOP_INVENTORY_VALIDATION_OK
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopInventoryValidation:Run () (at Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs:65)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:17)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs Line: 65)
+
+[ScriptCompilation] Requested script compilation because: Recompiling all scripts before compiling player scripts because Auto Refresh is disabled.
+Starting: C:\Program Files\Unity\Hub\Editor\6000.3.8f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/adm_mgarciajavier/Documents/Unity projects/Criminal-Game
+ExitCode: 0 Duration: 0s580ms
+[744/952    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+*** Tundra build success (0.49 seconds), 1 items updated, 952 evaluated
+[ScriptCompilation] Requested script compilation because: Compiling scripts for player
+Starting: C:\Program Files\Unity\Hub\Editor\6000.3.8f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aP.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssembliesAndTypeDB
+WorkingDir: C:/Users/adm_mgarciajavier/Documents/Unity projects/Criminal-Game
+Total cache size 233131380
+Total cache size after purge 233131380, took 00:00:00.6915802
+ExitCode: 0 Duration: 3s465ms
+[432/645    0s] WriteResponseFile Library/Bee/artifacts/rsp/4747638433968585886.rsp
+[545/645    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[639/645    1s] Csc Library/Bee/artifacts/1900b0aP.dag/Assembly-CSharp.dll (+2 others)
+Assets\Scripts\Player\PlayerLocomotionAnimation.cs(19,56): warning CS0414: The field 'PlayerLocomotionAnimation.diagonalBodyAngle' is assigned but its value is never used
+[640/645    0s] ILPostProcess Library/Bee/artifacts/1900b0aP.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aP.dag/Assembly-CSharp.dll, with 129 defines and 235 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[641/645    0s] CopyFiles Library/CoopValidationCompilation/Assembly-CSharp.pdb
+[642/645    0s] CopyFiles Library/CoopValidationCompilation/Assembly-CSharp.dll
+[644/645    1s] BuildPlayerDataGenerator Library/BuildPlayerData/Player/RuntimeInitializeOnLoads.json (+1 other)
+*** Tundra build success (3.33 seconds), 7 items updated, 645 evaluated
+Assets\Scripts\Player\PlayerLocomotionAnimation.cs(19,56): warning CS0414: The field 'PlayerLocomotionAnimation.diagonalBodyAngle' is assigned but its value is never used
+Starting: C:\Program Files\Unity\Hub\Editor\6000.3.8f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssembliesAndTypeDB
+WorkingDir: C:/Users/adm_mgarciajavier/Documents/Unity projects/Criminal-Game
+Total cache size 233131380
+Total cache size after purge 233131380, took 00:00:00.4776358
+ExitCode: 0 Duration: 2s226ms
+[429/955    0s] WriteResponseFile Library/Bee/artifacts/rsp/4747638433968585886.rsp
+[745/955    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[954/955    1s] BuildPlayerDataGenerator Library/BuildPlayerData/Editor/TypeDb-All.json
+*** Tundra build success (2.14 seconds), 3 items updated, 955 evaluated
+COOP_PASS: Windows player scripts compile
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopValidation:Check (bool,string) (at Assets/Scripts/Networking/Tools/CoopValidation.cs:14)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:22)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopValidation.cs Line: 14)
+
+COOP_UPGRADE_OK
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+CoopValidation:Upgrade () (at Assets/Scripts/Networking/Tools/CoopValidation.cs:24)
+
+(Filename: Assets/Scripts/Networking/Tools/CoopValidation.cs Line: 24)
+
+Batchmode quit successfully invoked - shutting down!
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input System polling thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-adm_mgarciajavier-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-adm_mgarciajavier channel disconnected successfully.
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+Total cache size 233131380
+Total cache size after purge 233131380, took 00:00:00.9461569
+Exiting batchmode successfully now!
+Exiting without the bug reporter. Application will terminate with return code 0

@@ -87,7 +87,7 @@ namespace JuegoCriminal.Environment
             {
                 float hoursPerSecond = 24f / (Mathf.Max(0.25f, fullDayDurationMinutes) * 60f);
                 var save=JuegoCriminal.Core.Bootstrapper.Instance?JuegoCriminal.Core.Bootstrapper.Instance.SaveService:null;
-                if(save&&save.HasCurrentGame)save.Current.propertyMarketHours+=Time.deltaTime*hoursPerSecond;
+                if(save&&save.HasCurrentGame&&!JuegoCriminal.Networking.SteamCoopSession.IsGuest)save.Current.propertyMarketHours+=Time.deltaTime*hoursPerSecond;
                 _currentHour = Mathf.Repeat(_currentHour + Time.deltaTime * hoursPerSecond, 24f);
             }
 

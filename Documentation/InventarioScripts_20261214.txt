@@ -1,0 +1,322 @@
+Inventario de scripts C# - 14/12/2026
+
+Alcance: archivos .cs bajo Assets; no incluye Packages ni Library.
+Total actual: 288 (no 282).
+Juego: 130
+Herramientas de editor: 46
+Pruebas y diagnostico de editor: 75
+Externo: 37
+
+Interpretacion
+- Los archivos de juego incluyen componentes, datos y utilidades estaticas;
+  no significa que todos ejecuten Update ni que todos esten activos a la vez.
+- Las herramientas y pruebas propias estan completamente protegidas por
+  UNITY_EDITOR: no ejecutan esa logica en el juego exportado.
+- Los externos son 34 ejemplos de TextMesh Pro y 3 del paquete de agua.
+  No se consideran codigo propio. No se han eliminado ni se presupone que
+  esten sin referencias; eso requiere revisar escenas y dependencias.
+- En esta tarea se ha anadido un unico archivo de produccion: CoopStateSync.cs.
+  Las pruebas nuevas se han incorporado a CoopValidation.cs, ya existente.
+- Unir archivos solo para reducir su numero no elimina trabajo por fotograma.
+  Una limpieza posterior puede agrupar pruebas y archivar migraciones de uso
+  unico, manteniendo sus referencias y los GUID de componentes/prefabs.
+- El recuento sustituye la cifra anterior; no se puede atribuir su diferencia
+  completa sin fijar exactamente la fecha y el alcance de aquel inventario.
+
+
+JUEGO (130)
+001 | Assets/Scripts/Audio/AmbientMusicDirector.cs | 92 lineas
+002 | Assets/Scripts/Audio/AmbientMusicSettings.cs | 20 lineas
+003 | Assets/Scripts/Camera/CameraBoomCollision.cs | 350 lineas
+004 | Assets/Scripts/Camera/CameraFollow.cs | 68 lineas
+005 | Assets/Scripts/Construction/BuildCatalog.cs | 55 lineas
+006 | Assets/Scripts/Construction/BuildCatalogGrid.cs | 27 lineas
+007 | Assets/Scripts/Construction/BuildDeletionLedger.cs | 71 lineas
+008 | Assets/Scripts/Construction/BuildFloorCoverage.cs | 134 lineas
+009 | Assets/Scripts/Construction/BuildFootprint.cs | 66 lineas
+010 | Assets/Scripts/Construction/BuildGeometry.cs | 33 lineas
+011 | Assets/Scripts/Construction/BuildingUnits.cs | 78 lineas
+012 | Assets/Scripts/Construction/BuildMenuView.cs | 193 lineas
+013 | Assets/Scripts/Construction/BuildMounting.cs | 112 lineas
+014 | Assets/Scripts/Construction/BuildPlacement.cs | 328 lineas
+015 | Assets/Scripts/Construction/BuildPlacementGuides.cs | 286 lineas
+016 | Assets/Scripts/Construction/BuildPlot.cs | 166 lineas
+017 | Assets/Scripts/Construction/BuildSurface.cs | 23 lineas
+018 | Assets/Scripts/Construction/ConstructionController.cs | 555 lineas
+019 | Assets/Scripts/Construction/ConstructionEconomy.cs | 148 lineas
+020 | Assets/Scripts/Construction/ConstructionEditing.cs | 172 lineas
+021 | Assets/Scripts/Construction/ConstructionPermissions.cs | 46 lineas
+022 | Assets/Scripts/Construction/ConstructionPersistence.cs | 149 lineas
+023 | Assets/Scripts/Construction/ConstructionText.cs | 52 lineas
+024 | Assets/Scripts/Construction/ConstructionWork.cs | 38 lineas
+025 | Assets/Scripts/Construction/FloorConstruction.cs | 144 lineas
+026 | Assets/Scripts/Construction/FloorEditing.cs | 67 lineas
+027 | Assets/Scripts/Construction/MeshPreview.cs | 110 lineas
+028 | Assets/Scripts/Construction/PlacedBuildObject.cs | 100 lineas
+029 | Assets/Scripts/Construction/PropertyEntrance.cs | 95 lineas
+030 | Assets/Scripts/Construction/PropertyListView.cs | 89 lineas
+031 | Assets/Scripts/Construction/RoomConstruction.cs | 388 lineas
+032 | Assets/Scripts/Construction/RoomFloorPatch.cs | 111 lineas
+033 | Assets/Scripts/Construction/RoomGeometry.cs | 384 lineas
+034 | Assets/Scripts/Construction/RoomUseAnalysis.cs | 76 lineas
+035 | Assets/Scripts/Construction/ShopEmployee.cs | 49 lineas
+036 | Assets/Scripts/Construction/StairAdaptation.cs | 130 lineas
+037 | Assets/Scripts/Construction/StairChangePreview.cs | 49 lineas
+038 | Assets/Scripts/Construction/StairConstruction.cs | 444 lineas
+039 | Assets/Scripts/Construction/StructuralDemolition.cs | 43 lineas
+040 | Assets/Scripts/Construction/WallBuildStroke.cs | 58 lineas
+041 | Assets/Scripts/Construction/WallChangePreview.cs | 38 lineas
+042 | Assets/Scripts/Construction/WallGeometry.cs | 111 lineas
+043 | Assets/Scripts/Construction/WallReconfiguration.cs | 473 lineas
+044 | Assets/Scripts/Construction/WallTopology.cs | 184 lineas
+045 | Assets/Scripts/Core/Bootstrapper.cs | 99 lineas
+046 | Assets/Scripts/Core/DisplaySettings.cs | 89 lineas
+047 | Assets/Scripts/Core/GameInput.cs | 265 lineas
+048 | Assets/Scripts/Core/GameStateMachine.cs | 161 lineas
+049 | Assets/Scripts/Core/LoadingShaderPreparation.cs | 44 lineas
+050 | Assets/Scripts/Core/SceneContext.cs | 16 lineas
+051 | Assets/Scripts/Core/SceneLoader.cs | 188 lineas
+052 | Assets/Scripts/Core/StandalonePreviewScene.cs | 14 lineas
+053 | Assets/Scripts/Core/VideoSettings.cs | 182 lineas
+054 | Assets/Scripts/Environment/DayNightCycle.cs | 286 lineas
+055 | Assets/Scripts/Environment/Reflections/BlendedReflectionCapture.cs | 216 lineas
+056 | Assets/Scripts/Environment/Reflections/ReflectionQualityController.cs | 149 lineas
+057 | Assets/Scripts/Environment/Reflections/ReflectionZone.cs | 54 lineas
+058 | Assets/Scripts/Interaction/BankATM.cs | 79 lineas
+059 | Assets/Scripts/Interaction/DoorController.cs | 124 lineas
+060 | Assets/Scripts/Interaction/InteractableObject.cs | 387 lineas
+061 | Assets/Scripts/Inventory/ClothingItemDefinition.cs | 12 lineas
+062 | Assets/Scripts/Inventory/ConsumableItemDefinition.cs | 12 lineas
+063 | Assets/Scripts/Inventory/InventoryGrid.cs | 153 lineas
+064 | Assets/Scripts/Inventory/InventoryItemCatalog.cs | 29 lineas
+065 | Assets/Scripts/Inventory/InventoryItemDefinition.cs | 56 lineas
+066 | Assets/Scripts/Inventory/InventoryItemViewUI.cs | 69 lineas
+067 | Assets/Scripts/Inventory/InventoryMenuUI.cs | 392 lineas
+068 | Assets/Scripts/Inventory/PlayerInventory.cs | 184 lineas
+069 | Assets/Scripts/Localization/DateFormatUtil.cs | 43 lineas
+070 | Assets/Scripts/Localization/GameLanguage.cs | 28 lineas
+071 | Assets/Scripts/Localization/LocalizedText.cs | 55 lineas
+072 | Assets/Scripts/Networking/CoopInventoryCommands.cs | 49 lineas
+073 | Assets/Scripts/Networking/CoopMenuUI.cs | 94 lineas
+074 | Assets/Scripts/Networking/CoopPauseCode.cs | 30 lineas
+075 | Assets/Scripts/Networking/CoopPrinterCommands.cs | 28 lineas
+076 | Assets/Scripts/Networking/CoopSnapshotAssembler.cs | 39 lineas
+077 | Assets/Scripts/Networking/CoopStateSync.cs | 131 lineas
+078 | Assets/Scripts/Networking/CoopWorldCommands.cs | 97 lineas
+079 | Assets/Scripts/Networking/SteamCoopSession.cs | 447 lineas
+080 | Assets/Scripts/Player/EnemyTarget.cs | 13 lineas
+081 | Assets/Scripts/Player/InteractorRaycast.cs | 290 lineas
+082 | Assets/Scripts/Player/LocalPlayerMarker.cs | 9 lineas
+083 | Assets/Scripts/Player/PlayerAimHands.cs | 47 lineas
+084 | Assets/Scripts/Player/PlayerContext.cs | 49 lineas
+085 | Assets/Scripts/Player/PlayerFootGrounding.cs | 162 lineas
+086 | Assets/Scripts/Player/PlayerHeadLook.cs | 69 lineas
+087 | Assets/Scripts/Player/PlayerLocomotionAnimation.cs | 217 lineas
+088 | Assets/Scripts/Player/ThirdPersonController.cs | 330 lineas
+089 | Assets/Scripts/Printing/Definitions/PrintablePartDefinition.cs | 43 lineas
+090 | Assets/Scripts/Printing/Definitions/PrintableProductDefinition.cs | 43 lineas
+091 | Assets/Scripts/Printing/PrintedPartPickup.cs | 90 lineas
+092 | Assets/Scripts/Printing/Printer3DAnimation.cs | 132 lineas
+093 | Assets/Scripts/Printing/Printer3DController.cs | 625 lineas
+094 | Assets/Scripts/Printing/Printer3DProfile.cs | 18 lineas
+095 | Assets/Scripts/Scenes/PlayerSpawner.cs | 135 lineas
+096 | Assets/Scripts/Services/CoopOrganization.cs | 50 lineas
+097 | Assets/Scripts/Services/EconomyService.cs | 79 lineas
+098 | Assets/Scripts/Services/PlayerSaveData.cs | 42 lineas
+099 | Assets/Scripts/Services/PropertyMarker.cs | 234 lineas
+100 | Assets/Scripts/Services/PropertyMarket.cs | 158 lineas
+101 | Assets/Scripts/Services/PropertyService.cs | 83 lineas
+102 | Assets/Scripts/Services/SaveService.cs | 1132 lineas
+103 | Assets/Scripts/Services/WorldSaveService.cs | 83 lineas
+104 | Assets/Scripts/States/WorldModeController.cs | 17 lineas
+105 | Assets/Scripts/UI/ButtonTemplate.cs | 39 lineas
+106 | Assets/Scripts/UI/ButtonTextStateColors.cs | 75 lineas
+107 | Assets/Scripts/UI/GameplayHUD.cs | 45 lineas
+108 | Assets/Scripts/UI/Main_Menu/ControlRebindButtonUI.cs | 150 lineas
+109 | Assets/Scripts/UI/Main_Menu/ControlsMenuUI.cs | 401 lineas
+110 | Assets/Scripts/UI/Main_Menu/LanguageSettingsUI.cs | 23 lineas
+111 | Assets/Scripts/UI/Main_Menu/LoadingScreenUI.cs | 197 lineas
+112 | Assets/Scripts/UI/Main_Menu/MainMenuUI.cs | 240 lineas
+113 | Assets/Scripts/UI/Main_Menu/MenuTransitionController.cs | 872 lineas
+114 | Assets/Scripts/UI/Main_Menu/NewGameDialogUI.cs | 171 lineas
+115 | Assets/Scripts/UI/Main_Menu/SaveSlotNameEditor.cs | 176 lineas
+116 | Assets/Scripts/UI/Main_Menu/SaveSlotRowUI.cs | 108 lineas
+117 | Assets/Scripts/UI/Main_Menu/SlotsPanelUI.cs | 461 lineas
+118 | Assets/Scripts/UI/Main_Menu/VideoMenuUI.cs | 240 lineas
+119 | Assets/Scripts/UI/MoneyHUD.cs | 52 lineas
+120 | Assets/Scripts/UI/OptionsPanelNavigation.cs | 41 lineas
+121 | Assets/Scripts/UI/PauseMenuUI.cs | 520 lineas
+122 | Assets/Scripts/UI/PlayerReticle.cs | 53 lineas
+123 | Assets/Scripts/UI/PlayerStatusHUD.cs | 77 lineas
+124 | Assets/Scripts/UI/SettingsRowLayout.cs | 45 lineas
+125 | Assets/Scripts/UI/Tablet/TabletLayout.cs | 213 lineas
+126 | Assets/Scripts/UI/Tablet/TabletView.cs | 236 lineas
+127 | Assets/Scripts/UI/UIButtonAudio.cs | 92 lineas
+128 | Assets/Scripts/UI/UIButtonSoundSettings.cs | 23 lineas
+129 | Assets/Scripts/UI/UIHoverFX.cs | 76 lineas
+130 | Assets/Scripts/UI/WorldPromptUI.cs | 116 lineas
+
+HERRAMIENTAS DE EDITOR (46)
+131 | Assets/Scripts/Audio/Tools/AmbientMusicSetup.cs | 139 lineas
+132 | Assets/Scripts/Construction/Tools/ConstructionSceneCapture.cs | 93 lineas
+133 | Assets/Scripts/Construction/Tools/ConstructionValueSetup.cs | 224 lineas
+134 | Assets/Scripts/Construction/Tools/DevelopmentPropertyTools.cs | 71 lineas
+135 | Assets/Scripts/Construction/Tools/Furniture/FurnitureBasicSetup.cs | 97 lineas
+136 | Assets/Scripts/Construction/Tools/Furniture/FurnitureColliderRefinement.cs | 195 lineas
+137 | Assets/Scripts/Construction/Tools/Migrations/ConstructionRevisionMigration.cs | 305 lineas
+138 | Assets/Scripts/Construction/Tools/Migrations/FixedFbxMigration.cs | 349 lineas
+139 | Assets/Scripts/Construction/Tools/Migrations/SolarOrganizationRevision.cs | 212 lineas
+140 | Assets/Scripts/Construction/Tools/Migrations/StairsRampSetup.cs | 95 lineas
+141 | Assets/Scripts/Construction/Tools/Migrations/WallJoinRevision.cs | 87 lineas
+142 | Assets/Scripts/Construction/Tools/Migrations/WallVariantsSetup.cs | 136 lineas
+143 | Assets/Scripts/Construction/Tools/Migrations/WindowRoomAimRepair.cs | 148 lineas
+144 | Assets/Scripts/Construction/Tools/Setup/BathroomFurnitureSetup.cs | 49 lineas
+145 | Assets/Scripts/Construction/Tools/Setup/BuildingAccessSetup.cs | 153 lineas
+146 | Assets/Scripts/Construction/Tools/Setup/ClearSolarConstruction.cs | 58 lineas
+147 | Assets/Scripts/Construction/Tools/Setup/ConstructionEconomyGridRevision.cs | 102 lineas
+148 | Assets/Scripts/Construction/Tools/Setup/ConstructionEditingSetup.cs | 92 lineas
+149 | Assets/Scripts/Construction/Tools/Setup/ConstructionMountSetup.cs | 70 lineas
+150 | Assets/Scripts/Construction/Tools/Setup/ConstructionPropertySetup.cs | 78 lineas
+151 | Assets/Scripts/Construction/Tools/Setup/ConstructionSetup.cs | 140 lineas
+152 | Assets/Scripts/Construction/Tools/Setup/ConstructionUIRevision.cs | 181 lineas
+153 | Assets/Scripts/Construction/Tools/Setup/PropertyEntranceSetup.cs | 75 lineas
+154 | Assets/Scripts/Construction/Tools/Setup/ShopEmployeeSetup.cs | 50 lineas
+155 | Assets/Scripts/Construction/Tools/Setup/SolarBlockAuthoring.cs | 393 lineas
+156 | Assets/Scripts/Construction/Tools/Setup/WallReconfigurationSetup.cs | 38 lineas
+157 | Assets/Scripts/Environment/Tools/Lighting/ColoredLightSetup.cs | 168 lineas
+158 | Assets/Scripts/Environment/Tools/Lighting/InteriorLightingCorrection.cs | 88 lineas
+159 | Assets/Scripts/Environment/Tools/SimpleSeaSceneCreator.cs | 389 lineas
+160 | Assets/Scripts/Inventory/Tools/InventoryItemDefinitionEditor.cs | 50 lineas
+161 | Assets/Scripts/Player/Tools/Animation/AimPoseRefinement.cs | 120 lineas
+162 | Assets/Scripts/Player/Tools/Animation/JumpMotionProcessing.cs | 78 lineas
+163 | Assets/Scripts/Player/Tools/Animation/MixamoFixOnce.cs | 29 lineas
+164 | Assets/Scripts/Player/Tools/Animation/PlayerAnimationExpansion.cs | 406 lineas
+165 | Assets/Scripts/Player/Tools/Animation/PlayerLocomotionSetup.cs | 352 lineas
+166 | Assets/Scripts/Player/Tools/PlayerFootIKSetup.cs | 139 lineas
+167 | Assets/Scripts/Services/Tools/ATMModelSetup.cs | 180 lineas
+168 | Assets/Scripts/Services/Tools/BankingHUDSetup.cs | 101 lineas
+169 | Assets/Scripts/Services/Tools/PropertyBrowsingSetup.cs | 42 lineas
+170 | Assets/Scripts/UI/Tablet/Tools/TabletSetup.cs | 65 lineas
+171 | Assets/Scripts/UI/Tools/ButtonPrefabMigration.cs | 276 lineas
+172 | Assets/Scripts/UI/Tools/ButtonSampleTextSetup.cs | 69 lineas
+173 | Assets/Scripts/UI/Tools/MovementHUDRefinement.cs | 42 lineas
+174 | Assets/Scripts/UI/Tools/OptionsMenuRepair.cs | 112 lineas
+175 | Assets/Scripts/UI/Tools/UIButtonAudioSetup.cs | 123 lineas
+176 | Assets/Scripts/World/Tools/SidewalkMeshColliderMigration.cs | 87 lineas
+
+PRUEBAS Y DIAGNOSTICO DE EDITOR (75)
+177 | Assets/Scripts/Audio/Tools/AmbientMusicPlayValidation.cs | 73 lineas
+178 | Assets/Scripts/Construction/Tools/Migrations/WallRevisionInspection.cs | 29 lineas
+179 | Assets/Scripts/Construction/Tools/Validation/BuildingSalePlayValidation.cs | 87 lineas
+180 | Assets/Scripts/Construction/Tools/Validation/BuildingSaleValidation.cs | 64 lineas
+181 | Assets/Scripts/Construction/Tools/Validation/BuildingStartupValidation.cs | 221 lineas
+182 | Assets/Scripts/Construction/Tools/Validation/BuildInputAndHeightValidation.cs | 81 lineas
+183 | Assets/Scripts/Construction/Tools/Validation/ConstructionAssetInspection.cs | 46 lineas
+184 | Assets/Scripts/Construction/Tools/Validation/ConstructionDeletionPlayValidation.cs | 78 lineas
+185 | Assets/Scripts/Construction/Tools/Validation/ConstructionDetailValidation.cs | 181 lineas
+186 | Assets/Scripts/Construction/Tools/Validation/ConstructionEditingUpgradeValidation.cs | 98 lineas
+187 | Assets/Scripts/Construction/Tools/Validation/ConstructionGuidesValidation.cs | 132 lineas
+188 | Assets/Scripts/Construction/Tools/Validation/ConstructionMountValidation.cs | 92 lineas
+189 | Assets/Scripts/Construction/Tools/Validation/ConstructionPreviewValidation.cs | 35 lineas
+190 | Assets/Scripts/Construction/Tools/Validation/ConstructionPropertyValidation.cs | 81 lineas
+191 | Assets/Scripts/Construction/Tools/Validation/ConstructionReloadValidation.cs | 56 lineas
+192 | Assets/Scripts/Construction/Tools/Validation/ConstructionSaleRulesValidation.cs | 86 lineas
+193 | Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs | 182 lineas
+194 | Assets/Scripts/Construction/Tools/Validation/ConstructionValidation.cs | 95 lineas
+195 | Assets/Scripts/Construction/Tools/Validation/ConstructionValueValidation.cs | 109 lineas
+196 | Assets/Scripts/Construction/Tools/Validation/CornerSectionsValidation.cs | 126 lineas
+197 | Assets/Scripts/Construction/Tools/Validation/FloorDragLandingValidation.cs | 135 lineas
+198 | Assets/Scripts/Construction/Tools/Validation/FloorFoundationValidation.cs | 88 lineas
+199 | Assets/Scripts/Construction/Tools/Validation/IncrementalConstructionValidation.cs | 160 lineas
+200 | Assets/Scripts/Construction/Tools/Validation/JunctionLandingValidation.cs | 121 lineas
+201 | Assets/Scripts/Construction/Tools/Validation/LargeRoofValidation.cs | 131 lineas
+202 | Assets/Scripts/Construction/Tools/Validation/PerimeterPlacementValidation.cs | 132 lineas
+203 | Assets/Scripts/Construction/Tools/Validation/PlacementFeedbackValidation.cs | 83 lineas
+204 | Assets/Scripts/Construction/Tools/Validation/PropertyMarketValidation.cs | 103 lineas
+205 | Assets/Scripts/Construction/Tools/Validation/RooftopRulesValidation.cs | 38 lineas
+206 | Assets/Scripts/Construction/Tools/Validation/RoomConstructionValidation.cs | 200 lineas
+207 | Assets/Scripts/Construction/Tools/Validation/RoomHUDReflectionValidation.cs | 37 lineas
+208 | Assets/Scripts/Construction/Tools/Validation/RoomUseValidation.cs | 93 lineas
+209 | Assets/Scripts/Construction/Tools/Validation/StairAdaptationValidation.cs | 90 lineas
+210 | Assets/Scripts/Construction/Tools/Validation/StairAlignmentValidation.cs | 87 lineas
+211 | Assets/Scripts/Construction/Tools/Validation/StairHallValidation.cs | 138 lineas
+212 | Assets/Scripts/Construction/Tools/Validation/StairJunctionValidation.cs | 131 lineas
+213 | Assets/Scripts/Construction/Tools/Validation/StairOccupancyValidation.cs | 76 lineas
+214 | Assets/Scripts/Construction/Tools/Validation/StairOpenAirValidation.cs | 77 lineas
+215 | Assets/Scripts/Construction/Tools/Validation/StairPlacementClearanceValidation.cs | 62 lineas
+216 | Assets/Scripts/Construction/Tools/Validation/StairRoofSupportValidation.cs | 77 lineas
+217 | Assets/Scripts/Construction/Tools/Validation/StairStoreyValidation.cs | 74 lineas
+218 | Assets/Scripts/Construction/Tools/Validation/WallAutoJoinValidation.cs | 101 lineas
+219 | Assets/Scripts/Construction/Tools/Validation/WallFamilyValidation.cs | 85 lineas
+220 | Assets/Scripts/Construction/Tools/Validation/WallGridStrokeValidation.cs | 108 lineas
+221 | Assets/Scripts/Construction/Tools/Validation/WallReconfigurationValidation.cs | 213 lineas
+222 | Assets/Scripts/Construction/Tools/Validation/WallVariantsValidation.cs | 85 lineas
+223 | Assets/Scripts/Core/Tools/Validation/ProjectReviewValidation.cs | 298 lineas
+224 | Assets/Scripts/Core/Tools/Validation/ScriptOrganizationValidation.cs | 118 lineas
+225 | Assets/Scripts/Environment/Tools/Validation/ClosedRoomShadowValidation.cs | 166 lineas
+226 | Assets/Scripts/Environment/Tools/Validation/FloorNormalsReview.cs | 56 lineas
+227 | Assets/Scripts/Environment/Tools/Validation/FloorShadowReview.cs | 181 lineas
+228 | Assets/Scripts/Environment/Tools/Validation/InteriorLightContactReview.cs | 101 lineas
+229 | Assets/Scripts/Environment/Tools/Validation/LargeRoomShadowDistanceValidation.cs | 133 lineas
+230 | Assets/Scripts/Environment/Tools/Validation/LightLeakDiagnostics.cs | 390 lineas
+231 | Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs | 119 lineas
+232 | Assets/Scripts/Environment/Tools/Validation/StealthLightingValidation.cs | 146 lineas
+233 | Assets/Scripts/Environment/Tools/Validation/WallBaseShadowValidation.cs | 65 lineas
+234 | Assets/Scripts/Networking/Tools/CoopInventoryValidation.cs | 103 lineas
+235 | Assets/Scripts/Networking/Tools/CoopMenuPlayValidation.cs | 75 lineas
+236 | Assets/Scripts/Networking/Tools/CoopValidation.cs | 153 lineas
+237 | Assets/Scripts/Player/Tools/Validation/MovementControlsRevisionValidation.cs | 63 lineas
+238 | Assets/Scripts/Player/Tools/Validation/MovementSteeringValidation.cs | 65 lineas
+239 | Assets/Scripts/Player/Tools/Validation/PlayerFootIKPlayValidation.cs | 180 lineas
+240 | Assets/Scripts/Player/Tools/Validation/PlayerFootIKValidation.cs | 65 lineas
+241 | Assets/Scripts/Player/Tools/Validation/StationaryJumpValidation.cs | 36 lineas
+242 | Assets/Scripts/Player/Tools/Validation/WalkingDiagnostics.cs | 57 lineas
+243 | Assets/Scripts/Services/Tools/BankingHUDPlayValidation.cs | 124 lineas
+244 | Assets/Scripts/Services/Tools/BankingHUDValidation.cs | 82 lineas
+245 | Assets/Scripts/UI/Tablet/Tools/TabletPlayValidation.cs | 134 lineas
+246 | Assets/Scripts/UI/Tablet/Tools/TabletValidation.cs | 96 lineas
+247 | Assets/Scripts/UI/Tools/Validation/MenuCursorPlayValidation.cs | 96 lineas
+248 | Assets/Scripts/UI/Tools/Validation/OptionsNavigationPlayValidation.cs | 189 lineas
+249 | Assets/Scripts/UI/Tools/Validation/SlotPencilValidation.cs | 178 lineas
+250 | Assets/Scripts/UI/Tools/Validation/SlotsAndAnimationValidation.cs | 54 lineas
+251 | Assets/Scripts/UI/Tools/Validation/UIButtonAudioPlayValidation.cs | 94 lineas
+
+EXTERNO (37)
+252 | Assets/Assets_externos_free/IgniteCoders/Simple Water Shader/Info/Scripts/Editor/ReadmeEditor.cs | 159 lineas | solo editor
+253 | Assets/Assets_externos_free/IgniteCoders/Simple Water Shader/Info/Scripts/Readme.cs | 15 lineas | no excluido por archivo completo
+254 | Assets/Assets_externos_free/IgniteCoders/Simple Water Shader/Resources/WaterReflection.cs | 95 lineas | no excluido por archivo completo
+255 | Assets/TextMesh Pro/Examples & Extras/Scripts/Benchmark01_UGUI.cs | 136 lineas | no excluido por archivo completo
+256 | Assets/TextMesh Pro/Examples & Extras/Scripts/Benchmark01.cs | 129 lineas | no excluido por archivo completo
+257 | Assets/TextMesh Pro/Examples & Extras/Scripts/Benchmark02.cs | 98 lineas | no excluido por archivo completo
+258 | Assets/TextMesh Pro/Examples & Extras/Scripts/Benchmark03.cs | 93 lineas | no excluido por archivo completo
+259 | Assets/TextMesh Pro/Examples & Extras/Scripts/Benchmark04.cs | 86 lineas | no excluido por archivo completo
+260 | Assets/TextMesh Pro/Examples & Extras/Scripts/CameraController.cs | 292 lineas | no excluido por archivo completo
+261 | Assets/TextMesh Pro/Examples & Extras/Scripts/ChatController.cs | 52 lineas | no excluido por archivo completo
+262 | Assets/TextMesh Pro/Examples & Extras/Scripts/DropdownSample.cs | 20 lineas | no excluido por archivo completo
+263 | Assets/TextMesh Pro/Examples & Extras/Scripts/EnvMapAnimator.cs | 36 lineas | no excluido por archivo completo
+264 | Assets/TextMesh Pro/Examples & Extras/Scripts/ObjectSpin.cs | 67 lineas | no excluido por archivo completo
+265 | Assets/TextMesh Pro/Examples & Extras/Scripts/ShaderPropAnimator.cs | 52 lineas | no excluido por archivo completo
+266 | Assets/TextMesh Pro/Examples & Extras/Scripts/SimpleScript.cs | 59 lineas | no excluido por archivo completo
+267 | Assets/TextMesh Pro/Examples & Extras/Scripts/SkewTextExample.cs | 159 lineas | no excluido por archivo completo
+268 | Assets/TextMesh Pro/Examples & Extras/Scripts/TeleType.cs | 83 lineas | no excluido por archivo completo
+269 | Assets/TextMesh Pro/Examples & Extras/Scripts/TextConsoleSimulator.cs | 121 lineas | no excluido por archivo completo
+270 | Assets/TextMesh Pro/Examples & Extras/Scripts/TextMeshProFloatingText.cs | 224 lineas | no excluido por archivo completo
+271 | Assets/TextMesh Pro/Examples & Extras/Scripts/TextMeshSpawner.cs | 80 lineas | no excluido por archivo completo
+272 | Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_DigitValidator.cs | 28 lineas | no excluido por archivo completo
+273 | Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_ExampleScript_01.cs | 65 lineas | no excluido por archivo completo
+274 | Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_FrameRateCounter.cs | 135 lineas | no excluido por archivo completo
+275 | Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_PhoneNumberValidator.cs | 106 lineas | no excluido por archivo completo
+276 | Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_TextEventCheck.cs | 74 lineas | no excluido por archivo completo
+277 | Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_TextEventHandler.cs | 264 lineas | no excluido por archivo completo
+278 | Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_TextInfoDebugTool.cs | 653 lineas | no excluido por archivo completo
+279 | Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_TextSelector_A.cs | 158 lineas | no excluido por archivo completo
+280 | Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_TextSelector_B.cs | 548 lineas | no excluido por archivo completo
+281 | Assets/TextMesh Pro/Examples & Extras/Scripts/TMP_UiFrameRateCounter.cs | 125 lineas | no excluido por archivo completo
+282 | Assets/TextMesh Pro/Examples & Extras/Scripts/TMPro_InstructionOverlay.cs | 85 lineas | no excluido por archivo completo
+283 | Assets/TextMesh Pro/Examples & Extras/Scripts/VertexColorCycler.cs | 85 lineas | no excluido por archivo completo
+284 | Assets/TextMesh Pro/Examples & Extras/Scripts/VertexJitter.cs | 175 lineas | no excluido por archivo completo
+285 | Assets/TextMesh Pro/Examples & Extras/Scripts/VertexShakeA.cs | 161 lineas | no excluido por archivo completo
+286 | Assets/TextMesh Pro/Examples & Extras/Scripts/VertexShakeB.cs | 185 lineas | no excluido por archivo completo
+287 | Assets/TextMesh Pro/Examples & Extras/Scripts/VertexZoom.cs | 192 lineas | no excluido por archivo completo
+288 | Assets/TextMesh Pro/Examples & Extras/Scripts/WarpTextExample.cs | 145 lineas | no excluido por archivo completo
+

@@ -1,0 +1,42 @@
+Reflejos interiores: comprobacion complementaria (14/12/2026)
+
+Hallazgo
+- La zona exterior Reflections_Exterior_Test cubre el edificio completo
+  (centro 510,116,509; volumen 140,40,150).
+- Las sondas de habitaciones estaban desactivadas hasta completar su primera
+  captura. Durante esa espera se podia seleccionar una sonda exterior.
+- Cambiar el volumen de una habitacion conservaba temporalmente su imagen
+  anterior aunque ya no correspondiese a la nueva geometria.
+
+Cambios
+- ConfigureRoom identifica las zonas procedentes de habitaciones cerradas.
+- Esas zonas publican un cubemap local negro inicializado en todas sus caras
+  y mipmaps mientras esperan una captura completa; no aportan luz especular
+  exterior durante esa espera. No cambia la luz directa ni el ambiente difuso.
+- Cambiar volumen/origen de captura invalida la imagen anterior, cancela su
+  mezcla y mantiene el descarte de capturas en vuelo de la geometria anterior.
+- Una habitacion sin cambios conserva su captura: no se limpia cada fotograma.
+- Se notifica el cambio de textura al publicar la primera captura completa.
+- Se reutilizan las texturas existentes, sin aumentar la resolucion, el numero
+  de sondas ni la frecuencia de capturas. No se altera el fallback de las zonas
+  exteriores configuradas manualmente.
+
+Validacion aceptada
+- RoomReflectionFallbackValidation3.log: ROOM_REFLECTION_FALLBACK_OK.
+- Seleccion nativa de sonda exterior sin proteccion y prioridad de la sonda
+  local con proteccion. Textura negra comprobada en seis caras y ocho mipmaps.
+- Volumen sin cambios, volumen cambiado, invalidacion durante mezcla/captura
+  y comportamiento sin cambios de zonas exteriores.
+- Compilacion de scripts StandaloneWindows64 correcta.
+- git diff --check sin errores. Opciones graficas del proyecto restauradas.
+- slot_1.json conserva SHA256
+  B22336B6DC0604C7AEBAA5037129C68893491ABCDD2188548C2C5F5453AAF2A5.
+
+Limites
+- Las capturas dinamicas en Edit mode agotaron el tiempo de espera. Las
+  imagenes de la prueba sintetica tampoco reprodujeron el reflejo exterior
+  controlado y NO son evidencia visual de que el problema completo este resuelto.
+- La validacion aceptada comprueba estado, textura GPU y seleccion de sondas;
+  no el recorrido del jugador, el ciclo completo de capturas ni el FPS.
+- Sigue pendiente confirmar en juego la tonalidad verde especifica. No se han
+  modificado partidas, distribucion del edificio ni escenas en esta ampliacion.

@@ -105,6 +105,7 @@ public static class ColoredLightSetup
                         light.shadowBias = .03f;
                         light.shadowNormalBias = .1f;
                         light.lightmapBakeType = LightmapBakeType.Realtime;
+                        InteriorLightingCorrection.Tune(light);
                         count++;
                     }
                 }
@@ -156,6 +157,7 @@ public static class ColoredLightSetup
                 light.useColorTemperature = false;
                 light.intensity = 12;
                 light.range = 30;
+                InteriorLightingCorrection.Tune(light);
             }
             PrefabUtility.SaveAsPrefabAsset(root, ColdPrefab);
         }

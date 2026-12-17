@@ -11,11 +11,15 @@ namespace JuegoCriminal.Construction
         {
             public PropertyEntrance entrance;
             public readonly List<RoomConstruction.Room> rooms=new();
-            public bool valid;
-            public int Id=>entrance.unitId;
+            bool geometryValid;
+            // Room rebuilding is incremental. A sold/replaced entrance can go
+            // away before the next room snapshot is published: fail closed.
+            public bool valid { get=>geometryValid && entrance && entrance.IsPlaced; set=>geometryValid=value; }
+            public int Id=>entrance?entrance.unitId:0;
             public RoomUse Missing=>RoomUseAnalysis.MissingHousingUses(rooms);
             public bool Contains(Vector3 world)
             {
+                if(!valid || !entrance.Plot)return false;
                 var p=entrance.Plot.Grid.InverseTransformPoint(world);
                 return valid&&rooms.Any(r=>p.y>=r.floor-.1f&&p.y<r.ceiling-.1f&&r.shape.Contains(new Vector2(p.x,p.z)));
             }

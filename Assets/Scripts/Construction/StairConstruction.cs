@@ -271,6 +271,7 @@ namespace JuegoCriminal.Construction
             // Stairs use only their authored prefab. Do not generate an enclosure
             // or refresh the room graph while moving the placement preview.
             var flightHoles=FloorOpenings(catalog,plot,stairs);
+            flightHoles.AddRange(PrefabFloors(catalog.Find(stairs.definitionId),plot,stairs,level));
             CutFloors(plan,level,flightHoles);
             if(!Landing(catalog,plot,stairs,out var landing,out _))
             {plan.error=T("Cannot locate the upper stair exit","No se encuentra la salida superior de la escalera");return plan;}
@@ -318,6 +319,7 @@ namespace JuegoCriminal.Construction
                 if(!Passage(plot.catalog,plot,record,out _,out float top))continue;
                 if(!openings.TryGetValue(top,out var holes))openings.Add(top,holes=new());
                 holes.AddRange(FloorOpenings(plot.catalog,plot,record));
+                holes.AddRange(PrefabFloors(plot.catalog.Find(record.definitionId),plot,record,top));
             }
             var plan=new StairBuildPlan{plot=plot};
             try { foreach(var level in openings)CutFloors(plan,level.Key,level.Value); }

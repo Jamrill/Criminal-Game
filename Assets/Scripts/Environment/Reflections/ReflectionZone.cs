@@ -28,8 +28,12 @@ namespace JuegoCriminal.Core
         public int MaxResolution => Mathf.Clamp(Mathf.ClosestPowerOfTwo(maxResolution), 128, 512);
         public float RefreshInterval => Mathf.Max(0.5f, refreshInterval);
         public float TransitionSeconds => Mathf.Max(0.2f, transitionSeconds);
+        // Only enclosed rooms need to suppress exterior reflections while their
+        // first capture is pending. Authored outdoor zones retain their fallback.
+        public bool IsRoom { get; private set; }
         public void ConfigureRoom(Bounds bounds,Vector3 capture,ReflectionZone template=null)
         {
+            IsRoom=true;
             transform.position=bounds.center;volumeSize=bounds.size;captureOffset=capture-bounds.center;
             boxProjection=true;importance=20;blendDistance=.1f;
             if(template)

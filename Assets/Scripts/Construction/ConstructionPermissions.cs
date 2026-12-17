@@ -17,7 +17,9 @@ namespace JuegoCriminal.Construction
             if(ownsBuilding&&(!building||building.units.All(u=>owner.IsOwned(u.Id))))return true;
             if(entry.prefab.GetComponent<PropertyEntrance>()||record.hasPropertyEntrance)return false;
             if(building&&building.units.Any(u=>!u.valid))return false;
-            var matrix=Matrix4x4.TRS(record.position,record.rotation,record.scale);
+            // Updated model bounds are already expressed in placement units,
+            // including the prefab's authored scale (e.g. the bed's 0.7 X).
+            var matrix=Matrix4x4.TRS(record.position,record.rotation,entry.useAuthoredOrigin?Vector3.one:record.scale);
             var bounds=entry.bounds;
             // Sample throughout the footprint and across structural boundaries.
             bool structural=entry.prefab.GetComponent<WallTopology>()||entry.prefab.GetComponent<BuildFloorCoverage>()||StairConstruction.IsStairs(entry);

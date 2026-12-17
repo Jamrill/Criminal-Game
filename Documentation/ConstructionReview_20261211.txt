@@ -1,0 +1,50 @@
+Construccion, carga e iluminacion - 11/12/2026
+
+Cambios
+- Escaleras: el corte del suelo superior incluye la huella de los desembarcos
+  incorporados al prefab, ademas del hueco continuo de paso. Se aplica al
+  construir y a la reparacion inicial de construcciones guardadas. Se conserva
+  el propio prefab y no se perfora el techo de la planta siguiente.
+- Carga: indice temporal de solares e identidades por escena. Se conserva la
+  consolidacion de duplicados, los objetos inactivos, las bajas y la sustitucion
+  de definiciones. El indice se libera con finally; no queda una cache global
+  de referencias a objetos destruidos entre cargas.
+- Puertas: una unidad con entrada destruida o inactiva deja de ser valida
+  inmediatamente, aunque su recalculo incremental aun no haya terminado.
+- HUD: cerca del plano entre dos plantas se selecciona la habitacion con el
+  suelo mas alto compatible. Antes dependia del orden de la lista de salas.
+- Entrada principal: flecha de colocacion basada en interiorPoint y su escala,
+  con indicacion bilingue. R invierte puerta y flecha conjuntamente.
+- Remates: una base sin cobertura exige variante completa. Algunas variantes
+  semi-completas de T/cruz tambien carecen de cara inferior.
+- Shader WorldWall: variantes de sombras suaves de URP 17 y de sondas de
+  reflexion local, incluida la atlas de Forward+.
+- Focos: sesgos locales pequenos, conos acotados, plafones con alcance de
+  18 metros y mapas medios; senales con mapas bajos y cono de 100 grados.
+  No se aumento la atlas global ni el presupuesto de reflejos. El generador
+  de luces reutiliza el ajuste para no reintroducir la configuracion anterior.
+
+Comprobaciones
+- ConstructionSceneFinalValidation2.log: CONSTRUCTION_SCENE_FINAL_OK y codigo 0.
+- Pruebas de escaleras en cuatro orientaciones, desembarcos sin losetas
+  superpuestas, siguiente planta intacta, reparacion idempotente y arrastre
+  manual sin reconstruir el hueco.
+- Restauracion con objetos inactivos/duplicados, identidad repetida, baja y
+  nueva restauracion; puerta destruida; seleccion de habitacion entre plantas.
+- Remate inferior expuesto frente a base cubierta; pruebas incrementales de
+  salas y paredes; ultima pared de arrastre; techos grandes; azotea.
+- Compilacion de scripts StandaloneWindows64 correcta.
+- ConstructionLightingFinalRender.log: CONSTRUCTION_LIGHTING_RENDER_OK, codigo
+  0, sin errores de shader ni aviso de reduccion de atlas en las vistas probadas.
+- Capturas: ConstructionLightingRegression (antes/ajuste inicial) y
+  ConstructionLightingFinal (configuracion final).
+
+Limites y proteccion de datos
+- Capturas con luces locales aisladas, sin sol ni reflejos ambientales; no son
+  una validacion completa del ciclo dia/noche, movimiento o reflejos animados.
+  La tonalidad verde especifica de las capturas del usuario requiere confirmar
+  tambien el comportamiento jugable de las sondas; no se ha medido el FPS real.
+- Se leyo slot_1.json para restaurarlo solo en memoria. No se guardo ni modifico
+  ninguna partida. Su ultima escritura sigue siendo 11/12/2026 11:10:48.
+- La escena solo recibio ajustes de luces; la distribucion no fue modificada.
+- Copia previa de escena/prefabs: InteriorLightingBackup/20261211_134128.

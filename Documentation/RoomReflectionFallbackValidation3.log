@@ -1,0 +1,1850 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.3/staging' branch; Version is '6000.3.8f1 (1c7db571dde0) revision 1867189'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26200) Professional' Language: 'es' Physical Memory: 15750 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-adm_mgarciajavier" at "2026-12-14T08:16:28.2051965Z"
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-14T08:16:28Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.3.8f1\Editor\Unity.exe
+-batchmode
+-force-d3d11
+-projectPath
+C:/Users/adm_mgarciajavier/Documents/Unity projects/Criminal-Game
+-executeMethod
+RoomReflectionTransitionValidation.Run
+-quit
+-logFile
+C:/Users/adm_mgarciajavier/Documents/Unity projects/Criminal-Game/Documentation/RoomReflectionFallbackValidation3.log
+Successfully changed project path to: C:/Users/adm_mgarciajavier/Documents/Unity projects/Criminal-Game
+C:/Users/adm_mgarciajavier/Documents/Unity projects/Criminal-Game
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+Player connection [2544]  Target information:
+
+Player connection [2544]  * "[IP] 10.232.22.11 [Port] 55504 [Flags] 2 [Guid] 2811287923 [EditorId] 2811287923 [Version] 1048832 [Id] WindowsEditor(7,SEP02003ECP4) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [2544]  * "[IP] 169.254.83.107 [Port] 55504 [Flags] 2 [Guid] 2811287923 [EditorId] 2811287923 [Version] 1048832 [Id] WindowsEditor(7,SEP02003ECP4) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [2544] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [2544] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-15928" after 0.4 seconds.
+[Licensing::Module] Licensing is not yet initialized.
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.17.4+4293ba1
+  Session Id:              074257c047ca413d93494342bd7781d1
+  Correlation Id:          e2b570ace844e376c5bd04664eacdf0f
+  External correlation Id: 1163786122677350855
+  Machine Id:              /vGJGymoPSYuLyiSLmM/5/OP03Q=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-adm_mgarciajavier" (connect: 0.00s, validation: 0.00s, handshake: 1.74s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-adm_mgarciajavier-notifications" at "2026-12-14T08:16:29.9492997Z"
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 6872099004708-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 1.77s
+[Licensing::Module] Licensing is initialized (took 0.95s).
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 3.18 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.3.8f1 (1c7db571dde0)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.3.8f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/adm_mgarciajavier/Documents/Unity projects/Criminal-Game/Assets
+Forcing GfxDevice: Direct3D 11
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: AMD Radeon(TM) Graphics (ID=0x1638)
+    Vendor:   ATI
+    VRAM:     7875 MB
+    Driver:   31.0.21921.1000
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.3.8f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.3.8f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.3.8f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56928
+Using cacheserver namespaces - metadata:defaultmetadata, artifacts:defaultartifacts
+Using cacheserver namespaces - metadata:defaultmetadata, artifacts:defaultartifacts
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.8f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.002714 seconds.
+- Loaded All Assemblies, in  0.433 seconds
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.432 seconds
+Domain Reload Profiling: 861ms
+	BeginReloadAssembly (160ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (2ms)
+	RebuildCommonClasses (39ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (52ms)
+	LoadAllAssembliesAndSetupDomain (165ms)
+		LoadAssemblies (153ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (161ms)
+			TypeCache.Refresh (159ms)
+				TypeCache.ScanAssembly (145ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (1ms)
+	FinalizeReload (433ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (394ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (47ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (89ms)
+			ProcessInitializeOnLoadAttributes (172ms)
+			ProcessInitializeOnLoadMethodAttributes (81ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+Package Manager log level set to [2]
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 61 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.ai.navigation@2.0.10 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.ai.navigation@c33a115e9883)
+    com.unity.collab-proxy@2.11.3 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.collab-proxy@e566cd3e7623)
+    com.unity.formats.fbx@5.1.5 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.formats.fbx@86d1698ebb13)
+    com.unity.ide.rider@3.0.39 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.ide.rider@4504839d03f7)
+    com.unity.ide.visualstudio@2.0.26 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.ide.visualstudio@a99d56dec63f)
+    com.unity.inputsystem@1.18.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.inputsystem@57d0e36f6123)
+    com.unity.postprocessing@3.5.1 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.postprocessing@4a41da475b74)
+    com.unity.timeline@1.8.10 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.timeline@7f8b2fb101b6)
+    com.unity.visualscripting@1.9.9 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.visualscripting@191c0d7e3b69)
+    com.unity.searcher@4.9.4 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.searcher@d45a78918735)
+    com.autodesk.fbx@5.1.3 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.autodesk.fbx@90432ec06ab5)
+    com.unity.burst@1.8.27 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.burst@973857688024)
+    com.unity.mathematics@1.3.3 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.mathematics@19a9377c4ffa)
+    com.unity.collections@2.6.2 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.collections@aea9d3bd5e19)
+    com.unity.nuget.mono-cecil@1.11.6 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff)
+    com.unity.test-framework.performance@3.2.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.test-framework.performance@0840f58e4562)
+  Built-in packages:
+    com.unity.multiplayer.center@1.0.1 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.multiplayer.center@f01f4ba8d00a)
+    com.unity.render-pipelines.universal@17.3.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.render-pipelines.universal@a6e30d1f59f5)
+    com.unity.shadergraph@17.3.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.shadergraph@d44b48771ebb)
+    com.unity.test-framework@1.6.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.test-framework@0b7a23ab2e1d)
+    com.unity.ugui@2.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.ugui@bb329a87fcdc)
+    com.unity.modules.accessibility@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.particlesystem@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.screencapture@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.terrain@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tilemap@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.ui@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.vr@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.vr)
+    com.unity.modules.wind@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.ext.nunit@2.0.5 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.ext.nunit@d8c07649098d)
+    com.unity.render-pipelines.core@17.3.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.render-pipelines.core@d6dfd1e235d5)
+    com.unity.render-pipelines.universal-config@17.0.3 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.render-pipelines.universal-config@8dc1aab4af1d)
+  Embedded packages:
+    com.rlabrecque.steamworks.net@file:C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Packages\com.rlabrecque.steamworks.net (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Packages\com.rlabrecque.steamworks.net)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.05 seconds
+[ScriptCompilation] Requested script compilation because: Assetdatabase observed changes in script compilation related files
+Starting: C:\Program Files\Unity\Hub\Editor\6000.3.8f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/adm_mgarciajavier/Documents/Unity projects/Criminal-Game
+DisplayProgressbar: Compiling Scripts
+ExitCode: 0 Duration: 2s334ms
+[742/952    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[944/952    1s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
+Assets\Scripts\Player\PlayerLocomotionAnimation.cs(19,56): warning CS0414: The field 'PlayerLocomotionAnimation.diagonalBodyAngle' is assigned but its value is never used
+[945/952    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+[946/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll, with 138 defines and 341 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[947/952    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+[948/952    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+[949/952    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll, with 140 defines and 322 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[950/952    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[951/952    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+*** Tundra build success (2.24 seconds), 9 items updated, 952 evaluated
+Assets\Scripts\Player\PlayerLocomotionAnimation.cs(19,56): warning CS0414: The field 'PlayerLocomotionAnimation.diagonalBodyAngle' is assigned but its value is never used
+AssetDatabase: script compilation time: 3.037387s
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  1.055 seconds
+Refreshing native plugins compatible for Editor in 5.88 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 5.90 ms, found 5 plugins.
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  3.065 seconds
+Domain Reload Profiling: 4111ms
+	BeginReloadAssembly (346ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (12ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (161ms)
+	RebuildCommonClasses (36ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (38ms)
+	LoadAllAssembliesAndSetupDomain (614ms)
+		LoadAssemblies (471ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (271ms)
+			TypeCache.Refresh (176ms)
+				TypeCache.ScanAssembly (166ms)
+			BuildScriptInfoCaches (78ms)
+			ResolveRequiredComponents (12ms)
+	FinalizeReload (3066ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (2768ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (23ms)
+			SetLoadedEditorAssemblies (5ms)
+			BeforeProcessingInitializeOnLoad (187ms)
+			ProcessInitializeOnLoadAttributes (2291ms)
+			ProcessInitializeOnLoadMethodAttributes (248ms)
+			AfterProcessingInitializeOnLoad (12ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (20ms)
+Refreshing native plugins compatible for Editor in 6.59 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=4d425c9020bd1e64f8644a16a67e7060): Total: 8.185 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=3646 ms
+		Asset DB Callback time: managed=313 ms, native=66 ms
+		Scripting: domain reloads=1, domain reload time=1056 ms, compile time=3039 ms, other=64 ms
+		Project Asset Count: scripts=1506, non-scripts=3486
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokeCustomDependenciesCallbacks: 0.001ms
+	InvokePackagesCallback: 60.112ms
+	ApplyChangesToAssetFolders: 0.806ms
+	Scan: 134.799ms
+	OnSourceAssetsModified: 0.908ms
+	CategorizeAssetsWithTransientArtifact: 60.871ms
+	ProcessAssetsWithTransientArtifactChanges: 90.673ms
+	CategorizeAssets: 78.575ms
+	ImportOutOfDateAssets: 3087.137ms (45.857ms without children)
+		CompileScripts: 3038.893ms
+		ReloadNativeAssets: 0.026ms
+		UnloadImportedAssets: 1.150ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.826ms
+		InitializingProgressBar: 0.001ms
+		PostProcessAllAssetNotificationsAddChangedAssets: 0.000ms
+		OnDemandSchedulerStart: 0.383ms
+	PostProcessAllAssets: 315.098ms
+	Hotreload: 8.757ms
+	GatherAllCurrentPrimaryArtifactRevisions: 0.002ms
+	UnloadStreamsBegin: 2.688ms
+	PersistCurrentRevisions: 0.123ms
+	UnloadStreamsEnd: 0.001ms
+	GenerateScriptTypeHashes: 4.787ms
+	Untracked: 4344.735ms
+
+Application.AssetDatabase Initial Refresh End
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.05 seconds
+Scanning for USB devices : 5.571ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-Criminal Bussines
+Unloading 31 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6927 unused Assets / (7.5 MB). Loaded Objects now: 7781.
+Memory consumption went from 218.0 MB to 210.5 MB.
+Total: 12.953400 ms (FindLiveObjects: 0.811300 ms CreateObjectMapping: 0.719000 ms MarkObjects: 7.764100 ms  DeleteObjects: 3.657300 ms)
+
+Unloading 2 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 1 unused Assets / (4.9 KB). Loaded Objects now: 7786.
+Memory consumption went from 202.2 MB to 202.2 MB.
+Total: 9.241500 ms (FindLiveObjects: 0.458200 ms CreateObjectMapping: 0.325400 ms MarkObjects: 8.423000 ms  DeleteObjects: 0.033000 ms)
+
+REFLECTION_FALLBACK_PASS Unprotected room falls back to broad exterior probe
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:54)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Room reserves its local reflection volume before first capture
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:61)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 0, mip 0
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:62)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 0, mip 1
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:62)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 0, mip 2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:62)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 0, mip 3
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:62)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 0, mip 4
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:62)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 0, mip 5
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:62)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 0, mip 6
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:62)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 0, mip 7
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:62)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 1, mip 0
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:62)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 1, mip 1
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:62)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 1, mip 2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:62)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 1, mip 3
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:62)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 1, mip 4
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:62)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 1, mip 5
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:62)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 1, mip 6
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:62)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 1, mip 7
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:62)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 2, mip 0
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:62)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 2, mip 1
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:62)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 2, mip 2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:62)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 2, mip 3
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:62)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 2, mip 4
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:62)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 2, mip 5
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:62)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 2, mip 6
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:62)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 2, mip 7
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:62)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 3, mip 0
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:62)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 3, mip 1
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:62)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 3, mip 2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:62)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 3, mip 3
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:62)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 3, mip 4
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:62)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 3, mip 5
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:62)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 3, mip 6
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:62)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 3, mip 7
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:62)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 4, mip 0
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:62)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 4, mip 1
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:62)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 4, mip 2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:62)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 4, mip 3
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:62)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 4, mip 4
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:62)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 4, mip 5
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:62)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 4, mip 6
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:62)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 4, mip 7
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:62)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 5, mip 0
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:62)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 5, mip 1
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:62)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 5, mip 2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:62)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 5, mip 3
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:62)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 5, mip 4
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:62)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 5, mip 5
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:62)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 5, mip 6
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:62)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 5, mip 7
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:62)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Room probe outranks broad exterior probe
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:64)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Unchanged room keeps capture without clearing every frame
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:72)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Changed room invalidates old capture and crossfade
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:76)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS In-flight capture of old geometry is marked for discard
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:77)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 0, mip 0
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:78)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 0, mip 1
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:78)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 0, mip 2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:78)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 0, mip 3
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:78)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 0, mip 4
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:78)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 0, mip 5
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:78)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 0, mip 6
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:78)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 0, mip 7
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:78)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 1, mip 0
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:78)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 1, mip 1
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:78)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 1, mip 2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:78)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 1, mip 3
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:78)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 1, mip 4
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:78)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 1, mip 5
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:78)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 1, mip 6
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:78)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 1, mip 7
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:78)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 2, mip 0
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:78)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 2, mip 1
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:78)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 2, mip 2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:78)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 2, mip 3
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:78)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 2, mip 4
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:78)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 2, mip 5
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:78)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 2, mip 6
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:78)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 2, mip 7
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:78)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 3, mip 0
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:78)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 3, mip 1
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:78)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 3, mip 2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:78)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 3, mip 3
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:78)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 3, mip 4
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:78)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 3, mip 5
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:78)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 3, mip 6
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:78)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 3, mip 7
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:78)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 4, mip 0
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:78)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 4, mip 1
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:78)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 4, mip 2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:78)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 4, mip 3
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:78)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 4, mip 4
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:78)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 4, mip 5
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:78)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 4, mip 6
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:78)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 4, mip 7
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:78)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 5, mip 0
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:78)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 5, mip 1
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:78)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 5, mip 2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:78)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 5, mip 3
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:78)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 5, mip 4
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:78)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 5, mip 5
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:78)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 5, mip 6
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:78)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Neutral cubemap face 5, mip 7
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:CheckBlack (UnityEngine.RenderTexture) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:112)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:78)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+REFLECTION_FALLBACK_PASS Generic exterior zones retain their original fallback
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:84)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+[ScriptCompilation] Requested script compilation because: Recompiling all scripts before compiling player scripts because Auto Refresh is disabled.
+Starting: C:\Program Files\Unity\Hub\Editor\6000.3.8f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/adm_mgarciajavier/Documents/Unity projects/Criminal-Game
+ExitCode: 0 Duration: 0s638ms
+[744/952    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+*** Tundra build success (0.48 seconds), 1 items updated, 952 evaluated
+[ScriptCompilation] Requested script compilation because: Compiling scripts for player
+Starting: C:\Program Files\Unity\Hub\Editor\6000.3.8f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/19d0c00P.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssembliesAndTypeDB
+WorkingDir: C:/Users/adm_mgarciajavier/Documents/Unity projects/Criminal-Game
+Total cache size 218260672
+Total cache size after purge 218260672, took 00:00:01.6304093
+ExitCode: 4 Duration: 2s142ms
+[391/645    0s] WriteResponseFile Library/Bee/artifacts/rsp/4747638433968585886.rsp
+[545/645    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+Rebuilding DAG because FileSignature timestamp changed: Library/Bee/19d0c00P-inputdata.json
+[639/645    1s] Csc Library/Bee/artifacts/19d0c00P.dag/Assembly-CSharp.dll (+2 others)
+Assets\Scripts\Player\PlayerLocomotionAnimation.cs(19,56): warning CS0414: The field 'PlayerLocomotionAnimation.diagonalBodyAngle' is assigned but its value is never used
+*** Tundra requires additional run (2.02 seconds), 3 items updated, 638 evaluated
+Starting: C:\Program Files\Unity\Hub\Editor\6000.3.8f1\Editor\Data\netcorerun\netcorerun.exe "C:\Program Files\Unity\Hub\Editor\6000.3.8f1\Editor\Data\Tools\BuildPipeline\ScriptCompilationBuildProgram.exe" "Library/Bee/19d0c00P.dag.json" "Library/Bee/19d0c00P-inputdata.json" "Library\Bee\buildprogram0.traceevents"
+WorkingDir: C:/Users/adm_mgarciajavier/Documents/Unity projects/Criminal-Game
+ExitCode: 0 Duration: 0s757ms
+Starting: C:\Program Files\Unity\Hub\Editor\6000.3.8f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/19d0c00P.dag" --continue-on-failure --dagfilejson="Library\Bee\19d0c00P.dag.json" --profile="Library/Bee/backend2.traceevents" ScriptAssembliesAndTypeDB
+WorkingDir: C:/Users/adm_mgarciajavier/Documents/Unity projects/Criminal-Game
+ExitCode: 0 Duration: 3s823ms
+Finished compiling graph: 646 nodes, 7098 flattened edges (5904 ToBuild, 82 ToUse), maximum node priority 329
+[           0s] Delete 65 artifact files that are no longer in use. (like Documentation\IncrementalConstructionCompilation)
+[431/645    0s] WriteText Library/Bee/artifacts/19d0c00P.dag/Assembly-CSharp.rsp
+[432/645    0s] WriteResponseFile Library/Bee/artifacts/rsp/4785370087603955865.rsp
+[545/645    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[577/645    0s] CopyFiles Documentation/RoomReflectionFallback/Unity.Formats.Fbx.Runtime.dll
+[578/645    0s] CopyFiles Documentation/RoomReflectionFallback/Autodesk.Fbx.BuildTestAssets.dll
+[579/645    0s] CopyFiles Documentation/RoomReflectionFallback/Unity.VisualScripting.DocCodeExamples.dll
+[580/645    0s] CopyFiles Documentation/RoomReflectionFallback/Unity.InputSystem.dll
+[581/645    0s] CopyFiles Documentation/RoomReflectionFallback/Unity.UnifiedRayTracing.Runtime.dll
+[582/645    0s] CopyFiles Documentation/RoomReflectionFallback/Unity.RenderPipelines.Core.ShaderLibrary.dll
+[583/645    0s] CopyFiles Documentation/RoomReflectionFallback/Unity.RenderPipelines.Universal.Runtime.dll
+[584/645    0s] CopyFiles Documentation/RoomReflectionFallback/Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.dll
+[585/645    0s] CopyFiles Documentation/RoomReflectionFallback/Unity.Burst.dll
+[586/645    0s] CopyFiles Documentation/RoomReflectionFallback/UnityEngine.UI.dll
+[587/645    0s] CopyFiles Documentation/RoomReflectionFallback/Unity.AI.Navigation.dll
+[588/645    0s] CopyFiles Documentation/RoomReflectionFallback/Unity.RenderPipeline.Universal.ShaderLibrary.dll
+[589/645    0s] CopyFiles Documentation/RoomReflectionFallback/Unity.Collections.dll
+[590/645    0s] CopyFiles Documentation/RoomReflectionFallback/Unity.RenderPipelines.GPUDriven.Runtime.dll
+[591/645    0s] CopyFiles Documentation/RoomReflectionFallback/Unity.VisualScripting.State.dll
+[592/645    0s] CopyFiles Documentation/RoomReflectionFallback/Unity.Mathematics.dll
+[593/645    0s] CopyFiles Documentation/RoomReflectionFallback/Unity.Postprocessing.Runtime.dll
+[594/645    0s] CopyFiles Documentation/RoomReflectionFallback/Unity.RenderPipelines.Universal.2D.Runtime.dll
+[595/645    0s] CopyFiles Documentation/RoomReflectionFallback/Unity.VisualScripting.Flow.dll
+[596/645    0s] CopyFiles Documentation/RoomReflectionFallback/Unity.InputSystem.ForUI.dll
+[597/645    0s] CopyFiles Documentation/RoomReflectionFallback/Unity.RenderPipelines.Core.Runtime.dll
+[598/645    0s] CopyFiles Documentation/RoomReflectionFallback/Unity.TextMeshPro.dll
+[599/645    0s] CopyFiles Documentation/RoomReflectionFallback/Unity.RenderPipelines.Universal.Config.Runtime.dll
+[600/645    0s] CopyFiles Documentation/RoomReflectionFallback/Unity.Multiplayer.Center.Common.dll
+[601/645    0s] CopyFiles Documentation/RoomReflectionFallback/Unity.VisualScripting.Core.dll
+[602/645    0s] CopyFiles Documentation/RoomReflectionFallback/Unity.RenderPipelines.Universal.Shaders.dll
+[603/645    0s] CopyFiles Documentation/RoomReflectionFallback/Autodesk.Fbx.BuildTestAssets.pdb
+[604/645    0s] CopyFiles Documentation/RoomReflectionFallback/Unity.InternalAPIEngineBridge.004.dll
+[605/645    0s] CopyFiles Documentation/RoomReflectionFallback/Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.pdb
+[606/645    0s] CopyFiles Documentation/RoomReflectionFallback/com.rlabrecque.steamworks.net.dll
+[607/645    0s] CopyFiles Documentation/RoomReflectionFallback/Unity.VisualScripting.DocCodeExamples.pdb
+[608/645    0s] CopyFiles Documentation/RoomReflectionFallback/Autodesk.Fbx.dll
+[609/645    0s] CopyFiles Documentation/RoomReflectionFallback/Unity.Timeline.dll
+[610/645    0s] CopyFiles Documentation/RoomReflectionFallback/Unity.RenderPipelines.Core.Runtime.Shared.dll
+[611/645    0s] CopyFiles Documentation/RoomReflectionFallback/Unity.Postprocessing.Runtime.pdb
+[612/645    0s] CopyFiles Documentation/RoomReflectionFallback/Unity.InputSystem.pdb
+[613/645    0s] CopyFiles Documentation/RoomReflectionFallback/Unity.RenderPipelines.Core.ShaderLibrary.pdb
+[614/645    0s] CopyFiles Documentation/RoomReflectionFallback/Unity.Mathematics.pdb
+[615/645    0s] CopyFiles Documentation/RoomReflectionFallback/Unity.RenderPipelines.GPUDriven.Runtime.pdb
+[616/645    0s] CopyFiles Documentation/RoomReflectionFallback/Unity.VisualScripting.State.pdb
+[617/645    0s] CopyFiles Documentation/RoomReflectionFallback/Unity.RenderPipeline.Universal.ShaderLibrary.pdb
+[618/645    0s] CopyFiles Documentation/RoomReflectionFallback/Unity.Collections.pdb
+[619/645    0s] CopyFiles Documentation/RoomReflectionFallback/Unity.RenderPipelines.Universal.2D.Runtime.pdb
+[620/645    0s] CopyFiles Documentation/RoomReflectionFallback/Unity.Timeline.pdb
+[621/645    0s] CopyFiles Documentation/RoomReflectionFallback/Unity.RenderPipelines.Core.Runtime.pdb
+[622/645    0s] CopyFiles Documentation/RoomReflectionFallback/Unity.Burst.pdb
+[623/645    0s] CopyFiles Documentation/RoomReflectionFallback/Unity.TextMeshPro.pdb
+[624/645    0s] CopyFiles Documentation/RoomReflectionFallback/Unity.Multiplayer.Center.Common.pdb
+[625/645    0s] CopyFiles Documentation/RoomReflectionFallback/Unity.VisualScripting.Flow.pdb
+[626/645    0s] CopyFiles Documentation/RoomReflectionFallback/Unity.RenderPipelines.Universal.Runtime.pdb
+[627/645    0s] CopyFiles Documentation/RoomReflectionFallback/Unity.InputSystem.ForUI.pdb
+[628/645    0s] CopyFiles Documentation/RoomReflectionFallback/com.rlabrecque.steamworks.net.pdb
+[629/645    0s] CopyFiles Documentation/RoomReflectionFallback/Unity.VisualScripting.Core.pdb
+[630/645    0s] CopyFiles Documentation/RoomReflectionFallback/Unity.Formats.Fbx.Runtime.pdb
+[631/645    0s] CopyFiles Documentation/RoomReflectionFallback/Unity.RenderPipelines.Universal.Config.Runtime.pdb
+[632/645    0s] CopyFiles Documentation/RoomReflectionFallback/Autodesk.Fbx.pdb
+[633/645    0s] CopyFiles Documentation/RoomReflectionFallback/Unity.InternalAPIEngineBridge.004.pdb
+[634/645    0s] CopyFiles Documentation/RoomReflectionFallback/Unity.RenderPipelines.Core.Runtime.Shared.pdb
+[635/645    0s] CopyFiles Documentation/RoomReflectionFallback/Unity.AI.Navigation.pdb
+[636/645    0s] CopyFiles Documentation/RoomReflectionFallback/UnityEngine.UI.pdb
+[637/645    0s] CopyFiles Documentation/RoomReflectionFallback/Unity.UnifiedRayTracing.Runtime.pdb
+[638/645    0s] CopyFiles Documentation/RoomReflectionFallback/Unity.RenderPipelines.Universal.Shaders.pdb
+[639/645    1s] Csc Library/Bee/artifacts/19d0c00P.dag/Assembly-CSharp.dll (+2 others)
+Assets\Scripts\Player\PlayerLocomotionAnimation.cs(19,56): warning CS0414: The field 'PlayerLocomotionAnimation.diagonalBodyAngle' is assigned but its value is never used
+[640/645    0s] ILPostProcess Library/Bee/artifacts/19d0c00P.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/19d0c00P.dag/Assembly-CSharp.dll, with 129 defines and 235 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[641/645    0s] CopyFiles Documentation/RoomReflectionFallback/Assembly-CSharp.pdb
+[642/645    0s] CopyFiles Documentation/RoomReflectionFallback/Assembly-CSharp.dll
+[644/645    1s] BuildPlayerDataGenerator Library/BuildPlayerData/Player/RuntimeInitializeOnLoads.json (+1 other)
+*** Tundra build success (3.74 seconds), 70 items updated, 645 evaluated
+Assets\Scripts\Player\PlayerLocomotionAnimation.cs(19,56): warning CS0414: The field 'PlayerLocomotionAnimation.diagonalBodyAngle' is assigned but its value is never used
+Starting: C:\Program Files\Unity\Hub\Editor\6000.3.8f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssembliesAndTypeDB
+WorkingDir: C:/Users/adm_mgarciajavier/Documents/Unity projects/Criminal-Game
+Total cache size 218260672
+Total cache size after purge 218260672, took 00:00:00.4934619
+ExitCode: 0 Duration: 2s103ms
+[470/955    0s] WriteResponseFile Library/Bee/artifacts/rsp/4747638433968585886.rsp
+[745/955    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[954/955    1s] BuildPlayerDataGenerator Library/BuildPlayerData/Editor/TypeDb-All.json
+*** Tundra build success (2.02 seconds), 3 items updated, 955 evaluated
+REFLECTION_FALLBACK_PASS Windows player scripts compile
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Check (bool,string) (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:23)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:89)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 23)
+
+ROOM_REFLECTION_FALLBACK_OK
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+RoomReflectionTransitionValidation:Run () (at Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs:91)
+
+(Filename: Assets/Scripts/Environment/Tools/Validation/RoomReflectionTransitionValidation.cs Line: 91)
+
+Unloading 1 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 22 unused Assets / (Unknown). Loaded Objects now: 7793.
+Memory consumption went from 198.8 MB to 200.7 MB.
+Total: 11.040100 ms (FindLiveObjects: 1.075800 ms CreateObjectMapping: 0.831100 ms MarkObjects: 9.059700 ms  DeleteObjects: 0.069200 ms)
+
+Total cache size 218260672
+Total cache size after purge 218260672, took 00:00:00.5175036
+Batchmode quit successfully invoked - shutting down!
+Start importing ProjectSettings/QualitySettings.asset using Guid(00000000000000009000000000000000) (LibraryAssetImporter) -> (artifact id: '85152f7ba6a8adc291c8e3f16ce5298f') in 0.0210626 seconds
+Refreshing native plugins compatible for Editor in 9.14 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=be4655f2ddef350468d2a961421db345): Total: 0.162 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input System polling thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-adm_mgarciajavier-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-adm_mgarciajavier channel disconnected successfully.
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+Exiting batchmode successfully now!
+Exiting without the bug reporter. Application will terminate with return code 0

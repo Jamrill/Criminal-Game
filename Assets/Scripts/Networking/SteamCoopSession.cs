@@ -18,7 +18,7 @@ namespace JuegoCriminal.Networking
     {
         public const uint DevelopmentAppId=480;
         const string GameTag="criminal-game-coop-v1";
-        const string Protocol="1";
+        const string Protocol="2";
         public static SteamCoopSession Instance {get;private set;}
         public static bool IsGuest=>Instance&&Instance.Active&&!Instance.IsHost;
         public static SteamCoopSession Get()
@@ -42,7 +42,7 @@ namespace JuegoCriminal.Networking
         public event Action Changed;
         CSteamID lobby,owner,local;
         double deadline;
-        float nextSnapshot,nextPose,nextAvatars,lastHostMessage;
+        float nextSnapshot,nextPose,nextAvatars,lastHostMessage,nextHeartbeat,nextResync;
         readonly Dictionary<string,PlayerContext> actorsById=new();
         bool leaving,searching,quitting,returnToMenu;
         SaveService Save=>Bootstrapper.Instance.SaveService;
@@ -59,7 +59,19 @@ namespace JuegoCriminal.Networking
         int commandSequence;
         readonly CoopSnapshotAssembler assembler=new();
         readonly Queue<(CSteamID peer,byte[] bytes)> outgoing=new();
-        readonly Dictionary<string,string> appliedBuildings=new();
+        readonly Dictionary<ulong,CoopStateSync.Sender> stateSenders=new();
+        readonly HashSet<ulong> fullStatePeers=new();
+        readonly Dictionary<ulong,float> fullStateRequests=new();
+        readonly CoopStateSync.Receiver stateReceiver=new();
+        readonly Dictionary<string,BuildRecord> pendingBuildings=new();
+        CoopStateSync.Frame lastFrame;
+        long capturedRevision=-1;
+        int capturedScene,bindingsScene;
+        bool bindingsDirty=true,pendingServices,pendingPrinters;
+        ConstructionPersistence[] persistenceBindings=Array.Empty<ConstructionPersistence>();
+        EconomyService[] economyBindings=Array.Empty<EconomyService>();
+        JuegoCriminal.Inventory.PlayerInventory[] inventoryBindings=Array.Empty<JuegoCriminal.Inventory.PlayerInventory>();
+        JuegoCriminal.Printing.Printer3DController[] printerBindings=Array.Empty<JuegoCriminal.Printing.Printer3DController>();
         public static string EncodeCode(ulong id)=>"CG-"+id.ToString("X16");
         public static bool DecodeCode(string value,out ulong id)=>ulong.TryParse((value??"").Trim().Replace("CG-","",StringComparison.OrdinalIgnoreCase),System.Globalization.NumberStyles.HexNumber,null,out id)&&id!=0;
         void Awake(){Instance=this;DontDestroyOnLoad(gameObject);}
@@ -166,6 +178,9 @@ namespace JuegoCriminal.Networking
             if(!IsMember(owner)||SteamMatchmaking.GetLobbyOwner(lobby)!=owner)
             {Leave(false);Fail(T("The host ended the session.","El anfitrión ha cerrado la sesión."));return;}
             foreach(var id in commands.Keys.Where(id=>!IsMember(new CSteamID(id))).ToArray()){commands.Remove(id);rates.Remove(id);}
+            foreach(var id in stateSenders.Keys.Where(id=>!IsMember(new CSteamID(id))).ToArray())stateSenders.Remove(id);
+            fullStatePeers.RemoveWhere(id=>!IsMember(new CSteamID(id)));
+            foreach(var id in fullStateRequests.Keys.Where(id=>!IsMember(new CSteamID(id))).ToArray())fullStateRequests.Remove(id);
             Changed?.Invoke();
         }
         public void ConfirmCharacter()
@@ -179,7 +194,9 @@ namespace JuegoCriminal.Networking
         {
             if(!IsHost||!CharacterReady||InWorld)return;
             InWorld=true;SteamMatchmaking.SetLobbyData(lobby,"started","1");
-            Save.SaveCurrentSlot();BroadcastSnapshot();Bootstrapper.Instance.SceneLoader.LoadScene(Save.CurrentSceneName);Changed?.Invoke();
+            // Do not capture the menu as a world just because InWorld changed.
+            // Publish started + authoritative state after the host scene is ready.
+            Save.SaveCurrentSlot();nextSnapshot=0;Bootstrapper.Instance.SceneLoader.LoadScene(Save.CurrentSceneName);Changed?.Invoke();
         }
         public void CopyCode(){if(Active)GUIUtility.systemCopyBuffer=Code;}
         public void Leave(bool saveWorld=true)
@@ -192,7 +209,12 @@ namespace JuegoCriminal.Networking
                 foreach(var id in Peers()){var identity=new SteamNetworkingIdentity();identity.SetSteamID(id);SteamNetworkingMessages.CloseSessionWithUser(ref identity);}
                 SteamMatchmaking.LeaveLobby(lobby);
             }
-            lobby=default;owner=default;Busy=false;InWorld=false;searching=false;outgoing.Clear();assembler.Clear();appliedBuildings.Clear();commands.Clear();rates.Clear();
+            lobby=default;owner=default;Busy=false;InWorld=false;searching=false;outgoing.Clear();assembler.Clear();commands.Clear();rates.Clear();
+            stateSenders.Clear();fullStatePeers.Clear();fullStateRequests.Clear();stateReceiver.Clear();pendingBuildings.Clear();lastFrame=null;
+            capturedRevision=-1;capturedScene=bindingsScene=0;bindingsDirty=true;pendingServices=pendingPrinters=false;
+            persistenceBindings=Array.Empty<ConstructionPersistence>();economyBindings=Array.Empty<EconomyService>();
+            inventoryBindings=Array.Empty<JuegoCriminal.Inventory.PlayerInventory>();printerBindings=Array.Empty<JuegoCriminal.Printing.Printer3DController>();
+            nextSnapshot=nextHeartbeat=nextResync=0;
             Save.SetLocalPlayer(SaveService.HostPlayerId);Time.timeScale=1;
             if(wasGuest)Save.InitEmptyInMemory();
             if(wasWorld&&!quitting)returnToMenu=true;
@@ -202,30 +224,52 @@ namespace JuegoCriminal.Networking
         void Fail(string message){Error=message;Busy=false;Changed?.Invoke();}
         IEnumerable<CSteamID> Peers()=>!Active?Enumerable.Empty<CSteamID>():Enumerable.Range(0,SteamMatchmaking.GetNumLobbyMembers(lobby))
             .Select(i=>SteamMatchmaking.GetLobbyMemberByIndex(lobby,i)).Where(id=>id!=local);
-        void Send(CSteamID peer,CoopMessage message)
+        bool Send(CSteamID peer,CoopMessage message)
         {
             var bytes=Encoding.UTF8.GetBytes(JsonUtility.ToJson(message));
-            if(bytes.Length>50000)return;
+            if(bytes.Length>50000)return false;
+            return TrySend(peer,bytes);
+        }
+        static bool TrySend(CSteamID peer,byte[] bytes)
+        {
             var identity=new SteamNetworkingIdentity();identity.SetSteamID(peer);
             var handle=GCHandle.Alloc(bytes,GCHandleType.Pinned);
-            try{SteamNetworkingMessages.SendMessageToUser(ref identity,handle.AddrOfPinnedObject(),(uint)bytes.Length,Constants.k_nSteamNetworkingSend_Reliable,0);}
+            try{return SteamNetworkingMessages.SendMessageToUser(ref identity,handle.AddrOfPinnedObject(),(uint)bytes.Length,Constants.k_nSteamNetworkingSend_Reliable,0)==EResult.k_EResultOK;}
             finally{handle.Free();}
         }
         public bool Request(string action,int id=0,int amount=0,string text=null)
         {
             if(!IsGuest||!InWorld||Busy)return false;
-            Send(owner,new CoopMessage{kind="command",action=action,id=id,amount=amount,text=text,sequence=++commandSequence});return true;
+            return Send(owner,new CoopMessage{kind="command",action=action,id=id,amount=amount,text=text,sequence=++commandSequence});
         }
-        void SendSnapshot(CSteamID peer)
+        void QueueFullState(CSteamID peer)
         {
-            var json=JsonUtility.ToJson(Save.Current);
-            foreach(var chunk in CoopSnapshotAssembler.Split(json))outgoing.Enqueue((peer,Encoding.UTF8.GetBytes(JsonUtility.ToJson(new CoopMessage{kind="snapshot",chunk=chunk,started=InWorld}))));
+            if(fullStateRequests.TryGetValue(peer.m_SteamID,out float last)&&Time.unscaledTime-last<2)return;
+            fullStateRequests[peer.m_SteamID]=Time.unscaledTime;
+            fullStatePeers.Add(peer.m_SteamID);nextSnapshot=0;
         }
         void BroadcastSnapshot()
         {
-            if(!IsHost||outgoing.Count>0)return;
-            if(InWorld&&!Bootstrapper.Instance.SceneLoader.IsLoading)Bootstrapper.Instance.WorldSaveService.CaptureCurrentWorld(Save);
-            foreach(var peer in Peers())SendSnapshot(peer);
+            if(!IsHost||outgoing.Count>0||Bootstrapper.Instance.SceneLoader.IsLoading)return;
+            var peers=Peers().Where(p=>stateSenders.ContainsKey(p.m_SteamID)||fullStatePeers.Contains(p.m_SteamID)).ToArray();
+            if(peers.Length==0)return; // A solo host does no network world scans.
+            var scene=SceneManager.GetActiveScene();
+            bool buildingsChanged=lastFrame==null||capturedScene!=scene.handle||capturedRevision!=BuildDeletionLedger.Revision;
+            if(InWorld)
+            {
+                if(fullStatePeers.Count>0)Bootstrapper.Instance.WorldSaveService.CaptureCurrentWorld(Save);
+                else Bootstrapper.Instance.WorldSaveService.CaptureForReplication(Save,buildingsChanged);
+            }
+            var frame=CoopStateSync.Capture(Save.Current,InWorld,lastFrame,buildingsChanged||fullStatePeers.Count>0);
+            capturedRevision=BuildDeletionLedger.Revision;capturedScene=scene.handle;lastFrame=frame;
+            foreach(var peer in peers)
+            {
+                if(!stateSenders.TryGetValue(peer.m_SteamID,out var sender))stateSenders[peer.m_SteamID]=sender=new CoopStateSync.Sender();
+                var packet=sender.Next(frame,fullStatePeers.Remove(peer.m_SteamID));
+                if(packet==null)continue;
+                foreach(var chunk in CoopSnapshotAssembler.Split(JsonUtility.ToJson(packet)))
+                    outgoing.Enqueue((peer,Encoding.UTF8.GetBytes(JsonUtility.ToJson(new CoopMessage{kind="state",chunk=chunk}))));
+            }
         }
         void Update()
         {
@@ -251,14 +295,18 @@ namespace JuegoCriminal.Networking
             }
             for(int i=0;i<4&&outgoing.Count>0;i++)
             {
-                var entry=outgoing.Dequeue();if(!IsMember(entry.peer))continue;
-                var identity=new SteamNetworkingIdentity();identity.SetSteamID(entry.peer);var pin=GCHandle.Alloc(entry.bytes,GCHandleType.Pinned);
-                try{SteamNetworkingMessages.SendMessageToUser(ref identity,pin.AddrOfPinnedObject(),(uint)entry.bytes.Length,Constants.k_nSteamNetworkingSend_Reliable,0);}finally{pin.Free();}
+                var entry=outgoing.Peek();
+                if(!IsMember(entry.peer)){outgoing.Dequeue();continue;}
+                if(!TrySend(entry.peer,entry.bytes))break; // Retain failed reliable sends, including their baseline.
+                outgoing.Dequeue();
             }
-            if(IsHost&&Time.unscaledTime>=nextSnapshot){nextSnapshot=Time.unscaledTime+5;BroadcastSnapshot();}
+            if(IsHost&&Time.unscaledTime>=nextHeartbeat)
+            {nextHeartbeat=Time.unscaledTime+5;foreach(var peer in Peers())Send(peer,new CoopMessage{kind="heartbeat"});}
+            if(IsHost&&Time.unscaledTime>=nextSnapshot){nextSnapshot=Time.unscaledTime+1;BroadcastSnapshot();}
             if(InWorld&&!Bootstrapper.Instance.SceneLoader.IsLoading)
             {
                 if(Time.unscaledTime>=nextAvatars){nextAvatars=Time.unscaledTime+.5f;SyncAvatars();}
+                if(!IsHost)ApplyPendingWorld();
                 if(Time.unscaledTime>=nextPose&&PlayerContext.Local)
                 {
                     nextPose=Time.unscaledTime+.1f;var actor=PlayerContext.Local;
@@ -276,11 +324,12 @@ namespace JuegoCriminal.Networking
             {
                 string id=PlayerId(peer);
                 if(msg.kind=="hello")
-                {Save.GetPlayerData(id);if(outgoing.Count==0){if(InWorld&&!Bootstrapper.Instance.SceneLoader.IsLoading)Bootstrapper.Instance.WorldSaveService.CaptureCurrentWorld(Save);SendSnapshot(peer);}return;}
-                if(msg.kind=="ready"){Save.GetPlayerData(id).characterCreated=true;if(outgoing.Count==0)SendSnapshot(peer);return;}
+                {Save.GetPlayerData(id);QueueFullState(peer);return;}
+                if(msg.kind=="resync"){QueueFullState(peer);return;}
+                if(msg.kind=="ready"){Save.GetPlayerData(id).characterCreated=true;nextSnapshot=0;return;}
                 if(msg.kind=="command")
                 {
-                    if(!InWorld||!Save.GetPlayerData(id).characterCreated||msg.sequence<=commands.GetValueOrDefault(peer.m_SteamID))return;
+                    if(!InWorld||Bootstrapper.Instance.SceneLoader.IsLoading||!Save.GetPlayerData(id).characterCreated||msg.sequence<=commands.GetValueOrDefault(peer.m_SteamID))return;
                     commands[peer.m_SteamID]=msg.sequence;
                     // Allow short bursts (dragging inventory), but bound sustained request spam.
                     float queuedUntil=Mathf.Max(Time.unscaledTime,rates.GetValueOrDefault(peer.m_SteamID));
@@ -303,40 +352,73 @@ namespace JuegoCriminal.Networking
             }
             else
             {
-                if(msg.kind=="snapshot"&&assembler.Add(msg.chunk,out var json))ApplySnapshot(json,msg.started);
+                if(msg.kind=="state"&&assembler.Add(msg.chunk,out var json))ApplySnapshot(json);
                 if(msg.kind=="pose")ApplyPose(msg);
                 if(msg.kind=="result"){Error=msg.text??"";Changed?.Invoke();}
             }
         }
-        void ApplySnapshot(string json,bool started)
+        void ApplySnapshot(string json)
         {
-            var data=JsonUtility.FromJson<SaveData>(json);
-            if(data==null||data.gameMode!="Coop"||data.worldId!=SteamMatchmaking.GetLobbyData(lobby,"world")||data.hostSteamId!=owner.ToString()||data.players==null||!data.players.Any(p=>p.playerId==local.ToString()))throw new InvalidOperationException("Invalid world snapshot");
-            Save.SetCurrent(data);Save.SetLocalPlayer(local.ToString());Busy=false;
-            PlayerPrefs.SetString("Coop.LastWorld",data.worldId);PlayerPrefs.SetString("Coop.LastHost",owner.ToString());PlayerPrefs.Save();
-            SteamMatchmaking.SetLobbyMemberData(lobby,"ready",Save.GetPlayerData().characterCreated?"1":"0");
-            if(started&&Save.GetPlayerData().characterCreated&&!InWorld)
-            {InWorld=true;Bootstrapper.Instance.SceneLoader.LoadScene("10_World_City");}
-            else if(InWorld&&!Bootstrapper.Instance.SceneLoader.IsLoading)
+            var packet=JsonUtility.FromJson<CoopStatePacket>(json);
+            if(packet==null||packet.worldId!=SteamMatchmaking.GetLobbyData(lobby,"world")||packet.hostSteamId!=owner.ToString())throw new InvalidOperationException("Invalid world state");
+            if(!stateReceiver.Apply(packet,Save.Current,out var data,out var changes,out bool needsFull))
             {
-                var changed=data.buildings.Where(r=>r!=null&&(!appliedBuildings.TryGetValue(r.id,out var old)||old!=JsonUtility.ToJson(r))).ToArray();
-                if(changed.Length>0)
-                {
-                    var delta=new SaveData{buildings=changed};
-                    foreach(var persistence in FindObjectsByType<ConstructionPersistence>(FindObjectsSortMode.None))persistence.RestoreScene(delta,SceneManager.GetActiveScene());
-                    foreach(var record in changed)appliedBuildings[record.id]=JsonUtility.ToJson(record);
-                }
-                foreach(var economy in FindObjectsByType<EconomyService>(FindObjectsSortMode.None))economy.SyncFromSave();
-                foreach(var inventory in FindObjectsByType<JuegoCriminal.Inventory.PlayerInventory>(FindObjectsSortMode.None))inventory.SyncFromNetwork();
-                foreach(var printer in FindObjectsByType<JuegoCriminal.Printing.Printer3DController>(FindObjectsSortMode.None))printer.SyncFromNetwork();
+                if(needsFull&&Time.unscaledTime>=nextResync){nextResync=Time.unscaledTime+2;Send(owner,new CoopMessage{kind="resync"});}
+                return;
             }
+            if(data.players==null||!data.players.Any(p=>p.playerId==local.ToString()))throw new InvalidOperationException("Missing local player");
+            if(packet.full)
+            {
+                Save.SetCurrent(data);Save.SetLocalPlayer(local.ToString());Busy=false;
+                if(PlayerPrefs.GetString("Coop.LastWorld")!=data.worldId||PlayerPrefs.GetString("Coop.LastHost")!=owner.ToString())
+                {PlayerPrefs.SetString("Coop.LastWorld",data.worldId);PlayerPrefs.SetString("Coop.LastHost",owner.ToString());PlayerPrefs.Save();}
+            }
+            string ready=Save.GetPlayerData().characterCreated?"1":"0";
+            if(SteamMatchmaking.GetLobbyMemberData(lobby,local,"ready")!=ready)SteamMatchmaking.SetLobbyMemberData(lobby,"ready",ready);
+            if(packet.started&&Save.GetPlayerData().characterCreated&&!InWorld)
+            {InWorld=true;Bootstrapper.Instance.SceneLoader.LoadScene("10_World_City");}
+            else if(InWorld)
+            {
+                foreach(var record in changes)pendingBuildings[record.id]=record;
+            }
+            pendingServices|=packet.full||!string.IsNullOrEmpty(packet.state);
+            pendingPrinters|=packet.full||!string.IsNullOrEmpty(packet.printers);
             Changed?.Invoke();
+        }
+        void ApplyPendingWorld()
+        {
+            if(!pendingServices&&!pendingPrinters&&pendingBuildings.Count==0)return;
+            var scene=SceneManager.GetActiveScene();
+            if(bindingsDirty||bindingsScene!=scene.handle||pendingBuildings.Count>0)
+            {
+                var roots=scene.GetRootGameObjects();
+                persistenceBindings=roots.SelectMany(r=>r.GetComponentsInChildren<ConstructionPersistence>(true)).ToArray();
+                economyBindings=roots.SelectMany(r=>r.GetComponentsInChildren<EconomyService>(true)).ToArray();
+                inventoryBindings=roots.SelectMany(r=>r.GetComponentsInChildren<JuegoCriminal.Inventory.PlayerInventory>(true)).ToArray();
+                printerBindings=roots.SelectMany(r=>r.GetComponentsInChildren<JuegoCriminal.Printing.Printer3DController>(true)).ToArray();
+                bindingsScene=scene.handle;bindingsDirty=false;
+            }
+            if(pendingBuildings.Count>0)
+            {
+                var delta=new SaveData{buildings=pendingBuildings.Values.ToArray()};
+                foreach(var persistence in persistenceBindings)if(persistence)persistence.RestoreScene(delta,scene);
+                pendingBuildings.Clear();bindingsDirty=true;
+            }
+            if(pendingServices)
+            {
+                foreach(var economy in economyBindings)if(economy)economy.SyncFromSave();
+                foreach(var inventory in inventoryBindings)if(inventory)inventory.SyncFromNetwork();
+                pendingServices=false;
+            }
+            if(pendingPrinters)
+            {foreach(var printer in printerBindings)if(printer)printer.SyncFromNetwork();pendingPrinters=false;}
         }
         void SyncAvatars()
         {
             var spawner=FindAnyObjectByType<JuegoCriminal.Scenes.PlayerSpawner>();var ctx=Bootstrapper.Instance.GameStateMachine.CurrentSceneContext;if(!spawner||!ctx)return;
             var expected=Peers().Where(p=>SteamMatchmaking.GetLobbyMemberData(lobby,p,"ready")=="1").Select(PlayerId).Append(PlayerId(local)).ToArray();
             var actors=FindObjectsByType<PlayerContext>(FindObjectsSortMode.None);
+            if(actors.Length!=expected.Length||actors.Any(a=>!expected.Contains(a.PlayerId)))bindingsDirty=true;
             foreach(var actor in actors.Where(a=>!expected.Contains(a.PlayerId)))Destroy(actor.gameObject);
             foreach(var id in expected.Where(id=>!actors.Any(a=>a.PlayerId==id)))
                 spawner.SpawnOne(ctx,ctx.playerSpawn.position,ctx.playerSpawn.rotation,Array.IndexOf(expected,id),playerId:id);

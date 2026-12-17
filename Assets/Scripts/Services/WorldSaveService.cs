@@ -13,6 +13,27 @@ namespace JuegoCriminal.Services
     /// </summary>
     public sealed class WorldSaveService : MonoBehaviour
     {
+        int replicationScene;
+        long replicationRevision=-1;
+        Printer3DController[] replicationPrinters=Array.Empty<Printer3DController>();
+        // Network updates do not need to rescan avatars (poses have their own
+        // stream) or recapture unchanged buildings. Disk saves still capture all.
+        public void CaptureForReplication(SaveService save,bool buildingsChanged)
+        {
+            if(!save || !save.HasCurrentGame || JuegoCriminal.Networking.SteamCoopSession.IsGuest)return;
+            var scene=SceneManager.GetActiveScene();
+            long revision=JuegoCriminal.Construction.RoomConstruction.Revision;
+            if(replicationScene!=scene.handle || replicationRevision!=revision)
+            {
+                var found=new List<Printer3DController>();
+                foreach(var root in scene.GetRootGameObjects())found.AddRange(root.GetComponentsInChildren<Printer3DController>(true));
+                replicationPrinters=found.ToArray();replicationScene=scene.handle;replicationRevision=revision;
+            }
+            var states=new List<PrinterSaveState>(replicationPrinters.Length);
+            foreach(var printer in replicationPrinters)if(printer)states.Add(printer.CaptureSaveState());
+            save.UpdatePrinterStates(scene.name,states);
+            if(buildingsChanged)save.UpdateBuildingStates(scene.name,JuegoCriminal.Construction.BuildDeletionLedger.CaptureScene(scene));
+        }
         public bool CaptureCurrentWorld(SaveService save)
         {
             if(JuegoCriminal.Networking.SteamCoopSession.IsGuest)return false;

@@ -21,9 +21,15 @@ MonoBehaviour:
       m_Center: {x: 2.125, y: 3.5000002, z: 1.8749995}
       m_Extent: {x: 2.125, y: 3.5000002, z: 2.1250005}
     hiddenInMenu: 0
+    allowedOnRooftop: 0
     price: 70
     mount: 0
     footprintCells: {x: 1, y: 1}
+    useAuthoredOrigin: 0
+    modular: 0
+    connectionPoints: []
+    connectionDirections: []
+    occupiedVolumes: []
     guideFrontYaw: 0
     guideAccessSides: 1
     roomUse: 0
@@ -39,9 +45,15 @@ MonoBehaviour:
       m_Center: {x: 2.1249995, y: 3.4999998, z: 1.8750004}
       m_Extent: {x: 2.1250005, y: 3.5, z: 2.1249995}
     hiddenInMenu: 0
+    allowedOnRooftop: 0
     price: 50
     mount: 0
     footprintCells: {x: 1, y: 1}
+    useAuthoredOrigin: 0
+    modular: 0
+    connectionPoints: []
+    connectionDirections: []
+    occupiedVolumes: []
     guideFrontYaw: 0
     guideAccessSides: 1
     roomUse: 0
@@ -57,9 +69,15 @@ MonoBehaviour:
       m_Center: {x: 2, y: 3.5, z: -0.00000032782555}
       m_Extent: {x: 2, y: 3.5, z: 0.2500004}
     hiddenInMenu: 0
+    allowedOnRooftop: 0
     price: 90
     mount: 0
     footprintCells: {x: 1, y: 1}
+    useAuthoredOrigin: 0
+    modular: 0
+    connectionPoints: []
+    connectionDirections: []
+    occupiedVolumes: []
     guideFrontYaw: 0
     guideAccessSides: 1
     roomUse: 0
@@ -75,9 +93,15 @@ MonoBehaviour:
       m_Center: {x: 2.125, y: 3.5000002, z: 0}
       m_Extent: {x: 2.125, y: 3.5000002, z: 4}
     hiddenInMenu: 0
+    allowedOnRooftop: 0
     price: 120
     mount: 0
     footprintCells: {x: 1, y: 1}
+    useAuthoredOrigin: 0
+    modular: 0
+    connectionPoints: []
+    connectionDirections: []
+    occupiedVolumes: []
     guideFrontYaw: 0
     guideAccessSides: 1
     roomUse: 0
@@ -93,9 +117,15 @@ MonoBehaviour:
       m_Center: {x: 2, y: 3.5, z: -0.00000023841858}
       m_Extent: {x: 2, y: 3.5, z: 0.25000042}
     hiddenInMenu: 0
+    allowedOnRooftop: 0
     price: 50
     mount: 0
     footprintCells: {x: 1, y: 1}
+    useAuthoredOrigin: 0
+    modular: 0
+    connectionPoints: []
+    connectionDirections: []
+    occupiedVolumes: []
     guideFrontYaw: 0
     guideAccessSides: 1
     roomUse: 0
@@ -111,9 +141,15 @@ MonoBehaviour:
       m_Center: {x: 2, y: 3.5000048, z: -0.000011980534}
       m_Extent: {x: 2, y: 3.4999993, z: 0.25000075}
     hiddenInMenu: 0
+    allowedOnRooftop: 0
     price: 200
     mount: 0
     footprintCells: {x: 1, y: 1}
+    useAuthoredOrigin: 0
+    modular: 0
+    connectionPoints: []
+    connectionDirections: []
+    occupiedVolumes: []
     guideFrontYaw: 0
     guideAccessSides: 1
     roomUse: 0
@@ -129,9 +165,15 @@ MonoBehaviour:
       m_Center: {x: 2, y: 3.5, z: -0.00000023841858}
       m_Extent: {x: 2, y: 3.5, z: 0.25000042}
     hiddenInMenu: 0
+    allowedOnRooftop: 0
     price: 100
     mount: 0
     footprintCells: {x: 1, y: 1}
+    useAuthoredOrigin: 0
+    modular: 0
+    connectionPoints: []
+    connectionDirections: []
+    occupiedVolumes: []
     guideFrontYaw: 0
     guideAccessSides: 1
     roomUse: 0
@@ -147,9 +189,15 @@ MonoBehaviour:
       m_Center: {x: 2.125, y: 3.5000002, z: 1.8749995}
       m_Extent: {x: 2.125, y: 3.5000002, z: 2.1250005}
     hiddenInMenu: 1
+    allowedOnRooftop: 0
     price: 70
     mount: 0
     footprintCells: {x: 1, y: 1}
+    useAuthoredOrigin: 0
+    modular: 0
+    connectionPoints: []
+    connectionDirections: []
+    occupiedVolumes: []
     guideFrontYaw: 0
     guideAccessSides: 1
     roomUse: 0
@@ -165,9 +213,15 @@ MonoBehaviour:
       m_Center: {x: 2.1249993, y: 3.4999998, z: 1.8750004}
       m_Extent: {x: 2.1250005, y: 3.5, z: 2.1249995}
     hiddenInMenu: 1
+    allowedOnRooftop: 0
     price: 50
     mount: 0
     footprintCells: {x: 1, y: 1}
+    useAuthoredOrigin: 0
+    modular: 0
+    connectionPoints: []
+    connectionDirections: []
+    occupiedVolumes: []
     guideFrontYaw: 0
     guideAccessSides: 1
     roomUse: 0
@@ -183,9 +237,15 @@ MonoBehaviour:
       m_Center: {x: 6.0000086, y: 3.5, z: -0.0000015497208}
       m_Extent: {x: 6.000003, y: 3.5, z: 0.25000143}
     hiddenInMenu: 1
+    allowedOnRooftop: 0
     price: 200
     mount: 0
     footprintCells: {x: 1, y: 1}
+    useAuthoredOrigin: 0
+    modular: 0
+    connectionPoints: []
+    connectionDirections: []
+    occupiedVolumes: []
     guideFrontYaw: 0
     guideAccessSides: 1
     roomUse: 0
@@ -201,9 +261,15 @@ MonoBehaviour:
       m_Center: {x: 2, y: 3.5, z: -0.00000032782555}
       m_Extent: {x: 2, y: 3.5, z: 0.2500004}
     hiddenInMenu: 1
+    allowedOnRooftop: 0
     price: 90
     mount: 0
     footprintCells: {x: 1, y: 1}
+    useAuthoredOrigin: 0
+    modular: 0
+    connectionPoints: []
+    connectionDirections: []
+    occupiedVolumes: []
     guideFrontYaw: 0
     guideAccessSides: 1
     roomUse: 0
@@ -219,9 +285,15 @@ MonoBehaviour:
       m_Center: {x: 2.125, y: 3.5000002, z: 0}
       m_Extent: {x: 2.125, y: 3.5000002, z: 4}
     hiddenInMenu: 1
+    allowedOnRooftop: 0
     price: 120
     mount: 0
     footprintCells: {x: 1, y: 1}
+    useAuthoredOrigin: 0
+    modular: 0
+    connectionPoints: []
+    connectionDirections: []
+    occupiedVolumes: []
     guideFrontYaw: 0
     guideAccessSides: 1
     roomUse: 0
@@ -237,9 +309,15 @@ MonoBehaviour:
       m_Center: {x: 2, y: 3.5000048, z: -0.000011980534}
       m_Extent: {x: 2, y: 3.4999993, z: 0.25000075}
     hiddenInMenu: 1
+    allowedOnRooftop: 0
     price: 200
     mount: 0
     footprintCells: {x: 1, y: 1}
+    useAuthoredOrigin: 0
+    modular: 0
+    connectionPoints: []
+    connectionDirections: []
+    occupiedVolumes: []
     guideFrontYaw: 0
     guideAccessSides: 1
     roomUse: 0
@@ -255,9 +333,15 @@ MonoBehaviour:
       m_Center: {x: 2, y: 3.5, z: -0.00000023841858}
       m_Extent: {x: 2, y: 3.5, z: 0.25000042}
     hiddenInMenu: 1
+    allowedOnRooftop: 0
     price: 50
     mount: 0
     footprintCells: {x: 1, y: 1}
+    useAuthoredOrigin: 0
+    modular: 0
+    connectionPoints: []
+    connectionDirections: []
+    occupiedVolumes: []
     guideFrontYaw: 0
     guideAccessSides: 1
     roomUse: 0
@@ -273,9 +357,15 @@ MonoBehaviour:
       m_Center: {x: 2, y: 3.5, z: -0.00000023841858}
       m_Extent: {x: 2, y: 3.5, z: 0.25000042}
     hiddenInMenu: 1
+    allowedOnRooftop: 0
     price: 100
     mount: 0
     footprintCells: {x: 1, y: 1}
+    useAuthoredOrigin: 0
+    modular: 0
+    connectionPoints: []
+    connectionDirections: []
+    occupiedVolumes: []
     guideFrontYaw: 0
     guideAccessSides: 1
     roomUse: 0
@@ -288,12 +378,18 @@ MonoBehaviour:
     category: 1
     prefab: {fileID: 2342829669101212167, guid: d9a7cd68f6dd0364ab6cbed3bcf45121, type: 3}
     bounds:
-      m_Center: {x: 4, y: 1.2077285, z: 1.9999998}
-      m_Extent: {x: 3.6999998, y: 1.2077285, z: 1.6999998}
+      m_Center: {x: 2.8, y: 1.2077285, z: 1.9999998}
+      m_Extent: {x: 2.59, y: 1.2077285, z: 1.6999998}
     hiddenInMenu: 0
+    allowedOnRooftop: 0
     price: 180
     mount: 0
     footprintCells: {x: 2, y: 1}
+    useAuthoredOrigin: 1
+    modular: 0
+    connectionPoints: []
+    connectionDirections: []
+    occupiedVolumes: []
     guideFrontYaw: 0
     guideAccessSides: 3
     roomUse: 2
@@ -309,9 +405,15 @@ MonoBehaviour:
       m_Center: {x: 4, y: 1.35, z: 2.0009274}
       m_Extent: {x: 3.6999998, y: 1.35, z: 1.6529274}
     hiddenInMenu: 0
+    allowedOnRooftop: 0
     price: 130
     mount: 0
     footprintCells: {x: 2, y: 1}
+    useAuthoredOrigin: 0
+    modular: 0
+    connectionPoints: []
+    connectionDirections: []
+    occupiedVolumes: []
     guideFrontYaw: 0
     guideAccessSides: 3
     roomUse: 32
@@ -324,15 +426,21 @@ MonoBehaviour:
     category: 1
     prefab: {fileID: 6548986726909955145, guid: 03a350de3a27ab2478a99b3ece457b58, type: 3}
     bounds:
-      m_Center: {x: 1.999996, y: 1.5045526, z: 2.0539367}
-      m_Extent: {x: 1.0506127, y: 1.5045526, z: 1.0195913}
+      m_Center: {x: 2.000002, y: 1.5045526, z: 2.0538125}
+      m_Extent: {x: 0.66188574, y: 1.5045526, z: 0.7137139}
     hiddenInMenu: 0
+    allowedOnRooftop: 0
     price: 35
     mount: 0
     footprintCells: {x: 1, y: 1}
+    useAuthoredOrigin: 1
+    modular: 0
+    connectionPoints: []
+    connectionDirections: []
+    occupiedVolumes: []
     guideFrontYaw: 0
     guideAccessSides: 1
-    roomUse: 0
+    roomUse: 8
     roomUseWeight: 1
     doorway:
       m_Center: {x: 0, y: 0, z: 0}
@@ -345,9 +453,15 @@ MonoBehaviour:
       m_Center: {x: 4, y: 1.8717065, z: 1.3000001}
       m_Extent: {x: 3.6999998, y: 1.8717065, z: 1.0000001}
     hiddenInMenu: 0
+    allowedOnRooftop: 0
     price: 140
     mount: 0
     footprintCells: {x: 2, y: 1}
+    useAuthoredOrigin: 0
+    modular: 0
+    connectionPoints: []
+    connectionDirections: []
+    occupiedVolumes: []
     guideFrontYaw: 0
     guideAccessSides: 1
     roomUse: 32
@@ -363,9 +477,15 @@ MonoBehaviour:
       m_Center: {x: 4.000008, y: 3.1665049, z: 1.2999978}
       m_Extent: {x: 3.7000008, y: 3.1665049, z: 1.0000005}
     hiddenInMenu: 0
+    allowedOnRooftop: 0
     price: 110
     mount: 0
     footprintCells: {x: 2, y: 1}
+    useAuthoredOrigin: 0
+    modular: 0
+    connectionPoints: []
+    connectionDirections: []
+    occupiedVolumes: []
     guideFrontYaw: 0
     guideAccessSides: 1
     roomUse: 32
@@ -381,9 +501,15 @@ MonoBehaviour:
       m_Center: {x: 0, y: 2.3637064, z: 0}
       m_Extent: {x: 0.7, y: 2.4637063, z: 0.7}
     hiddenInMenu: 0
+    allowedOnRooftop: 0
     price: 45
     mount: 0
     footprintCells: {x: 1, y: 1}
+    useAuthoredOrigin: 0
+    modular: 0
+    connectionPoints: []
+    connectionDirections: []
+    occupiedVolumes: []
     guideFrontYaw: 0
     guideAccessSides: 1
     roomUse: 0
@@ -399,9 +525,15 @@ MonoBehaviour:
       m_Center: {x: 1.1500001, y: 0.9719481, z: 1.3649938}
       m_Extent: {x: 0.8499999, y: 0.9719481, z: 1.0649939}
     hiddenInMenu: 0
+    allowedOnRooftop: 0
     price: 160
     mount: 0
     footprintCells: {x: 1, y: 1}
+    useAuthoredOrigin: 0
+    modular: 0
+    connectionPoints: []
+    connectionDirections: []
+    occupiedVolumes: []
     guideFrontYaw: 0
     guideAccessSides: 1
     roomUse: 16
@@ -417,9 +549,15 @@ MonoBehaviour:
       m_Center: {x: 2, y: 6.8999996, z: 2}
       m_Extent: {x: 1, y: 0.10000038, z: 1}
     hiddenInMenu: 0
+    allowedOnRooftop: 0
     price: 30
     mount: 2
     footprintCells: {x: 1, y: 1}
+    useAuthoredOrigin: 0
+    modular: 0
+    connectionPoints: []
+    connectionDirections: []
+    occupiedVolumes: []
     guideFrontYaw: 0
     guideAccessSides: 1
     roomUse: 0
@@ -435,9 +573,15 @@ MonoBehaviour:
       m_Center: {x: 2, y: 6.8999996, z: 2}
       m_Extent: {x: 1, y: 0.10000038, z: 1}
     hiddenInMenu: 0
+    allowedOnRooftop: 0
     price: 30
     mount: 2
     footprintCells: {x: 1, y: 1}
+    useAuthoredOrigin: 0
+    modular: 0
+    connectionPoints: []
+    connectionDirections: []
+    occupiedVolumes: []
     guideFrontYaw: 0
     guideAccessSides: 1
     roomUse: 0
@@ -453,9 +597,15 @@ MonoBehaviour:
       m_Center: {x: 3.9999995, y: 1.3562996, z: 1.7498463}
       m_Extent: {x: 3.8000002, y: 1.3562996, z: 1.2498466}
     hiddenInMenu: 0
+    allowedOnRooftop: 0
     price: 220
     mount: 0
     footprintCells: {x: 2, y: 1}
+    useAuthoredOrigin: 0
+    modular: 0
+    connectionPoints: []
+    connectionDirections: []
+    occupiedVolumes: []
     guideFrontYaw: 0
     guideAccessSides: 1
     roomUse: 4
@@ -471,9 +621,15 @@ MonoBehaviour:
       m_Center: {x: 3.9999382, y: 0.9373038, z: 1.9999994}
       m_Extent: {x: 3.70319, y: 0.93730354, z: 1.6999999}
     hiddenInMenu: 0
+    allowedOnRooftop: 0
     price: 90
     mount: 0
     footprintCells: {x: 2, y: 1}
+    useAuthoredOrigin: 0
+    modular: 0
+    connectionPoints: []
+    connectionDirections: []
+    occupiedVolumes: []
     guideFrontYaw: 0
     guideAccessSides: 3
     roomUse: 8
@@ -486,12 +642,18 @@ MonoBehaviour:
     category: 1
     prefab: {fileID: 6528730910650641111, guid: a3cd32c6e62b6af4f9da7546452734dd, type: 3}
     bounds:
-      m_Center: {x: 1.9999998, y: 1.3175492, z: 1.9489028}
-      m_Extent: {x: 0.790431, y: 1.3175492, z: 0.7897935}
+      m_Center: {x: 1.9999999, y: 1.3374944, z: 1.0489028}
+      m_Extent: {x: 0.78982365, y: 1.3374944, z: 0.7897935}
     hiddenInMenu: 0
+    allowedOnRooftop: 0
     price: 100
     mount: 0
     footprintCells: {x: 1, y: 1}
+    useAuthoredOrigin: 1
+    modular: 0
+    connectionPoints: []
+    connectionDirections: []
+    occupiedVolumes: []
     guideFrontYaw: 0
     guideAccessSides: 1
     roomUse: 1
@@ -507,9 +669,15 @@ MonoBehaviour:
       m_Center: {x: 4, y: 3.5000002, z: 0}
       m_Extent: {x: 4, y: 3.5000002, z: 4}
     hiddenInMenu: 0
+    allowedOnRooftop: 0
     price: 150
     mount: 0
     footprintCells: {x: 1, y: 1}
+    useAuthoredOrigin: 0
+    modular: 0
+    connectionPoints: []
+    connectionDirections: []
+    occupiedVolumes: []
     guideFrontYaw: 0
     guideAccessSides: 1
     roomUse: 0
@@ -525,9 +693,15 @@ MonoBehaviour:
       m_Center: {x: 4, y: 3.5000002, z: 0}
       m_Extent: {x: 4, y: 3.5000002, z: 4}
     hiddenInMenu: 1
+    allowedOnRooftop: 0
     price: 150
     mount: 0
     footprintCells: {x: 1, y: 1}
+    useAuthoredOrigin: 0
+    modular: 0
+    connectionPoints: []
+    connectionDirections: []
+    occupiedVolumes: []
     guideFrontYaw: 0
     guideAccessSides: 1
     roomUse: 0
@@ -543,9 +717,15 @@ MonoBehaviour:
       m_Center: {x: 4, y: 3.5000002, z: 0}
       m_Extent: {x: 4, y: 3.5000002, z: 4}
     hiddenInMenu: 1
+    allowedOnRooftop: 0
     price: 150
     mount: 0
     footprintCells: {x: 1, y: 1}
+    useAuthoredOrigin: 0
+    modular: 0
+    connectionPoints: []
+    connectionDirections: []
+    occupiedVolumes: []
     guideFrontYaw: 0
     guideAccessSides: 1
     roomUse: 0
@@ -561,9 +741,15 @@ MonoBehaviour:
       m_Center: {x: 2.125, y: 3.5000002, z: 1.8749996}
       m_Extent: {x: 2.125, y: 3.5000002, z: 2.1250005}
     hiddenInMenu: 1
+    allowedOnRooftop: 0
     price: 70
     mount: 0
     footprintCells: {x: 1, y: 1}
+    useAuthoredOrigin: 0
+    modular: 0
+    connectionPoints: []
+    connectionDirections: []
+    occupiedVolumes: []
     guideFrontYaw: 0
     guideAccessSides: 1
     roomUse: 0
@@ -579,9 +765,15 @@ MonoBehaviour:
       m_Center: {x: 2.1249995, y: 3.4999998, z: 1.8750004}
       m_Extent: {x: 2.1250005, y: 3.5, z: 2.1249995}
     hiddenInMenu: 1
+    allowedOnRooftop: 0
     price: 50
     mount: 0
     footprintCells: {x: 1, y: 1}
+    useAuthoredOrigin: 0
+    modular: 0
+    connectionPoints: []
+    connectionDirections: []
+    occupiedVolumes: []
     guideFrontYaw: 0
     guideAccessSides: 1
     roomUse: 0
@@ -597,9 +789,15 @@ MonoBehaviour:
       m_Center: {x: 2, y: 3.5, z: -0.00000032782555}
       m_Extent: {x: 2, y: 3.5, z: 0.2500004}
     hiddenInMenu: 1
+    allowedOnRooftop: 0
     price: 90
     mount: 0
     footprintCells: {x: 1, y: 1}
+    useAuthoredOrigin: 0
+    modular: 0
+    connectionPoints: []
+    connectionDirections: []
+    occupiedVolumes: []
     guideFrontYaw: 0
     guideAccessSides: 1
     roomUse: 0
@@ -615,9 +813,15 @@ MonoBehaviour:
       m_Center: {x: 6.0000086, y: 3.5, z: -0.0000015497208}
       m_Extent: {x: 6.000003, y: 3.5, z: 0.25000143}
     hiddenInMenu: 0
+    allowedOnRooftop: 0
     price: 200
     mount: 0
     footprintCells: {x: 1, y: 1}
+    useAuthoredOrigin: 0
+    modular: 0
+    connectionPoints: []
+    connectionDirections: []
+    occupiedVolumes: []
     guideFrontYaw: 0
     guideAccessSides: 1
     roomUse: 0
@@ -633,9 +837,15 @@ MonoBehaviour:
       m_Center: {x: 6.0000086, y: 3.5, z: -0.0000015497208}
       m_Extent: {x: 6.000003, y: 3.5, z: 0.25000143}
     hiddenInMenu: 1
+    allowedOnRooftop: 0
     price: 200
     mount: 0
     footprintCells: {x: 1, y: 1}
+    useAuthoredOrigin: 0
+    modular: 0
+    connectionPoints: []
+    connectionDirections: []
+    occupiedVolumes: []
     guideFrontYaw: 0
     guideAccessSides: 1
     roomUse: 0
@@ -651,9 +861,15 @@ MonoBehaviour:
       m_Center: {x: 2.125, y: 3.5000002, z: 0}
       m_Extent: {x: 2.125, y: 3.5000002, z: 4}
     hiddenInMenu: 1
+    allowedOnRooftop: 0
     price: 120
     mount: 0
     footprintCells: {x: 1, y: 1}
+    useAuthoredOrigin: 0
+    modular: 0
+    connectionPoints: []
+    connectionDirections: []
+    occupiedVolumes: []
     guideFrontYaw: 0
     guideAccessSides: 1
     roomUse: 0
@@ -669,9 +885,15 @@ MonoBehaviour:
       m_Center: {x: 2, y: 3.5, z: -0.00000023841858}
       m_Extent: {x: 2, y: 3.5, z: 0.25000042}
     hiddenInMenu: 1
+    allowedOnRooftop: 0
     price: 50
     mount: 0
     footprintCells: {x: 1, y: 1}
+    useAuthoredOrigin: 0
+    modular: 0
+    connectionPoints: []
+    connectionDirections: []
+    occupiedVolumes: []
     guideFrontYaw: 0
     guideAccessSides: 1
     roomUse: 0
@@ -687,9 +909,15 @@ MonoBehaviour:
       m_Center: {x: 2, y: 3.5000048, z: -0.000011980534}
       m_Extent: {x: 2, y: 3.4999993, z: 0.25000075}
     hiddenInMenu: 1
+    allowedOnRooftop: 0
     price: 200
     mount: 0
     footprintCells: {x: 1, y: 1}
+    useAuthoredOrigin: 0
+    modular: 0
+    connectionPoints: []
+    connectionDirections: []
+    occupiedVolumes: []
     guideFrontYaw: 0
     guideAccessSides: 1
     roomUse: 0
@@ -705,9 +933,15 @@ MonoBehaviour:
       m_Center: {x: 2, y: 3.5, z: -0.00000023841858}
       m_Extent: {x: 2, y: 3.5, z: 0.25000042}
     hiddenInMenu: 1
+    allowedOnRooftop: 0
     price: 100
     mount: 0
     footprintCells: {x: 1, y: 1}
+    useAuthoredOrigin: 0
+    modular: 0
+    connectionPoints: []
+    connectionDirections: []
+    occupiedVolumes: []
     guideFrontYaw: 0
     guideAccessSides: 1
     roomUse: 0
@@ -723,9 +957,15 @@ MonoBehaviour:
       m_Center: {x: 2, y: -0.0000000037252903, z: 2}
       m_Extent: {x: 2, y: 0.010000001, z: 2}
     hiddenInMenu: 0
+    allowedOnRooftop: 0
     price: 20
     mount: 0
     footprintCells: {x: 1, y: 1}
+    useAuthoredOrigin: 0
+    modular: 0
+    connectionPoints: []
+    connectionDirections: []
+    occupiedVolumes: []
     guideFrontYaw: 0
     guideAccessSides: 1
     roomUse: 0
@@ -741,9 +981,15 @@ MonoBehaviour:
       m_Center: {x: -1.9999976, y: 3.5219996, z: 2.315905}
       m_Extent: {x: 6.0000033, y: 3.5119994, z: 6.315912}
     hiddenInMenu: 0
+    allowedOnRooftop: 0
     price: 80
     mount: 0
     footprintCells: {x: 1, y: 1}
+    useAuthoredOrigin: 0
+    modular: 0
+    connectionPoints: []
+    connectionDirections: []
+    occupiedVolumes: []
     guideFrontYaw: 0
     guideAccessSides: 1
     roomUse: 0
@@ -759,9 +1005,15 @@ MonoBehaviour:
       m_Center: {x: 1.9999999, y: 2.403806, z: 0.00000017881393}
       m_Extent: {x: 1.1999999, y: 2.3999999, z: 0.3}
     hiddenInMenu: 0
+    allowedOnRooftop: 0
     price: 60
     mount: 1
     footprintCells: {x: 1, y: 1}
+    useAuthoredOrigin: 0
+    modular: 0
+    connectionPoints: []
+    connectionDirections: []
+    occupiedVolumes: []
     guideFrontYaw: 0
     guideAccessSides: 1
     roomUse: 0
@@ -777,9 +1029,15 @@ MonoBehaviour:
       m_Center: {x: 0, y: 1.1024079, z: 0}
       m_Extent: {x: 0.72499996, y: 1.1024079, z: 0.7}
     hiddenInMenu: 1
+    allowedOnRooftop: 0
     price: 500
     mount: 0
     footprintCells: {x: 1, y: 1}
+    useAuthoredOrigin: 0
+    modular: 0
+    connectionPoints: []
+    connectionDirections: []
+    occupiedVolumes: []
     guideFrontYaw: 0
     guideAccessSides: 1
     roomUse: 0
@@ -795,9 +1053,15 @@ MonoBehaviour:
       m_Center: {x: 1.9999999, y: 2.403806, z: 0.00000017881393}
       m_Extent: {x: 1.1999999, y: 2.3999999, z: 0.3}
     hiddenInMenu: 0
+    allowedOnRooftop: 0
     price: 60
     mount: 1
     footprintCells: {x: 1, y: 1}
+    useAuthoredOrigin: 0
+    modular: 0
+    connectionPoints: []
+    connectionDirections: []
+    occupiedVolumes: []
     guideFrontYaw: 0
     guideAccessSides: 1
     roomUse: 0
@@ -813,9 +1077,15 @@ MonoBehaviour:
       m_Center: {x: 1.9999999, y: 2.403806, z: 0.00000017881393}
       m_Extent: {x: 1.1999999, y: 2.3999999, z: 0.3}
     hiddenInMenu: 0
+    allowedOnRooftop: 0
     price: 60
     mount: 1
     footprintCells: {x: 1, y: 1}
+    useAuthoredOrigin: 0
+    modular: 0
+    connectionPoints: []
+    connectionDirections: []
+    occupiedVolumes: []
     guideFrontYaw: 0
     guideAccessSides: 1
     roomUse: 0
@@ -828,12 +1098,18 @@ MonoBehaviour:
     category: 1
     prefab: {fileID: 577265865066070222, guid: 79f5a19a3071f71468866210575f7410, type: 3}
     bounds:
-      m_Center: {x: 1.9999999, y: 1.6097664, z: 1.4018492}
-      m_Extent: {x: 1.7524835, y: 1.2397665, z: 1.1543332}
+      m_Center: {x: 2.014396, y: 1.6097662, z: 1.4018488}
+      m_Extent: {x: 1.5025396, y: 1.2397661, z: 1.1543331}
     hiddenInMenu: 0
+    allowedOnRooftop: 0
     price: 150
     mount: 0
     footprintCells: {x: 1, y: 1}
+    useAuthoredOrigin: 1
+    modular: 0
+    connectionPoints: []
+    connectionDirections: []
+    occupiedVolumes: []
     guideFrontYaw: 0
     guideAccessSides: 1
     roomUse: 1
@@ -846,15 +1122,253 @@ MonoBehaviour:
     category: 1
     prefab: {fileID: 7346159983940500464, guid: 1ae48a29825a5f84485307b745b0bbdf, type: 3}
     bounds:
-      m_Center: {x: 4.0049095, y: 0.8727748, z: 1.9999994}
-      m_Extent: {x: 3.6999998, y: 0.88166386, z: 1.7000002}
+      m_Center: {x: 4.0049095, y: 0.8772193, z: 1.9999994}
+      m_Extent: {x: 3.6999998, y: 0.8772193, z: 1.7000002}
     hiddenInMenu: 0
+    allowedOnRooftop: 0
     price: 300
     mount: 0
     footprintCells: {x: 2, y: 1}
+    useAuthoredOrigin: 1
+    modular: 0
+    connectionPoints: []
+    connectionDirections: []
+    occupiedVolumes: []
     guideFrontYaw: 0
     guideAccessSides: 1
     roomUse: 1
+    roomUseWeight: 1
+    doorway:
+      m_Center: {x: 0, y: 0, z: 0}
+      m_Extent: {x: 0, y: 0, z: 0}
+  - id: 791876221a2a48b498906a03fbc4112b
+    title: Shower
+    category: 1
+    prefab: {fileID: 6499919647661518223, guid: 791876221a2a48b498906a03fbc4112b, type: 3}
+    bounds:
+      m_Center: {x: 2.0735002, y: 2.8586226, z: 1.9999998}
+      m_Extent: {x: 1.9435, y: 2.8580222, z: 1.9699998}
+    hiddenInMenu: 0
+    allowedOnRooftop: 0
+    price: 300
+    mount: 0
+    footprintCells: {x: 1, y: 1}
+    useAuthoredOrigin: 1
+    modular: 0
+    connectionPoints: []
+    connectionDirections: []
+    occupiedVolumes: []
+    guideFrontYaw: 0
+    guideAccessSides: 1
+    roomUse: 1
+    roomUseWeight: 1
+    doorway:
+      m_Center: {x: 0, y: 0, z: 0}
+      m_Extent: {x: 0, y: 0, z: 0}
+  - id: db1363b9ebce3ec43a7be4f66d0f4dc3
+    title: Wardrobe
+    category: 1
+    prefab: {fileID: 8660074262451369737, guid: db1363b9ebce3ec43a7be4f66d0f4dc3, type: 3}
+    bounds:
+      m_Center: {x: 4, y: 3.1400003, z: 1.9999998}
+      m_Extent: {x: 3.6999998, y: 3.1400003, z: 1.6999998}
+    hiddenInMenu: 0
+    allowedOnRooftop: 0
+    price: 250
+    mount: 0
+    footprintCells: {x: 2, y: 1}
+    useAuthoredOrigin: 1
+    modular: 0
+    connectionPoints: []
+    connectionDirections: []
+    occupiedVolumes: []
+    guideFrontYaw: 0
+    guideAccessSides: 1
+    roomUse: 2
+    roomUseWeight: 1
+    doorway:
+      m_Center: {x: 0, y: 0, z: 0}
+      m_Extent: {x: 0, y: 0, z: 0}
+  - id: b010da7387b78f94b8d68c8319a33a7f
+    title: Kitchen_cabinet_1
+    category: 1
+    prefab: {fileID: 3543207661877575758, guid: b010da7387b78f94b8d68c8319a33a7f, type: 3}
+    bounds:
+      m_Center: {x: -0.5, y: 1, z: 0.77795446}
+      m_Extent: {x: 0.5, y: 1, z: 0.77795446}
+    hiddenInMenu: 0
+    allowedOnRooftop: 0
+    price: 150
+    mount: 0
+    footprintCells: {x: 1, y: 1}
+    useAuthoredOrigin: 1
+    modular: 1
+    connectionPoints:
+    - {x: -1, y: 1, z: 0.75}
+    - {x: 0, y: 1, z: 0.75}
+    connectionDirections:
+    - {x: -1, y: 0, z: 0}
+    - {x: 1, y: 0, z: 0}
+    occupiedVolumes:
+    - m_Center: {x: -0.5, y: 1, z: 0.77795446}
+      m_Extent: {x: 0.5, y: 1, z: 0.77795446}
+    guideFrontYaw: 0
+    guideAccessSides: 1
+    roomUse: 16
+    roomUseWeight: 1
+    doorway:
+      m_Center: {x: 0, y: 0, z: 0}
+      m_Extent: {x: 0, y: 0, z: 0}
+  - id: 014238b99f64fa14bb83b3c9b92947b0
+    title: Kitchen_cabinet_1.5
+    category: 1
+    prefab: {fileID: 3672389411524999471, guid: 014238b99f64fa14bb83b3c9b92947b0, type: 3}
+    bounds:
+      m_Center: {x: -0.75, y: 1, z: 0.77795446}
+      m_Extent: {x: 0.75, y: 1, z: 0.77795446}
+    hiddenInMenu: 0
+    allowedOnRooftop: 0
+    price: 150
+    mount: 0
+    footprintCells: {x: 1, y: 1}
+    useAuthoredOrigin: 1
+    modular: 1
+    connectionPoints:
+    - {x: -1.5, y: 1, z: 0.75}
+    - {x: 0, y: 1, z: 0.75}
+    connectionDirections:
+    - {x: -1, y: 0, z: 0}
+    - {x: 1, y: 0, z: 0}
+    occupiedVolumes:
+    - m_Center: {x: -0.75, y: 1, z: 0.77795446}
+      m_Extent: {x: 0.75, y: 1, z: 0.77795446}
+    guideFrontYaw: 0
+    guideAccessSides: 1
+    roomUse: 16
+    roomUseWeight: 1
+    doorway:
+      m_Center: {x: 0, y: 0, z: 0}
+      m_Extent: {x: 0, y: 0, z: 0}
+  - id: 9b6d68761bf61144a9f169dc7aeee312
+    title: Kitchen_cabinet_Corner
+    category: 1
+    prefab: {fileID: 7678067055224386585, guid: 9b6d68761bf61144a9f169dc7aeee312, type: 3}
+    bounds:
+      m_Center: {x: -1.25, y: 1, z: 1.25}
+      m_Extent: {x: 1.25, y: 1, z: 1.25}
+    hiddenInMenu: 0
+    allowedOnRooftop: 0
+    price: 150
+    mount: 0
+    footprintCells: {x: 1, y: 1}
+    useAuthoredOrigin: 1
+    modular: 1
+    connectionPoints:
+    - {x: -2.5, y: 1, z: 0.75}
+    - {x: -0.75, y: 1, z: 2.5}
+    connectionDirections:
+    - {x: -1, y: 0, z: 0}
+    - {x: 0, y: 0, z: 1}
+    occupiedVolumes:
+    - m_Center: {x: -1.25, y: 1, z: 0.75}
+      m_Extent: {x: 1.25, y: 1, z: 0.75}
+    - m_Center: {x: -0.75, y: 1, z: 2}
+      m_Extent: {x: 0.75, y: 1, z: 0.5}
+    guideFrontYaw: 0
+    guideAccessSides: 1
+    roomUse: 16
+    roomUseWeight: 1
+    doorway:
+      m_Center: {x: 0, y: 0, z: 0}
+      m_Extent: {x: 0, y: 0, z: 0}
+  - id: 08939d3b18430aa47b1406d4499d8cda
+    title: Kitchen_cabinet_1_alto
+    category: 1
+    prefab: {fileID: 5389250812547174826, guid: 08939d3b18430aa47b1406d4499d8cda, type: 3}
+    bounds:
+      m_Center: {x: -0.5, y: 4.549837, z: 0.77795446}
+      m_Extent: {x: 0.5, y: 0.8598366, z: 0.77795446}
+    hiddenInMenu: 0
+    allowedOnRooftop: 0
+    price: 150
+    mount: 0
+    footprintCells: {x: 1, y: 1}
+    useAuthoredOrigin: 1
+    modular: 1
+    connectionPoints:
+    - {x: -1, y: 4.5, z: 0.75}
+    - {x: 0, y: 4.5, z: 0.75}
+    connectionDirections:
+    - {x: -1, y: 0, z: 0}
+    - {x: 1, y: 0, z: 0}
+    occupiedVolumes:
+    - m_Center: {x: -0.5, y: 4.55, z: 0.77795446}
+      m_Extent: {x: 0.5, y: 0.8599999, z: 0.77795446}
+    guideFrontYaw: 0
+    guideAccessSides: 1
+    roomUse: 16
+    roomUseWeight: 1
+    doorway:
+      m_Center: {x: 0, y: 0, z: 0}
+      m_Extent: {x: 0, y: 0, z: 0}
+  - id: 8278f6ceb62e3c1448f30d87eea5b8b1
+    title: Kitchen_cabinet_1.5_alto
+    category: 1
+    prefab: {fileID: 8830570868172362977, guid: 8278f6ceb62e3c1448f30d87eea5b8b1, type: 3}
+    bounds:
+      m_Center: {x: -0.75, y: 4.549837, z: 0.77795446}
+      m_Extent: {x: 0.75, y: 0.8598366, z: 0.77795446}
+    hiddenInMenu: 0
+    allowedOnRooftop: 0
+    price: 150
+    mount: 0
+    footprintCells: {x: 1, y: 1}
+    useAuthoredOrigin: 1
+    modular: 1
+    connectionPoints:
+    - {x: -1.5, y: 4.5, z: 0.75}
+    - {x: 0, y: 4.5, z: 0.75}
+    connectionDirections:
+    - {x: -1, y: 0, z: 0}
+    - {x: 1, y: 0, z: 0}
+    occupiedVolumes:
+    - m_Center: {x: -0.75, y: 4.55, z: 0.77795446}
+      m_Extent: {x: 0.75, y: 0.8599999, z: 0.77795446}
+    guideFrontYaw: 0
+    guideAccessSides: 1
+    roomUse: 16
+    roomUseWeight: 1
+    doorway:
+      m_Center: {x: 0, y: 0, z: 0}
+      m_Extent: {x: 0, y: 0, z: 0}
+  - id: 53d2d887756cf6844b22c38f6b431861
+    title: Kitchen_cabinet_esquina_alto
+    category: 1
+    prefab: {fileID: 1084140388870023888, guid: 53d2d887756cf6844b22c38f6b431861, type: 3}
+    bounds:
+      m_Center: {x: -1.25, y: 4.5497503, z: 1.2500001}
+      m_Extent: {x: 1.25, y: 0.8597498, z: 1.2500001}
+    hiddenInMenu: 0
+    allowedOnRooftop: 0
+    price: 150
+    mount: 0
+    footprintCells: {x: 1, y: 1}
+    useAuthoredOrigin: 1
+    modular: 1
+    connectionPoints:
+    - {x: -2.5, y: 4.5, z: 0.75}
+    - {x: -0.75, y: 4.5, z: 2.5}
+    connectionDirections:
+    - {x: -1, y: 0, z: 0}
+    - {x: 0, y: 0, z: 1}
+    occupiedVolumes:
+    - m_Center: {x: -1.25, y: 4.55, z: 0.75}
+      m_Extent: {x: 1.25, y: 0.8599999, z: 0.75}
+    - m_Center: {x: -0.75, y: 4.55, z: 2}
+      m_Extent: {x: 0.75, y: 0.8599999, z: 0.5}
+    guideFrontYaw: 0
+    guideAccessSides: 1
+    roomUse: 16
     roomUseWeight: 1
     doorway:
       m_Center: {x: 0, y: 0, z: 0}

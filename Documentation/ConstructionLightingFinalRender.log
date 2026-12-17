@@ -1,0 +1,1105 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.3/staging' branch; Version is '6000.3.8f1 (1c7db571dde0) revision 1867189'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26200) Professional' Language: 'es' Physical Memory: 15750 MB
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-adm_mgarciajavier" at "2026-12-11T13:43:55.2258609Z"
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-11T13:43:55Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.3.8f1\Editor\Unity.exe
+-batchmode
+-force-d3d11
+-projectPath
+C:/Users/adm_mgarciajavier/Documents/Unity projects/Criminal-Game
+-executeMethod
+ConstructionSceneRegression.RenderFinal
+-quit
+-logFile
+C:/Users/adm_mgarciajavier/Documents/Unity projects/Criminal-Game/Documentation/ConstructionLightingFinalRender.log
+Successfully changed project path to: C:/Users/adm_mgarciajavier/Documents/Unity projects/Criminal-Game
+C:/Users/adm_mgarciajavier/Documents/Unity projects/Criminal-Game
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+Player connection [20396]  Target information:
+
+Player connection [20396]  * "[IP] 10.232.22.11 [Port] 55504 [Flags] 2 [Guid] 3425602545 [EditorId] 3425602545 [Version] 1048832 [Id] WindowsEditor(7,SEP02003ECP4) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [20396]  * "[IP] 169.254.83.107 [Port] 55504 [Flags] 2 [Guid] 3425602545 [EditorId] 3425602545 [Version] 1048832 [Id] WindowsEditor(7,SEP02003ECP4) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [20396] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [20396] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-15788" after 0.4 seconds.
+[Licensing::Module] Licensing is not yet initialized.
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.17.4+4293ba1
+  Session Id:              db9e4119a611451391409c8c1991e481
+  Correlation Id:          e2b570ace844e376c5bd04664eacdf0f
+  External correlation Id: 303537162731091276
+  Machine Id:              /vGJGymoPSYuLyiSLmM/5/OP03Q=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-adm_mgarciajavier" (connect: 0.00s, validation: 0.00s, handshake: 1.82s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-adm_mgarciajavier-notifications" at "2026-12-11T13:43:57.0524713Z"
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 6872099004708-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 1.84s
+[Licensing::Module] Licensing is initialized (took 1.07s).
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 7.57 ms, found 1 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.3.8f1 (1c7db571dde0)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.3.8f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/adm_mgarciajavier/Documents/Unity projects/Criminal-Game/Assets
+Forcing GfxDevice: Direct3D 11
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: AMD Radeon(TM) Graphics (ID=0x1638)
+    Vendor:   ATI
+    VRAM:     7875 MB
+    Driver:   31.0.21921.1000
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.3.8f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.3.8f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.3.8f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56788
+Using cacheserver namespaces - metadata:defaultmetadata, artifacts:defaultartifacts
+Using cacheserver namespaces - metadata:defaultmetadata, artifacts:defaultartifacts
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.8f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.004047 seconds.
+- Loaded All Assemblies, in  0.540 seconds
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.469 seconds
+Domain Reload Profiling: 1005ms
+	BeginReloadAssembly (252ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (16ms)
+	RebuildCommonClasses (38ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (56ms)
+	LoadAllAssembliesAndSetupDomain (177ms)
+		LoadAssemblies (232ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (173ms)
+			TypeCache.Refresh (171ms)
+				TypeCache.ScanAssembly (158ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (1ms)
+	FinalizeReload (470ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (428ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (48ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (90ms)
+			ProcessInitializeOnLoadAttributes (184ms)
+			ProcessInitializeOnLoadMethodAttributes (103ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+Package Manager log level set to [2]
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 61 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.ai.navigation@2.0.10 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.ai.navigation@c33a115e9883)
+    com.unity.collab-proxy@2.11.3 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.collab-proxy@e566cd3e7623)
+    com.unity.formats.fbx@5.1.5 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.formats.fbx@86d1698ebb13)
+    com.unity.ide.rider@3.0.39 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.ide.rider@4504839d03f7)
+    com.unity.ide.visualstudio@2.0.26 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.ide.visualstudio@a99d56dec63f)
+    com.unity.inputsystem@1.18.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.inputsystem@57d0e36f6123)
+    com.unity.postprocessing@3.5.1 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.postprocessing@4a41da475b74)
+    com.unity.timeline@1.8.10 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.timeline@7f8b2fb101b6)
+    com.unity.visualscripting@1.9.9 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.visualscripting@191c0d7e3b69)
+    com.unity.searcher@4.9.4 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.searcher@d45a78918735)
+    com.autodesk.fbx@5.1.3 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.autodesk.fbx@90432ec06ab5)
+    com.unity.burst@1.8.27 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.burst@973857688024)
+    com.unity.mathematics@1.3.3 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.mathematics@19a9377c4ffa)
+    com.unity.collections@2.6.2 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.collections@aea9d3bd5e19)
+    com.unity.nuget.mono-cecil@1.11.6 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff)
+    com.unity.test-framework.performance@3.2.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.test-framework.performance@0840f58e4562)
+  Built-in packages:
+    com.unity.multiplayer.center@1.0.1 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.multiplayer.center@f01f4ba8d00a)
+    com.unity.render-pipelines.universal@17.3.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.render-pipelines.universal@a6e30d1f59f5)
+    com.unity.shadergraph@17.3.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.shadergraph@d44b48771ebb)
+    com.unity.test-framework@1.6.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.test-framework@0b7a23ab2e1d)
+    com.unity.ugui@2.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.ugui@bb329a87fcdc)
+    com.unity.modules.accessibility@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.particlesystem@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.screencapture@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.terrain@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tilemap@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.ui@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.vr@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.vr)
+    com.unity.modules.wind@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.ext.nunit@2.0.5 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.ext.nunit@d8c07649098d)
+    com.unity.render-pipelines.core@17.3.0 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.render-pipelines.core@d6dfd1e235d5)
+    com.unity.render-pipelines.universal-config@17.0.3 (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Library\PackageCache\com.unity.render-pipelines.universal-config@8dc1aab4af1d)
+  Embedded packages:
+    com.rlabrecque.steamworks.net@file:C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Packages\com.rlabrecque.steamworks.net (location: C:\Users\adm_mgarciajavier\Documents\Unity projects\Criminal-Game\Packages\com.rlabrecque.steamworks.net)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.04 seconds
+Starting: C:\Program Files\Unity\Hub\Editor\6000.3.8f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/adm_mgarciajavier/Documents/Unity projects/Criminal-Game
+DisplayProgressbar: Compiling Scripts
+ExitCode: 0 Duration: 0s628ms
+[744/952    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+*** Tundra build success (0.52 seconds), 1 items updated, 952 evaluated
+AssetDatabase: script compilation time: 1.386536s
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  1.175 seconds
+Refreshing native plugins compatible for Editor in 8.69 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 6.06 ms, found 5 plugins.
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  3.094 seconds
+Domain Reload Profiling: 4260ms
+	BeginReloadAssembly (348ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (13ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (172ms)
+	RebuildCommonClasses (36ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (38ms)
+	LoadAllAssembliesAndSetupDomain (732ms)
+		LoadAssemblies (580ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (275ms)
+			TypeCache.Refresh (179ms)
+				TypeCache.ScanAssembly (168ms)
+			BuildScriptInfoCaches (80ms)
+			ResolveRequiredComponents (12ms)
+	FinalizeReload (3095ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (2676ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (24ms)
+			SetLoadedEditorAssemblies (5ms)
+			BeforeProcessingInitializeOnLoad (187ms)
+			ProcessInitializeOnLoadAttributes (2290ms)
+			ProcessInitializeOnLoadMethodAttributes (153ms)
+			AfterProcessingInitializeOnLoad (15ms)
+			EditorAssembliesLoaded (1ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (28ms)
+Start importing Packages/com.unity.render-pipelines.core/Tests/Editor/UnifiedRayTracing/TraceRays.urtshader using Guid(1142bbad8b9e8c44c83a9775ff120d37) (ScriptedImporter)Launched and connected shader compiler UnityShaderCompiler.exe after 0.05 seconds
+
+Compiling Ray Tracing Shader "TraceRays.urtshader", keywords = <no keywords>
+    finished in 0.03 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+ -> (artifact id: '711be5bd2aec212bc7f52fe41408d171') in 0.1630261 seconds
+Start importing Packages/com.unity.render-pipelines.universal/Runtime/RendererFeatures/SurfaceCacheGI/SurfaceCacheCore/RisEstimation.urtshader using Guid(713f6141bd66a134383b787f2eaa7c11) (ScriptedImporter)
+Compiling Ray Tracing Shader "RisEstimation.urtshader", keywords = <no keywords>
+    finished in 0.00 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+ -> (artifact id: '138b6ddd809598ee99efeedbba515d5d') in 0.0275502 seconds
+Start importing Packages/com.unity.render-pipelines.core/Editor/Lighting/ProbeVolume/RenderingLayerMask/TraceRenderingLayerMask.urtshader using Guid(94a070d33e408384bafc1dea4a565df9) (ScriptedImporter)
+Compiling Ray Tracing Shader "TraceRenderingLayerMask.urtshader", keywords = <no keywords>
+    finished in 0.00 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+ -> (artifact id: 'ae9ed0d17c428fa5d475a19beb4b638b') in 0.0252997 seconds
+Start importing Packages/com.unity.render-pipelines.universal/Runtime/RendererFeatures/SurfaceCacheGI/SurfaceCacheCore/UniformEstimation.urtshader using Guid(94a39d12848d8d64ca962a72b74e7c50) (ScriptedImporter)
+Compiling Ray Tracing Shader "UniformEstimation.urtshader", keywords = <no keywords>
+    finished in 0.00 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+ -> (artifact id: 'd3dc4aa72a88bdf174f365f7399c830a') in 0.018312 seconds
+Start importing Packages/com.unity.render-pipelines.core/Tests/Editor/UnifiedRayTracing/TraceTransparentRays.urtshader using Guid(6513c3b892e933c4f8d00c19d5c47532) (ScriptedImporter)
+Compiling Ray Tracing Shader "TraceTransparentRays.urtshader", keywords = <no keywords>
+    finished in 0.00 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+ -> (artifact id: '134aed3489688c5d7443737a8b82ef4a') in 0.0129804 seconds
+Start importing Packages/com.unity.render-pipelines.core/Editor/Lighting/ProbeVolume/DynamicGI/DynamicGISkyOcclusion.urtshader using Guid(5a2a534753fbdb44e96c3c78b5a6999d) (ScriptedImporter)
+Compiling Ray Tracing Shader "DynamicGISkyOcclusion.urtshader", keywords = <no keywords>
+    finished in 0.00 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+ -> (artifact id: '461705bc7692729cfd2d2238848b6419') in 0.0178108 seconds
+Start importing Packages/com.unity.render-pipelines.core/Tests/Editor/UnifiedRayTracing/TraceRaysAndFetchAttributes.urtshader using Guid(fbc59f55df2416344b008dc23753cae2) (ScriptedImporter)
+Compiling Ray Tracing Shader "TraceRaysAndFetchAttributes.urtshader", keywords = <no keywords>
+    finished in 0.00 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+ -> (artifact id: '67e914a91375aed09bcd09d6732c8b3c') in 0.0144204 seconds
+Start importing Packages/com.unity.render-pipelines.universal/Runtime/RendererFeatures/SurfaceCacheGI/SurfaceCacheCore/RestirCandidateTemporal.urtshader using Guid(ad3a9f9982f8c4f4a839a78955e78458) (ScriptedImporter)
+Compiling Ray Tracing Shader "RestirCandidateTemporal.urtshader", keywords = <no keywords>
+    finished in 0.00 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+ -> (artifact id: '9c5f82b1bec7d1e113aa7d907a3587c5') in 0.0176594 seconds
+Start importing Packages/com.unity.render-pipelines.core/Editor/Lighting/ProbeVolume/VirtualOffset/TraceVirtualOffset.urtshader using Guid(ff2cbab5da58bf04d82c5f34037ed123) (ScriptedImporter)
+Compiling Ray Tracing Shader "TraceVirtualOffset.urtshader", keywords = <no keywords>
+    finished in 0.00 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+ -> (artifact id: '6a26cbc95662ba5a0a572b51348960cd') in 0.0206266 seconds
+Refreshing native plugins compatible for Editor in 7.69 ms, found 5 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=9ee159a2bacb7fb439519b449cc6c4f3): Total: 7.331 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=12 ms, native=4155 ms
+		Asset DB Callback time: managed=354 ms, native=177 ms
+		Scripting: domain reloads=1, domain reload time=1175 ms, compile time=1389 ms, other=64 ms
+		Project Asset Count: scripts=1506, non-scripts=3486
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokeCustomDependenciesCallbacks: 0.001ms
+	InvokePackagesCallback: 52.216ms
+	ApplyChangesToAssetFolders: 0.920ms
+	Scan: 169.663ms
+	OnSourceAssetsModified: 0.004ms
+	CategorizeAssetsWithTransientArtifact: 92.637ms
+	ProcessAssetsWithTransientArtifactChanges: 87.887ms
+	CategorizeAssets: 80.889ms
+	ImportOutOfDateAssets: 3494.274ms (1728.460ms without children)
+		ImportManagerImport: 369.805ms (38.402ms without children)
+			ImportInProcess: 331.403ms
+		CompileScripts: 1389.111ms
+		ReloadNativeAssets: 0.068ms
+		UnloadImportedAssets: 2.027ms
+		ReloadImportedAssets: 2.935ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.413ms
+		InitializingProgressBar: 0.010ms
+		PostProcessAllAssetNotificationsAddChangedAssets: 0.001ms
+		OnDemandSchedulerStart: 0.443ms
+	PostProcessAllAssets: 474.586ms
+	Hotreload: 12.645ms
+	GatherAllCurrentPrimaryArtifactRevisions: 0.002ms
+	UnloadStreamsBegin: 2.671ms
+	PersistCurrentRevisions: 0.435ms
+	UnloadStreamsEnd: 0.002ms
+	GenerateScriptTypeHashes: 9.146ms
+	Untracked: 2861.730ms
+
+Application.AssetDatabase Initial Refresh End
+Scanning for USB devices : 5.435ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-Criminal Bussines
+Curl error 56: CONNECT tunnel failed, response 500
+Unloading 37 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6938 unused Assets / (8.5 MB). Loaded Objects now: 7782.
+Memory consumption went from 218.5 MB to 210.0 MB.
+Total: 13.405600 ms (FindLiveObjects: 1.071500 ms CreateObjectMapping: 0.675500 ms MarkObjects: 7.895200 ms  DeleteObjects: 3.761200 ms)
+
+Opening scene 'Assets/Scenes/10_World_City.unity'
+Unloading 183 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/10_World_City.unity'
+	Deserialize:            438.543 ms
+	Integration:            656.265 ms
+	Integration of assets:  70.347 ms
+	Thread Wait Time:       -0.011 ms
+	Total Operation Time:   1165.144 ms
+Unloading 3 unused Assets / (1.8 KB). Loaded Objects now: 21491.
+Memory consumption went from 290.4 MB to 290.4 MB.
+Total: 15.383100 ms (FindLiveObjects: 2.173100 ms CreateObjectMapping: 1.585400 ms MarkObjects: 11.543900 ms  DeleteObjects: 0.079000 ms)
+
+INSPECT_PLOT Solar_1 grid=(474.00, 101.00, 507.00) rooms=9 warning=
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ConstructionSceneRegression:Inspect () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:28)
+ConstructionSceneRegression:RenderLightingCore (string) (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:61)
+ConstructionSceneRegression:RenderFinal () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:58)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs Line: 28)
+
+INSPECT_ROOM floor=7 ceiling=14 type=Living min=(2.00, -22.00) max=(22.00, -2.00)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ConstructionSceneRegression:Inspect () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:29)
+ConstructionSceneRegression:RenderLightingCore (string) (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:61)
+ConstructionSceneRegression:RenderFinal () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:58)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs Line: 29)
+
+INSPECT_ROOM floor=7 ceiling=14 type=None min=(-2.00, -2.00) max=(22.00, 22.00)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ConstructionSceneRegression:Inspect () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:29)
+ConstructionSceneRegression:RenderLightingCore (string) (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:61)
+ConstructionSceneRegression:RenderFinal () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:58)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs Line: 29)
+
+INSPECT_ROOM floor=7 ceiling=14 type=Bathroom min=(-10.00, -10.00) max=(2.00, -2.00)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ConstructionSceneRegression:Inspect () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:29)
+ConstructionSceneRegression:RenderLightingCore (string) (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:61)
+ConstructionSceneRegression:RenderFinal () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:58)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs Line: 29)
+
+INSPECT_ROOM floor=7 ceiling=14 type=Bedroom min=(-14.00, -22.00) max=(2.00, -10.00)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ConstructionSceneRegression:Inspect () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:29)
+ConstructionSceneRegression:RenderLightingCore (string) (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:61)
+ConstructionSceneRegression:RenderFinal () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:58)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs Line: 29)
+
+INSPECT_ROOM floor=7 ceiling=14 type=Bedroom min=(-22.00, -22.00) max=(10.00, 22.00)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ConstructionSceneRegression:Inspect () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:29)
+ConstructionSceneRegression:RenderLightingCore (string) (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:61)
+ConstructionSceneRegression:RenderFinal () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:58)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs Line: 29)
+
+INSPECT_ROOM floor=0 ceiling=7 type=Shop min=(-22.00, -22.00) max=(22.00, 10.00)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ConstructionSceneRegression:Inspect () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:29)
+ConstructionSceneRegression:RenderLightingCore (string) (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:61)
+ConstructionSceneRegression:RenderFinal () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:58)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs Line: 29)
+
+INSPECT_ROOM floor=0 ceiling=7 type=None min=(-2.00, 10.00) max=(22.00, 22.00)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ConstructionSceneRegression:Inspect () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:29)
+ConstructionSceneRegression:RenderLightingCore (string) (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:61)
+ConstructionSceneRegression:RenderFinal () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:58)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs Line: 29)
+
+INSPECT_ROOM floor=0 ceiling=7 type=None min=(-22.00, 10.00) max=(-2.00, 22.00)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ConstructionSceneRegression:Inspect () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:29)
+ConstructionSceneRegression:RenderLightingCore (string) (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:61)
+ConstructionSceneRegression:RenderFinal () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:58)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs Line: 29)
+
+INSPECT_ROOM floor=14 ceiling=21 type=None min=(-22.00, -22.00) max=(22.00, 22.00)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ConstructionSceneRegression:Inspect () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:29)
+ConstructionSceneRegression:RenderLightingCore (string) (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:61)
+ConstructionSceneRegression:RenderFinal () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:58)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs Line: 29)
+
+INSPECT_FURNITURE 79f5a19a3071f71468866210575f7410 use=Bathroom pos=(-6.00, 6.64, -9.40)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ConstructionSceneRegression:Inspect () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:33)
+ConstructionSceneRegression:RenderLightingCore (string) (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:61)
+ConstructionSceneRegression:RenderFinal () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:58)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs Line: 33)
+
+INSPECT_FURNITURE 2b859df46f2fa5948854603f81521828 use=Shop pos=(-21.30, 0.01, -6.00)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ConstructionSceneRegression:Inspect () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:33)
+ConstructionSceneRegression:RenderLightingCore (string) (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:61)
+ConstructionSceneRegression:RenderFinal () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:58)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs Line: 33)
+
+INSPECT_FURNITURE d9a7cd68f6dd0364ab6cbed3bcf45121 use=Bedroom pos=(-10.00, 7.01, -14.00)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ConstructionSceneRegression:Inspect () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:33)
+ConstructionSceneRegression:RenderLightingCore (string) (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:61)
+ConstructionSceneRegression:RenderFinal () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:58)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs Line: 33)
+
+INSPECT_FURNITURE 2b859df46f2fa5948854603f81521828 use=Shop pos=(6.00, 0.01, 9.30)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ConstructionSceneRegression:Inspect () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:33)
+ConstructionSceneRegression:RenderLightingCore (string) (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:61)
+ConstructionSceneRegression:RenderFinal () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:58)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs Line: 33)
+
+INSPECT_FURNITURE cbb405c88e00dc147b0e4456c3c0de2c use=Shop pos=(-14.00, 0.01, -10.00)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ConstructionSceneRegression:Inspect () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:33)
+ConstructionSceneRegression:RenderLightingCore (string) (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:61)
+ConstructionSceneRegression:RenderFinal () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:58)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs Line: 33)
+
+INSPECT_FURNITURE d9a7cd68f6dd0364ab6cbed3bcf45121 use=Bedroom pos=(-22.00, 7.01, -18.00)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ConstructionSceneRegression:Inspect () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:33)
+ConstructionSceneRegression:RenderLightingCore (string) (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:61)
+ConstructionSceneRegression:RenderFinal () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:58)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs Line: 33)
+
+INSPECT_FURNITURE cbb405c88e00dc147b0e4456c3c0de2c use=Shop pos=(10.00, 0.01, -18.00)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ConstructionSceneRegression:Inspect () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:33)
+ConstructionSceneRegression:RenderLightingCore (string) (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:61)
+ConstructionSceneRegression:RenderFinal () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:58)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs Line: 33)
+
+INSPECT_FURNITURE 2b859df46f2fa5948854603f81521828 use=Shop pos=(-21.30, 0.01, 10.00)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ConstructionSceneRegression:Inspect () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:33)
+ConstructionSceneRegression:RenderLightingCore (string) (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:61)
+ConstructionSceneRegression:RenderFinal () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:58)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs Line: 33)
+
+INSPECT_FURNITURE 2b859df46f2fa5948854603f81521828 use=Shop pos=(-21.30, 0.01, 2.00)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ConstructionSceneRegression:Inspect () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:33)
+ConstructionSceneRegression:RenderLightingCore (string) (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:61)
+ConstructionSceneRegression:RenderFinal () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:58)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs Line: 33)
+
+INSPECT_FURNITURE cbb405c88e00dc147b0e4456c3c0de2c use=Shop pos=(10.00, 0.01, -10.00)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ConstructionSceneRegression:Inspect () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:33)
+ConstructionSceneRegression:RenderLightingCore (string) (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:61)
+ConstructionSceneRegression:RenderFinal () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:58)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs Line: 33)
+
+INSPECT_FURNITURE 2b859df46f2fa5948854603f81521828 use=Shop pos=(-2.00, 0.01, 9.30)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ConstructionSceneRegression:Inspect () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:33)
+ConstructionSceneRegression:RenderLightingCore (string) (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:61)
+ConstructionSceneRegression:RenderFinal () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:58)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs Line: 33)
+
+INSPECT_FURNITURE 1ae48a29825a5f84485307b745b0bbdf use=Bathroom pos=(-10.00, 7.02, -2.00)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ConstructionSceneRegression:Inspect () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:33)
+ConstructionSceneRegression:RenderLightingCore (string) (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:61)
+ConstructionSceneRegression:RenderFinal () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:58)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs Line: 33)
+
+INSPECT_FURNITURE cbb405c88e00dc147b0e4456c3c0de2c use=Shop pos=(-2.00, 0.01, -10.00)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ConstructionSceneRegression:Inspect () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:33)
+ConstructionSceneRegression:RenderLightingCore (string) (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:61)
+ConstructionSceneRegression:RenderFinal () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:58)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs Line: 33)
+
+INSPECT_FURNITURE a3cd32c6e62b6af4f9da7546452734dd use=Bathroom pos=(-2.00, 7.01, -9.95)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ConstructionSceneRegression:Inspect () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:33)
+ConstructionSceneRegression:RenderLightingCore (string) (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:61)
+ConstructionSceneRegression:RenderFinal () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:58)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs Line: 33)
+
+INSPECT_FURNITURE 7b27343617cd5934cb5cf5a2c3de7459 use=Shop pos=(10.00, 0.01, -1.30)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ConstructionSceneRegression:Inspect () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:33)
+ConstructionSceneRegression:RenderLightingCore (string) (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:61)
+ConstructionSceneRegression:RenderFinal () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:58)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs Line: 33)
+
+INSPECT_FURNITURE 6c0a14b8019d80946a0586b61a032ac1 use=Living pos=(13.75, 7.01, -14.00)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ConstructionSceneRegression:Inspect () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:33)
+ConstructionSceneRegression:RenderLightingCore (string) (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:61)
+ConstructionSceneRegression:RenderFinal () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:58)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs Line: 33)
+
+INSPECT_FURNITURE cbb405c88e00dc147b0e4456c3c0de2c use=Shop pos=(-14.00, 0.01, -18.00)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ConstructionSceneRegression:Inspect () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:33)
+ConstructionSceneRegression:RenderLightingCore (string) (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:61)
+ConstructionSceneRegression:RenderFinal () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:58)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs Line: 33)
+
+INSPECT_FURNITURE cbb405c88e00dc147b0e4456c3c0de2c use=Shop pos=(-2.00, 0.01, -18.00)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ConstructionSceneRegression:Inspect () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:33)
+ConstructionSceneRegression:RenderLightingCore (string) (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:61)
+ConstructionSceneRegression:RenderFinal () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:58)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs Line: 33)
+
+INSPECT_FURNITURE 2b859df46f2fa5948854603f81521828 use=Shop pos=(-21.30, 0.01, -14.00)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ConstructionSceneRegression:Inspect () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:33)
+ConstructionSceneRegression:RenderLightingCore (string) (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:61)
+ConstructionSceneRegression:RenderFinal () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:58)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs Line: 33)
+
+INSPECT_LIGHT Luz_Fria_Real type=Spot pos=(466.00, 107.75, 523.00) color=RGBA(0.780, 0.880, 1.000, 1.000) angle=120 range=18 shadow=Soft bias=0,01 normal=0,02 pipeline=False tier=1
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ConstructionSceneRegression:Inspect () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:39)
+ConstructionSceneRegression:RenderLightingCore (string) (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:61)
+ConstructionSceneRegression:RenderFinal () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:58)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs Line: 39)
+
+INSPECT_LIGHT Directional Light type=Directional pos=(0.00, 3.00, 0.00) color=RGBA(1.000, 0.957, 0.839, 1.000) angle=30 range=10 shadow=Hard bias=0 normal=0 pipeline=False tier=2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ConstructionSceneRegression:Inspect () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:39)
+ConstructionSceneRegression:RenderLightingCore (string) (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:61)
+ConstructionSceneRegression:RenderFinal () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:58)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs Line: 39)
+
+INSPECT_LIGHT Luz_Fria_Real type=Spot pos=(482.00, 107.75, 511.00) color=RGBA(0.780, 0.880, 1.000, 1.000) angle=120 range=18 shadow=Soft bias=0,01 normal=0,02 pipeline=False tier=1
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ConstructionSceneRegression:Inspect () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:39)
+ConstructionSceneRegression:RenderLightingCore (string) (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:61)
+ConstructionSceneRegression:RenderFinal () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:58)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs Line: 39)
+
+INSPECT_LIGHT Luz_Real_2 (1) type=Spot pos=(495.28, 111.19, 479.61) color=RGBA(0.015, 1.000, 0.060, 1.000) angle=100 range=8 shadow=Soft bias=0,01 normal=0,02 pipeline=False tier=0
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ConstructionSceneRegression:Inspect () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:39)
+ConstructionSceneRegression:RenderLightingCore (string) (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:61)
+ConstructionSceneRegression:RenderFinal () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:58)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs Line: 39)
+
+INSPECT_LIGHT Luz_Fria_Real type=Spot pos=(470.00, 107.75, 511.00) color=RGBA(0.780, 0.880, 1.000, 1.000) angle=120 range=18 shadow=Soft bias=0,01 normal=0,02 pipeline=False tier=1
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ConstructionSceneRegression:Inspect () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:39)
+ConstructionSceneRegression:RenderLightingCore (string) (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:61)
+ConstructionSceneRegression:RenderFinal () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:58)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs Line: 39)
+
+INSPECT_LIGHT Luz_Fria_Real type=Spot pos=(490.00, 107.75, 523.00) color=RGBA(0.780, 0.880, 1.000, 1.000) angle=120 range=18 shadow=Soft bias=0,01 normal=0,02 pipeline=False tier=1
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ConstructionSceneRegression:Inspect () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:39)
+ConstructionSceneRegression:RenderLightingCore (string) (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:61)
+ConstructionSceneRegression:RenderFinal () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:58)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs Line: 39)
+
+INSPECT_LIGHT Luz_Fria_Real type=Spot pos=(490.00, 114.75, 523.00) color=RGBA(0.780, 0.880, 1.000, 1.000) angle=120 range=18 shadow=Soft bias=0,01 normal=0,02 pipeline=False tier=1
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ConstructionSceneRegression:Inspect () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:39)
+ConstructionSceneRegression:RenderLightingCore (string) (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:61)
+ConstructionSceneRegression:RenderFinal () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:58)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs Line: 39)
+
+INSPECT_LIGHT Luz_Real_4 type=Spot pos=(501.41, 105.35, 479.62) color=RGBA(1.000, 0.015, 0.008, 1.000) angle=100 range=8 shadow=Soft bias=0,01 normal=0,02 pipeline=False tier=0
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ConstructionSceneRegression:Inspect () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:39)
+ConstructionSceneRegression:RenderLightingCore (string) (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:61)
+ConstructionSceneRegression:RenderFinal () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:58)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs Line: 39)
+
+INSPECT_LIGHT Luz_Real_4 (2) type=Spot pos=(501.10, 105.45, 480.01) color=RGBA(1.000, 0.015, 0.008, 1.000) angle=100 range=8 shadow=Soft bias=0,01 normal=0,02 pipeline=False tier=0
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ConstructionSceneRegression:Inspect () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:39)
+ConstructionSceneRegression:RenderLightingCore (string) (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:61)
+ConstructionSceneRegression:RenderFinal () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:58)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs Line: 39)
+
+INSPECT_LIGHT Luz_Real_3 type=Spot pos=(501.41, 104.75, 479.62) color=RGBA(1.000, 0.380, 0.008, 1.000) angle=100 range=8 shadow=Soft bias=0,01 normal=0,02 pipeline=False tier=0
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ConstructionSceneRegression:Inspect () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:39)
+ConstructionSceneRegression:RenderLightingCore (string) (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:61)
+ConstructionSceneRegression:RenderFinal () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:58)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs Line: 39)
+
+INSPECT_LIGHT Luz_Fria_Real type=Spot pos=(458.00, 107.75, 491.00) color=RGBA(0.780, 0.880, 1.000, 1.000) angle=120 range=18 shadow=Soft bias=0,01 normal=0,02 pipeline=False tier=1
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ConstructionSceneRegression:Inspect () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:39)
+ConstructionSceneRegression:RenderLightingCore (string) (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:61)
+ConstructionSceneRegression:RenderFinal () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:58)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs Line: 39)
+
+INSPECT_LIGHT Luz_Fria_Real type=Spot pos=(470.00, 114.75, 499.00) color=RGBA(0.780, 0.880, 1.000, 1.000) angle=120 range=18 shadow=Soft bias=0,01 normal=0,02 pipeline=False tier=1
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ConstructionSceneRegression:Inspect () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:39)
+ConstructionSceneRegression:RenderLightingCore (string) (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:61)
+ConstructionSceneRegression:RenderFinal () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:58)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs Line: 39)
+
+INSPECT_LIGHT Luz_Real_2 type=Spot pos=(501.41, 104.29, 479.62) color=RGBA(0.015, 1.000, 0.060, 1.000) angle=100 range=8 shadow=Soft bias=0,01 normal=0,02 pipeline=False tier=0
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ConstructionSceneRegression:Inspect () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:39)
+ConstructionSceneRegression:RenderLightingCore (string) (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:61)
+ConstructionSceneRegression:RenderFinal () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:58)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs Line: 39)
+
+INSPECT_LIGHT Luz_Fria_Real type=Spot pos=(490.00, 114.75, 511.00) color=RGBA(0.780, 0.880, 1.000, 1.000) angle=120 range=18 shadow=Soft bias=0,01 normal=0,02 pipeline=False tier=1
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ConstructionSceneRegression:Inspect () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:39)
+ConstructionSceneRegression:RenderLightingCore (string) (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:61)
+ConstructionSceneRegression:RenderFinal () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:58)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs Line: 39)
+
+INSPECT_LIGHT Luz_Real_2 (2) type=Spot pos=(501.10, 104.39, 480.01) color=RGBA(0.015, 1.000, 0.060, 1.000) angle=100 range=8 shadow=Soft bias=0,01 normal=0,02 pipeline=False tier=0
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ConstructionSceneRegression:Inspect () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:39)
+ConstructionSceneRegression:RenderLightingCore (string) (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:61)
+ConstructionSceneRegression:RenderFinal () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:58)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs Line: 39)
+
+INSPECT_LIGHT Luz_Real_3 (1) type=Spot pos=(495.28, 111.65, 479.61) color=RGBA(1.000, 0.380, 0.008, 1.000) angle=100 range=8 shadow=Soft bias=0,01 normal=0,02 pipeline=False tier=0
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ConstructionSceneRegression:Inspect () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:39)
+ConstructionSceneRegression:RenderLightingCore (string) (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:61)
+ConstructionSceneRegression:RenderFinal () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:58)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs Line: 39)
+
+INSPECT_LIGHT Luz_Real_4 (1) type=Spot pos=(495.28, 112.25, 479.61) color=RGBA(1.000, 0.015, 0.008, 1.000) angle=100 range=8 shadow=Soft bias=0,01 normal=0,02 pipeline=False tier=0
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ConstructionSceneRegression:Inspect () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:39)
+ConstructionSceneRegression:RenderLightingCore (string) (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:61)
+ConstructionSceneRegression:RenderFinal () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:58)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs Line: 39)
+
+INSPECT_LIGHT Luz_Fria_Real type=Spot pos=(458.00, 107.75, 511.00) color=RGBA(0.780, 0.880, 1.000, 1.000) angle=120 range=18 shadow=Soft bias=0,01 normal=0,02 pipeline=False tier=1
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ConstructionSceneRegression:Inspect () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:39)
+ConstructionSceneRegression:RenderLightingCore (string) (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:61)
+ConstructionSceneRegression:RenderFinal () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:58)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs Line: 39)
+
+INSPECT_LIGHT Luz_Fria_Real type=Spot pos=(486.00, 114.75, 495.00) color=RGBA(0.780, 0.880, 1.000, 1.000) angle=120 range=18 shadow=Soft bias=0,01 normal=0,02 pipeline=False tier=1
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ConstructionSceneRegression:Inspect () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:39)
+ConstructionSceneRegression:RenderLightingCore (string) (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:61)
+ConstructionSceneRegression:RenderFinal () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:58)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs Line: 39)
+
+INSPECT_LIGHT Luz_Fria_Real type=Spot pos=(458.00, 107.75, 523.00) color=RGBA(0.780, 0.880, 1.000, 1.000) angle=120 range=18 shadow=Soft bias=0,01 normal=0,02 pipeline=False tier=1
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ConstructionSceneRegression:Inspect () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:39)
+ConstructionSceneRegression:RenderLightingCore (string) (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:61)
+ConstructionSceneRegression:RenderFinal () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:58)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs Line: 39)
+
+INSPECT_LIGHT Luz_Fria_Real type=Spot pos=(470.00, 114.75, 491.00) color=RGBA(0.780, 0.880, 1.000, 1.000) angle=120 range=18 shadow=Soft bias=0,01 normal=0,02 pipeline=False tier=1
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ConstructionSceneRegression:Inspect () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:39)
+ConstructionSceneRegression:RenderLightingCore (string) (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:61)
+ConstructionSceneRegression:RenderFinal () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:58)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs Line: 39)
+
+INSPECT_LIGHT Luz_Fria_Real type=Spot pos=(482.00, 107.75, 491.00) color=RGBA(0.780, 0.880, 1.000, 1.000) angle=120 range=18 shadow=Soft bias=0,01 normal=0,02 pipeline=False tier=1
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ConstructionSceneRegression:Inspect () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:39)
+ConstructionSceneRegression:RenderLightingCore (string) (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:61)
+ConstructionSceneRegression:RenderFinal () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:58)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs Line: 39)
+
+INSPECT_LIGHT Luz_Fria_Real type=Spot pos=(470.00, 107.75, 491.00) color=RGBA(0.780, 0.880, 1.000, 1.000) angle=120 range=18 shadow=Soft bias=0,01 normal=0,02 pipeline=False tier=1
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ConstructionSceneRegression:Inspect () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:39)
+ConstructionSceneRegression:RenderLightingCore (string) (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:61)
+ConstructionSceneRegression:RenderFinal () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:58)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs Line: 39)
+
+INSPECT_LIGHT Moon type=Directional pos=(-1.15, 4.93, 1.99) color=RGBA(0.550, 0.680, 1.000, 1.000) angle=30 range=10 shadow=None bias=0,05 normal=0,4 pipeline=True tier=2
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ConstructionSceneRegression:Inspect () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:39)
+ConstructionSceneRegression:RenderLightingCore (string) (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:61)
+ConstructionSceneRegression:RenderFinal () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:58)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs Line: 39)
+
+SCENE_INSPECTION_OK
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ConstructionSceneRegression:Inspect () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:41)
+ConstructionSceneRegression:RenderLightingCore (string) (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:61)
+ConstructionSceneRegression:RenderFinal () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:58)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs Line: 41)
+
+CONSTRUCTION_LIGHTING_RENDER_OK
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ConstructionSceneRegression:RenderLightingCore (string) (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:87)
+ConstructionSceneRegression:RenderFinal () (at Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs:58)
+
+(Filename: Assets/Scripts/Construction/Tools/Validation/ConstructionSceneRegression.cs Line: 87)
+
+Batchmode quit successfully invoked - shutting down!
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input System polling thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-adm_mgarciajavier-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-adm_mgarciajavier channel disconnected successfully.
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+Exiting batchmode successfully now!
+Exiting without the bug reporter. Application will terminate with return code 0

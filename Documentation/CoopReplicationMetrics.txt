@@ -1,0 +1,5 @@
+Synthetic fixture: 5000 construction records
+Full state JSON UTF-8 bytes: 2667753
+One paint delta JSON UTF-8 bytes: 593
+Idle updates: 100, state packets: 0
+No real Steam latency/FPS measurement.

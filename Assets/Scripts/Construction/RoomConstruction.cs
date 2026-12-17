@@ -41,7 +41,18 @@ namespace JuegoCriminal.Construction
         // opening changes (including intentionally deleted floors and stairs).
         readonly Dictionary<string,(string signature,List<List<Vector2>> missing)> coverageCache=new();
         readonly HashSet<string> rebuiltRoofs=new();
-        public static void MarkDirty(){unchecked{revision++;}}
+        public static void MarkDirty(){unchecked{revision++;}BuildDeletionLedger.MarkChanged();}
+        // Feet can rest a few millimetres below a floor collider. Tolerances
+        // between two storeys must prefer the upper floor, not list order.
+        public Room At(Vector3 world)
+        {
+            if(!plot)plot=GetComponent<BuildPlot>();
+            var point=plot.Grid.InverseTransformPoint(world);Room found=null;
+            foreach(var room in rooms)
+                if(room.shape!=null && point.y>=room.floor-.25f && point.y<room.ceiling &&
+                    (found==null || room.floor>found.floor) && room.shape.Contains(new Vector2(point.x,point.z)))found=room;
+            return found;
+        }
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]static void ResetRevision()=>revision=0;
         void OnEnable(){plot=GetComponent<BuildPlot>();observed=-1;observedGeometry=-1;}
         void OnDisable(){CancelPending();foreach(var go in reflections.Values)Remove(go);reflections.Clear();}

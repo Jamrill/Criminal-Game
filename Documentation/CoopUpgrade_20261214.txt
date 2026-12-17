@@ -1,0 +1,63 @@
+Cooperativo: sincronizacion incremental y autoridad - 14/12/2026
+
+Implementacion
+- Protocolo de lobby 2: anfitrion e invitados deben usar esta misma version.
+- Estado completo al entrar o pedir resincronizacion. Actualizaciones normales
+  con revisiones consecutivas y solo secciones/piezas modificadas.
+- Demoliciones transmitidas como bajas persistentes; actualizaciones duplicadas
+  ignoradas; un salto de revision pide estado completo al anfitrion.
+- Se conserva la compresion y fragmentacion acotada existentes. Los envios
+  fiables fallidos permanecen en cola. Las peticiones de entrada ya no se
+  pierden cuando otra transferencia esta en curso.
+- Reutilizacion del indice de construccion mientras no cambie su revision.
+  Sin invitados no se captura el mundo para la red. Con invitados, la captura
+  rutinaria no busca avatares ni recaptura edificios sin cambios.
+- Metadatos de jugadores/banco/organizacion y estado de impresoras se comparan
+  por separado. El mercado transmite el cambio de dia, no cada fraccion de hora;
+  solo el anfitrion avanza ese reloj. Los mensajes de posicion siguen separados.
+- Mensaje pequeno de presencia cada cinco segundos para mantener la conexion
+  aunque no haya cambios de estado. Sin escrituras repetidas de preferencias.
+- El invitado acumula cambios recibidos durante la carga y los aplica despues;
+  reutiliza referencias de servicios por escena y actualiza las secciones
+  afectadas. Una pintura no reconstruye paredes, colliders ni habitaciones.
+- El inicio del anfitrion no captura la escena del menu como si fuese el mundo.
+
+Autoridad de construccion
+- Pintar solicita una accion al anfitrion: comprueba jugador, solar, presencia
+  dentro del solar, propiedad/permisos, objeto existente, superficies y acabado.
+  El invitado no confirma el cambio localmente antes de recibir el estado.
+- Sustitucion simple reutiliza WallReconfiguration: soporte, ocupacion,
+  limites, puertas instaladas, permisos, coste real y aplicacion transaccional.
+- Rechazo de metadatos de suelo/entrada inyectados por clientes, rotaciones
+  invalidas y tramos solapados dentro de un mismo lote de paredes.
+- El precio y los reembolsos se calculan con el catalogo del anfitrion.
+
+Pruebas locales
+- CoopValidation.Upgrade: replicacion, autoridad, transporte comprimido,
+  inventarios y compilacion StandaloneWindows64.
+- Fixture de 5000 piezas: JSON completo de protocolo = 2667753 bytes;
+  delta de pintura de una pieza = 593 bytes (ambos antes de compresion).
+- 100 comprobaciones sin modificaciones, con reloj avanzando dentro del mismo
+  dia: cero paquetes de estado y reutilizacion del indice de edificios.
+- Entrada tardia, bajas, duplicados, hueco de revisiones y recuperacion completa;
+  dinero individual, banco compartido, impresoras y cambio de dia del mercado.
+- Rechazos por permisos, identidad/acabado inexistentes, estar fuera del solar,
+  espacio ocupado, falta de soporte, unidades sin resolver y lotes solapados.
+- Pintura repetida idempotente y aplicacion de pintura sin cambiar la geometria.
+
+Limites y comprobacion manual pendiente
+- No se ha probado una conexion real entre dos equipos/cuentas Steam, ni medido
+  latencia o FPS de red. Las cifras anteriores son de la fixture local.
+- Cuando cambia la construccion, el anfitrion todavia recaptura e indexa el
+  conjunto de esa escena para determinar las diferencias. Se elimina ese coste
+  en reposo y el reenvio/restauracion completa periodica, no todo coste de captura.
+- Los estados completos grandes siguen requiriendo trabajo al entrar/resincronizar.
+- Probar: anfitrion empieza solo, invitado entra mas tarde, ambos pintan y
+  sustituyen, venden paredes, consultan banco/inventarios, salen y vuelven a
+  entrar. Verificar que no reaparecen piezas vendidas y no se cobra dos veces.
+- No se han modificado partidas guardadas ni escenas/prefabs en esta tarea.
+
+Inventario
+- InventarioScripts_20261214.txt contiene los 288 archivos .cs actuales de Assets:
+  130 propios de juego, 46 herramientas de editor, 75 pruebas/diagnosticos y
+  37 externos. Packages y Library quedan fuera del recuento.

@@ -87,8 +87,13 @@ namespace JuegoCriminal.Construction
                 if(Application.isPlaying)Destroy(oldPatch);else DestroyImmediate(oldPatch);
             }
             WallTopology.MarkDirty();
-            if (finish>=0 && finish<catalog.finishes.Length)
-                foreach(var surface in GetComponentsInChildren<BuildSurface>(true)) surface.Apply(catalog.finishes[finish]);
+            ApplyFinish(catalog,finish);
+        }
+        internal void ApplyFinish(BuildCatalog catalog,int value)
+        {
+            finish=value;
+            if(finish>=0 && finish<catalog.finishes.Length)
+                foreach(var surface in GetComponentsInChildren<BuildSurface>(true))surface.Apply(catalog.finishes[finish]);
         }
     }
 }

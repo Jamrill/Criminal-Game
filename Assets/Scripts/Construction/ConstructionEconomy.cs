@@ -112,24 +112,35 @@ namespace JuegoCriminal.Construction
             if(!item || item.deleted || item.ProtectedFloor || next==null || !Owns(item.GetComponentInParent<BuildPlot>(),money))return false;
             var old=catalog.Find(item.definitionId);
             if(old==null)return false;
-            if(!ConstructionPermissions.CanEdit(item,money.GetComponent<PropertyService>()))return false;
-            var proposed=item.Capture();proposed.definitionId=next.id;
-            if(!ConstructionPermissions.CanEdit(item.GetComponentInParent<BuildPlot>(),proposed,money.GetComponent<PropertyService>()))return false;
-            int difference=catalog.Cost(next)-catalog.Cost(old);
-            if(difference>0 && !money.TrySpend(difference))return false;
-            var record=item.Capture();record.definitionId=next.id;
-            var replacement=ConstructionPersistence.Spawn(catalog,record,true,item.gameObject.scene);
-            if(!replacement)
+            // Conversions use the same host-side geometry/door/support checks as
+            // the interactive wall tool. Do not trust a client's replacement pose.
+            if(item.GetComponent<WallTopology>())
             {
-                if(difference>0)money.AddMoney(difference);
-                return false;
+                if(!next.prefab || !next.prefab.GetComponent<WallTopology>())return false;
+                var plan=new WallChangePlan{plot=item.GetComponentInParent<BuildPlot>()};
+                plan.removed.Add(item);
+                var wallRecord=item.Capture();wallRecord.definitionId=next.id;
+                wallRecord.scale=next.prefab.transform.localScale;
+                plan.added.Add(wallRecord);
+                return WallReconfiguration.Apply(plan,catalog,money,out _);
             }
-            item.deleted=true; // Exclude the old instance immediately, before deferred Destroy.
-            item.persistentId=string.Empty;
-            item.gameObject.SetActive(false);
-            if(Application.isPlaying)Object.Destroy(item.gameObject);else Object.DestroyImmediate(item.gameObject);
-            if(difference<0)money.AddMoney(-difference);
-            WallTopology.MarkDirty();
+            // This route is for wall conversion, not replacing an arbitrary
+            // object with a floor, stair or main entrance at a forged anchor.
+            return false;
+        }
+
+        public static bool Paint(BuildCatalog catalog,PlacedBuildObject item,int finish,EconomyService money)
+        {
+            if(JuegoCriminal.Networking.SteamCoopSession.IsGuest)
+                return item && JuegoCriminal.Networking.CoopWorldCommands.Send(new(){operation="paint",plot=item.propertyId,target=item.persistentId,finish=finish});
+            if(!catalog || !item || item.deleted || !money || finish<0 || finish>=catalog.finishes.Length || !catalog.finishes[finish])return false;
+            var plot=item.GetComponentInParent<BuildPlot>();
+            if(!plot || plot.catalog!=catalog || !Owns(plot,money) || !ConstructionPermissions.CanEdit(item,money.GetComponent<PropertyService>()))return false;
+            var surfaces=item.GetComponentsInChildren<BuildSurface>(true);
+            if(!surfaces.Any(s=>s.slots.Any(slot=>slot.renderer && slot.index>=0 && slot.index<slot.renderer.sharedMaterials.Length)))return false;
+            if(item.finish==finish)return true;
+            item.ApplyFinish(catalog,finish);
+            BuildDeletionLedger.MarkChanged();
             return true;
         }
     }

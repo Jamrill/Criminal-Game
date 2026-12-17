@@ -9,7 +9,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1063887886064225998}
-  - component: {fileID: 4206076217473182024}
   - component: {fileID: 7739135396657911935}
   m_Layer: 0
   m_Name: Bathtub
@@ -34,27 +33,6 @@ Transform:
   - {fileID: 7075067591722932831}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!65 &4206076217473182024
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7346159983940500464}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 7.3999996, y: 1.7633277, z: 3.4000003}
-  m_Center: {x: 4.0049095, y: 0.8727748, z: 1.9999994}
 --- !u!205 &7739135396657911935
 LODGroup:
   m_ObjectHideFlags: 0
@@ -63,13 +41,13 @@ LODGroup:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7346159983940500464}
   serializedVersion: 2
-  m_LocalReferencePoint: {x: 4.0049095, y: 0.8727748, z: 1.9999994}
+  m_LocalReferencePoint: {x: 4.0049095, y: 0.8772193, z: 1.9999994}
   m_Size: 7.3999996
   m_FadeMode: 0
   m_AnimateCrossFading: 0
   m_LastLODIsBillboard: 0
   m_LODs:
-  - screenRelativeHeight: 0.2
+  - screenRelativeHeight: 0.18
     fadeTransitionWidth: 0
     renderers:
     - renderer: {fileID: 8242885437234471216}
@@ -88,7 +66,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 64c0b641801cf1c45929f4383bef8801, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 64c0b641801cf1c45929f4383bef8801, type: 3}
       propertyPath: m_LocalPosition.y
@@ -108,11 +86,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 64c0b641801cf1c45929f4383bef8801, type: 3}
       propertyPath: m_LocalRotation.y
-      value: -0
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 64c0b641801cf1c45929f4383bef8801, type: 3}
       propertyPath: m_LocalRotation.z
-      value: -0
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 64c0b641801cf1c45929f4383bef8801, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -127,9 +105,13 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -7511558181221131132, guid: 64c0b641801cf1c45929f4383bef8801, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: bd5c7a55db27d7148961ed86e19867f1, type: 2}
+    - target: {fileID: -7511558181221131132, guid: 64c0b641801cf1c45929f4383bef8801, type: 3}
       propertyPath: 'm_Materials.Array.data[1]'
       value: 
-      objectReference: {fileID: 2100000, guid: b53e315f2f55f4d448b51ad17357ad61, type: 2}
+      objectReference: {fileID: 2100000, guid: b71490f824bb4d04aa41be610aae0002, type: 2}
     - target: {fileID: 919132149155446097, guid: 64c0b641801cf1c45929f4383bef8801, type: 3}
       propertyPath: m_Name
       value: bathtub
@@ -137,11 +119,18 @@ PrefabInstance:
     - target: {fileID: 4686003214603494390, guid: 64c0b641801cf1c45929f4383bef8801, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: c2cc9a460c6eb51448865447afac4b68, type: 2}
+      objectReference: {fileID: 2100000, guid: b71490f824bb4d04aa41be610aae0002, type: 2}
+    - target: {fileID: 4686003214603494390, guid: 64c0b641801cf1c45929f4383bef8801, type: 3}
+      propertyPath: 'm_Materials.Array.data[1]'
+      value: 
+      objectReference: {fileID: 2100000, guid: bd5c7a55db27d7148961ed86e19867f1, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 64c0b641801cf1c45929f4383bef8801, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8103708810246795097}
   m_SourcePrefab: {fileID: 100100000, guid: 64c0b641801cf1c45929f4383bef8801, type: 3}
 --- !u!23 &2642784055379942978 stripped
 MeshRenderer:
@@ -153,6 +142,32 @@ Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 64c0b641801cf1c45929f4383bef8801, type: 3}
   m_PrefabInstance: {fileID: 7324270265536052660}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &7594301326112473317 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 64c0b641801cf1c45929f4383bef8801, type: 3}
+  m_PrefabInstance: {fileID: 7324270265536052660}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &8103708810246795097
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7594301326112473317}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 7.399999, y: 1.7495327, z: 3.3999999}
+  m_Center: {x: 4.0049095, y: 0.87476635, z: 1.9999996}
 --- !u!23 &8242885437234471216 stripped
 MeshRenderer:
   m_CorrespondingSourceObject: {fileID: -7511558181221131132, guid: 64c0b641801cf1c45929f4383bef8801, type: 3}

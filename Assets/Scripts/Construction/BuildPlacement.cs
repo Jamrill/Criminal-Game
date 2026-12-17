@@ -128,6 +128,14 @@ namespace JuegoCriminal.Construction
             {point=hit.point-up*Vector3.Dot(hit.point-support.Bottom,up);return true;}
             bool placingWall=entry.prefab.GetComponent<WallTopology>() || StairConstruction.IsStairs(entry);
             var floor=hasHit?hit.collider.GetComponentInParent<BuildFloorCoverage>():null;
+            // Kitchen upper modules have their mounting height authored in the
+            // prefab. A counter hit must not add another counter height to it.
+            if(entry.modular && hasHit && !floor && hit.collider.GetComponentInParent<PlacedBuildObject>())
+            {
+                if(new Plane(up,fallbackLevel).Raycast(ray,out float moduleDistance) && moduleDistance<=100)
+                {point=ray.GetPoint(moduleDistance);return true;}
+                point=default;return false;
+            }
             // Terrain/furniture cannot choose a wall's storey. At a tile edge keep
             // the player's construction level, never the terrain underneath it.
             if(hasHit && Vector3.Dot(hit.normal,up)>.7f && (!(placingWall || FloorEditing.IsFloor(entry)) ||
@@ -213,7 +221,7 @@ namespace JuegoCriminal.Construction
         {
             var wall=entry.prefab.GetComponent<WallTopology>();
             // Wall pivots are authored as construction origins, not visual centres.
-            var anchor=wall || StairConstruction.IsStairs(entry) ? Vector3.zero : new Vector3(entry.bounds.center.x,FloorEditing.IsFloor(entry)?entry.bounds.max.y:entry.bounds.min.y,entry.bounds.center.z);
+            var anchor=entry.useAuthoredOrigin || wall || StairConstruction.IsStairs(entry) ? Vector3.zero : new Vector3(entry.bounds.center.x,FloorEditing.IsFloor(entry)?entry.bounds.max.y:entry.bounds.min.y,entry.bounds.center.z);
             return cellCenter-rotation*anchor;
         }
         public static bool IsValid(BuildEntry entry, BuildPlot plot, Vector3 position, Quaternion rotation, Vector3 cellCenter, System.Collections.Generic.ICollection<Collider> blockers=null)
@@ -239,6 +247,16 @@ namespace JuegoCriminal.Construction
             var wall=entry.prefab.GetComponent<WallTopology>();
             bool blocked=!constraintsValid;
             bool Block(Collider hit){blocked=true;blockers?.Add(hit);return blockers==null;}
+            if(entry.modular)
+            {
+                // The same occupied volumes are authored as prefab colliders.
+                // Do not fill the empty notch of a corner cabinet with one AABB.
+                if(entry.occupiedVolumes==null || entry.occupiedVolumes.Length==0)return false;
+                foreach(var volume in entry.occupiedVolumes)
+                    foreach(var hit in Physics.OverlapBox(position+rotation*volume.center,Vector3.Max(volume.extents-Vector3.one*.01f,Vector3.one*.001f),rotation,Physics.DefaultRaycastLayers,QueryTriggerInteraction.Ignore))
+                        if(Block(hit))return false;
+                return !blocked;
+            }
             if(wall)
             {
                 var root=entry.prefab.transform;

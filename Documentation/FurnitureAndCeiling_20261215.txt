@@ -1,0 +1,89 @@
+MUEBLES, ORIGENES, COCINA MODULAR Y PLAFONES - 15/12/2026
+
+Cambios
+- Actualizados Sink, Toilet, Bathtub, Chair y Bed desde los FBX actuales.
+- Conservados GUID y fileID de raiz de los cinco prefabs existentes; detalles en
+  FurnitureUpdate20261215.txt. No se han reescrito posiciones de partidas guardadas.
+- Nuevos prefabs/catalogo: Shower, Wardrobe y seis Kitchen_cabinet (tres bajos y
+  tres altos). Los modulos altos conservan el desplazamiento de montaje del FBX.
+- Materiales vinculados a los acabados del proyecto; colisiones renovadas para
+  los modelos nuevos, no para sus versiones antiguas. La ducha usa la malla de
+  colision para no bloquear todo el interior con una caja maciza.
+- LODGroup de lavabo: 1709 vertices en detalle alto / 328 en bajo.
+  LODGroup de banera: 1735 / 735. Transiciones 0.18 y 0.005 de altura relativa
+  de pantalla; colliders no duplicados en el nivel bajo.
+- useAuthoredOrigin en el catalogo evita restar el centro/base visual al colocar
+  los muebles actualizados. La cama conserva su escala; no se aplica dos veces
+  al muestreo de estancias o permisos.
+- Cocina: cuadricula de origen de 1 m, giro con el control existente y conexiones
+  de extremos con tolerancia de 0.85 m. El encaje tiene prioridad sobre redondear
+  a 1 m: modulos de 1.5 m y esquina de 2.5 m se unen exactamente.
+- No se exige pared ni se aplica un iman hacia ella: se puede empezar una isla
+  o un conjunto en otra posicion. El encaje no permite atravesar otros objetos.
+- La esquina usa dos volumenes de ocupacion en L, no una caja que rellene el
+  hueco de paso. Vista previa muestra origen, conexiones y ambos brazos.
+- Las busquedas de candidatos de encaje se reutilizan por solar/revision.
+- Estancias reconocen el piso del origen de colocacion: lavabo elevado y muebles
+  altos no desaparecen de la clasificacion por tener la malla elevada.
+
+Reglas compartidas (sin nuevo sistema paralelo)
+- BuildFootprint prepara el ajuste/ocupacion y BuildPlacement valida la posicion.
+- ConstructionController usa esa misma colocacion para la previsualizacion.
+- ConstructionEconomy vuelve a validar, comprueba permisos y cobra.
+- CoopWorldCommands pasa por los validadores y transaccion del anfitrion.
+- ConstructionPersistence y BuildRecord conservan identidad, pose y guardado.
+- No se han anadido archivos .cs: los cambios y pruebas amplian archivos existentes.
+  Los 34 archivos de construccion no son 34 juegos de reglas independientes.
+  Se pueden organizar en bloques (reglas/transacciones, geometria, persistencia,
+  presentacion) sin fundir componentes de Unity ni perder sus GUID.
+
+Iluminacion
+- Se reprodujo el recorte superior con el foco descendente de 120 grados.
+- Plafones calido/frio pasan a luz puntual con sombras suaves, alcance 12 e
+  intensidad 5. No se aumenta la luz ambiental global.
+- La malla emisora del plafon deja de proyectar su propia sombra cercana; los
+  muros, suelos y muebles mantienen sus sombras. Esto elimina el artefacto de
+  autosombra observado al probar la luz puntual.
+- Los mapas de sombras del plafon usan el nivel bajo: un punto necesita seis
+  caras. El cambio no supone una mejora de FPS demostrada y requiere valorar
+  el coste con muchas lamparas; no se ha hecho una medicion de FPS de la partida.
+- Actualizados dos prefabs y 14 luces de plafon en la escena. El diff de escena
+  respecto a la copia inmediata contiene solo 56 lineas de overrides de luz.
+- Comparacion visual en CeilingLight20261215/before.png y after.png, generada
+  en una habitacion aislada con el material real de paredes; no es una captura
+  de la partida del usuario ni una verificacion de todos los presets de video.
+
+Validacion
+- FurnitureValidation20261215.log y FurnitureLightingFinal20261215.log.
+- Pivotes con cuatro rotaciones, modelos presentes, colliders y LOD distintos.
+- Dos salidas de la esquina, giro de modulos, hueco transitable, solapamiento
+  rechazado, limite del solar y ajuste libre a 1 m.
+- Pose y conectores tras serializar/restaurar; clasificacion de lavabo, cocina
+  alta y armario en su planta correcta.
+- ConstructionDetailValidation: regresiones de paredes/escaleras/suelos.
+- CoopValidation.Upgrade: replicacion, autoridad, transporte e inventarios.
+- Compilacion de scripts para Windows correcta. FURNITURE_LIGHTING_FINAL_OK.
+- No se ha probado una sesion Steam real con dos equipos ni juego manual completo.
+
+Copias de seguridad
+- Documentation/FurnitureBackup/: prefabs anteriores y catalogo antes de cambios.
+- Documentation/CeilingLightBackup/20261215_102944/: escena y plafones anteriores.
+- No se han borrado modelos originales ni partidas guardadas.
+
+Observacion previa independiente
+La inspeccion inicial ya encontro la entrada Table del catalogo con prefab nulo
+para Unity. Existe un archivo Table.prefab, pero su referencia necesita una
+revision aparte; no se ha sustituido esa mesa ni inventado un modelo nuevo aqui.
+
+Comprobacion adicional - 16/12/2026
+- Los 13 prefabs actualizados aparecen en Muebles; se ha generado el menu real
+  y pulsado cada boton para comprobar que selecciona su entrada correspondiente.
+- Identificadores unicos, colisiones activas y solidas, contenidas en los limites
+  del modelo actual y sin desplazamientos heredados de la geometria anterior.
+- Los volumenes de validacion modular coinciden con sus BoxColliders fisicos.
+- Lavabo/banera sin colisiones duplicadas en LOD1. Ducha con MeshCollider del
+  modelo detallado; resto con cajas simplificadas. Estas cajas no reproducen
+  todos los huecos pequenos (por ejemplo el interior de la banera).
+- Validacion completa de muebles superada: FurnitureMenuColliders20261216.log.
+  Inventario individual: FurnitureMenuColliders20261216.txt.
+- Hash de slot_1.json intacto; ninguna partida modificada por estas pruebas.

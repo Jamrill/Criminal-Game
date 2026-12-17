@@ -140,9 +140,10 @@ namespace JuegoCriminal.Construction
             else foreach(var step in WallGeometry.CoveredAboveSteps(this,snapshot,false,value=>above=value))yield return step;
             if(closed && !above)
                 foreach(var step in BuildFloorCoverage.CoversSteps(this,floors,false,value=>above=value))yield return step;
-            // Incomplete skins omit both horizontal caps. A roof above does not
-            // prove that the underside is hidden after selling the wall below.
-            if(closed && above)
+            // Some authored semi-complete T/cross meshes also omit the bottom.
+            // A covered roof or joined ends do not prove the underside is hidden.
+            // Use the closed complete mesh whenever the base is exposed.
+            if(closed)
             {
                 IEnumerable<WallTopology> below=snapshot;
                 if((transform.up-Vector3.up).sqrMagnitude<1e-12f)
@@ -155,7 +156,7 @@ namespace JuegoCriminal.Construction
                 foreach(var step in WallGeometry.CoveredAboveSteps(this,below,true,value=>supported=value))yield return step;
                 if(!supported)
                     foreach(var step in BuildFloorCoverage.CoversSteps(this,floors,true,value=>supported=value))yield return step;
-                if(!supported)above=false;
+                if(!supported){above=false;closed=false;}
             }
             SetVariant(ChooseVariant(closed,above));
         }

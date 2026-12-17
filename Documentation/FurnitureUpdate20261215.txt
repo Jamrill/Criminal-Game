@@ -1,0 +1,15 @@
+Sink: LOD0=1709 vertices, LOD1=328
+Sink: GUID=79f5a19a3071f71468866210575f7410 root fileID=577265865066070222 -> 577265865066070222 bounds=Center: (2.01, 1.61, 1.40), Extents: (1.50, 1.24, 1.15)
+Toilet: GUID=a3cd32c6e62b6af4f9da7546452734dd root fileID=6528730910650641111 -> 6528730910650641111 bounds=Center: (2.00, 1.34, 1.05), Extents: (0.79, 1.34, 0.79)
+Bathtub: LOD0=1735 vertices, LOD1=735
+Bathtub: GUID=1ae48a29825a5f84485307b745b0bbdf root fileID=7346159983940500464 -> 7346159983940500464 bounds=Center: (4.00, 0.88, 2.00), Extents: (3.70, 0.88, 1.70)
+Chair: GUID=03a350de3a27ab2478a99b3ece457b58 root fileID=6548986726909955145 -> 6548986726909955145 bounds=Center: (2.00, 1.50, 2.05), Extents: (0.66, 1.50, 0.71)
+Bed: GUID=d9a7cd68f6dd0364ab6cbed3bcf45121 root fileID=2342829669101212167 -> 2342829669101212167 bounds=Center: (2.80, 1.21, 2.00), Extents: (2.59, 1.21, 1.70)
+Shower: GUID=791876221a2a48b498906a03fbc4112b root fileID=0 -> 6499919647661518223 bounds=Center: (2.07, 2.86, 2.00), Extents: (1.94, 2.86, 1.97)
+Wardrobe: GUID=db1363b9ebce3ec43a7be4f66d0f4dc3 root fileID=0 -> 8660074262451369737 bounds=Center: (4.00, 3.14, 2.00), Extents: (3.70, 3.14, 1.70)
+Kitchen_cabinet_1: GUID=b010da7387b78f94b8d68c8319a33a7f root fileID=0 -> 3543207661877575758 bounds=Center: (-0.50, 1.00, 0.78), Extents: (0.50, 1.00, 0.78)
+Kitchen_cabinet_1.5: GUID=014238b99f64fa14bb83b3c9b92947b0 root fileID=0 -> 3672389411524999471 bounds=Center: (-0.75, 1.00, 0.78), Extents: (0.75, 1.00, 0.78)
+Kitchen_cabinet_Corner: GUID=9b6d68761bf61144a9f169dc7aeee312 root fileID=0 -> 7678067055224386585 bounds=Center: (-1.25, 1.00, 1.25), Extents: (1.25, 1.00, 1.25)
+Kitchen_cabinet_1_alto: GUID=08939d3b18430aa47b1406d4499d8cda root fileID=0 -> 5389250812547174826 bounds=Center: (-0.50, 4.55, 0.78), Extents: (0.50, 0.86, 0.78)
+Kitchen_cabinet_1.5_alto: GUID=8278f6ceb62e3c1448f30d87eea5b8b1 root fileID=0 -> 8830570868172362977 bounds=Center: (-0.75, 4.55, 0.78), Extents: (0.75, 0.86, 0.78)
+Kitchen_cabinet_esquina_alto: GUID=53d2d887756cf6844b22c38f6b431861 root fileID=0 -> 1084140388870023888 bounds=Center: (-1.25, 4.55, 1.25), Extents: (1.25, 0.86, 1.25)

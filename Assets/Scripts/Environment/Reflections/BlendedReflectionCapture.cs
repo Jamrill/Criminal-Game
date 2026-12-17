@@ -22,6 +22,7 @@ namespace JuegoCriminal.Core
         public bool Capturing=>renderId>=0;
         private bool failed;
         private bool geometryChangedDuringCapture;
+        private bool roomZone;
         private Vector3 zonePosition, zoneSize, capturePosition;
 
         public BlendedReflectionCapture(Transform parent, string name, Vector3 position,
@@ -80,7 +81,8 @@ namespace JuegoCriminal.Core
         public void UpdateZone(ReflectionZone zone)
         {
             if(!zone || !display)return;
-            bool changed=zonePosition!=zone.transform.position || zoneSize!=zone.Size || capturePosition!=zone.CapturePosition;
+            bool changed=zonePosition!=zone.transform.position || zoneSize!=zone.Size || capturePosition!=zone.CapturePosition || roomZone!=zone.IsRoom;
+            roomZone=zone.IsRoom;
             zonePosition=zone.transform.position;zoneSize=zone.Size;capturePosition=zone.CapturePosition;
             // Probe size is world-space, irrespective of the zone's parent scale.
             SetWorldTransform(capture.transform,capturePosition);
@@ -92,7 +94,32 @@ namespace JuegoCriminal.Core
             {
                 nextCapture=0;
                 if(renderId>=0)geometryChangedDuringCapture=true;
+                if(zone.IsRoom)
+                {
+                    // A disabled room probe falls back to the outdoor probes.
+                    // Publish a neutral local cubemap until this geometry has a
+                    // complete capture; never move the previous room's image.
+                    Ready=false;blending=false;nextBlend=0;
+                    ClearOutput();
+                    display.enabled=true;
+                }
             }
+        }
+
+        private void ClearOutput()
+        {
+            var active=RenderTexture.active;
+            try
+            {
+                for(int face=0;face<6;face++)
+                {
+                    Graphics.SetRenderTarget(Output,0,(CubemapFace)face);
+                    GL.Clear(false,true,Color.black);
+                }
+                Output.GenerateMips();
+                Output.IncrementUpdateCount();
+            }
+            finally { RenderTexture.active=active; }
         }
 
         static void SetWorldTransform(Transform target,Vector3 position)
@@ -121,6 +148,7 @@ namespace JuegoCriminal.Core
                     if (!Ready)
                     {
                         Graphics.CopyTexture(next, Output);
+                        Output.IncrementUpdateCount();
                         Ready = true;
                         if (display != null) display.enabled = true;
                     }

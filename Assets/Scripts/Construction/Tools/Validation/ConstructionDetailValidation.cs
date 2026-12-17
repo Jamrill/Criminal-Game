@@ -73,6 +73,15 @@ public static class ConstructionDetailValidation
                 }
             }
             Check(covered<.001f&&Mathf.Abs(upper-144)<.001f,"Repair clears only current stair ceiling");
+            var landingPolygons=StairConstruction.PrefabFloors(stairs,plot,record,level);
+            Check(landingPolygons.Count>0,"Stair prefab has authored upper landing coverage");
+            foreach(var tile in plot.GetComponentsInChildren<PlacedBuildObject>().Where(p=>!p.deleted&&p.ProtectedFloor))
+            {
+                var pieces=StairConstruction.Tile(tile,plot.Grid,out float height);if(Mathf.Abs(height-level)>.06f)continue;
+                float before=pieces.Sum(p=>Mathf.Abs(RoomGeometry.SignedArea(p)));
+                foreach(var polygon in landingPolygons)pieces=RoomGeometry.Subtract(pieces,polygon);
+                Check(Mathf.Abs(before-pieces.Sum(p=>Mathf.Abs(RoomGeometry.SignedArea(p))))<.001f,"No tile overlaps the authored upper landing");
+            }
             Check(step.GetComponentsInChildren<Collider>().Length==stairColliders,"Authored stair and landings remain intact");
             var manual=FloorConstruction.Plan(floor,plot,new Vector3(-20,level,-20),new Vector3(16,level,16));
             Check(string.IsNullOrEmpty(manual.error)&&manual.additions.Count==0,"Dragging over repaired floor cannot refill stairwell");

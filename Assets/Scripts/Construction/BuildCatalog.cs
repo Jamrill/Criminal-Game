@@ -19,6 +19,14 @@ namespace JuegoCriminal.Construction
         public BuildMount mount;
         [Tooltip("Reserved 4x4 cells along the prefab's local X/Z axes. Rotation rotates this footprint.")]
         public Vector2Int footprintCells=Vector2Int.one;
+        [Tooltip("Place the authored model origin, without recentering its geometry.")]
+        public bool useAuthoredOrigin;
+        [Tooltip("Kitchen modules: 1 metre origin grid and matching end connectors, with physical rather than 4 metre cell occupancy.")]
+        public bool modular;
+        public Vector3[] connectionPoints=Array.Empty<Vector3>();
+        public Vector3[] connectionDirections=Array.Empty<Vector3>();
+        [Tooltip("Occupied boxes in placement coordinates; preserves the empty notch of L modules.")]
+        public Bounds[] occupiedVolumes=Array.Empty<Bounds>();
         [Tooltip("Front arrow yaw in the imported prefab's local space. 0 = +Z, 90 = +X, 180 = -Z. Does not rotate or move the model.")]
         public float guideFrontYaw;
         [Tooltip("Access arrows relative to Guide Front Yaw. Select Front and Back for furniture accessible from both long sides.")]

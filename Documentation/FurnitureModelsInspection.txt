@@ -1,0 +1,135 @@
+MODEL Assets/Original_assets/furniture\ATM.fbx root=(0.000, 0.000, 0.000) rot=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00)
+  ATM local=(0.000, 0.000, 0.000) world=(0.000, 0.000, 0.000) rot=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) bounds=Center: (2.00, 3.00, 1.92), Extents: (1.70, 2.99, 1.62) vertices=567
+    materials=ATM_Surface01,ATM_Surface02,ATM_Display,ATM_Surface03
+BOUNDS Center: (2.00, 3.00, 1.92), Extents: (1.70, 2.99, 1.62)
+MODEL Assets/Original_assets/furniture\bathtub.fbx root=(0.000, 0.000, 0.000) rot=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00)
+  bathtub local=(0.000, 0.000, 0.000) world=(0.000, 0.000, 0.000) rot=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) bounds=Center: (4.00, 0.87, 2.00), Extents: (3.70, 0.87, 1.70) vertices=1735
+    materials=Material.001,Metal.001
+  Bathtub_LOD local=(0.000, 0.000, 0.000) world=(0.000, 0.000, 0.000) rot=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) bounds=Center: (4.00, 0.88, 2.00), Extents: (3.70, 0.88, 1.70) vertices=735
+    materials=Metal.002,Material.002
+BOUNDS Center: (4.00, 0.88, 2.00), Extents: (3.70, 0.88, 1.70)
+MODEL Assets/Original_assets/furniture\Bed.fbx root=(0.100, 0.000, 0.000) rot=(0.00, 0.00, 0.00) scale=(0.70, 1.00, 1.00)
+  Bed local=(0.100, 0.000, 0.000) world=(0.100, 0.000, 0.000) rot=(0.00, 0.00, 0.00) scale=(0.70, 1.00, 1.00) bounds=Center: (4.00, 1.21, 2.00), Extents: (3.70, 1.21, 1.70) vertices=752
+    materials=Patas,CM_Roble_canto
+  Almohada local=(1.100, 1.900, 2.000) world=(0.870, 1.900, 2.000) rot=(0.00, 0.00, 0.00) scale=(0.50, 1.00, 1.40) bounds=Center: (0.00, 0.03, 0.00), Extents: (1.00, 0.23, 1.00) vertices=1019
+    materials=CM_Cojin_teja
+  colchon local=(4.000, 1.500, 2.000) world=(2.900, 1.500, 2.000) rot=(0.00, 0.00, 0.00) scale=(3.51, 1.00, 1.70) bounds=Center: (0.00, 0.03, 0.00), Extents: (1.01, 0.23, 1.00) vertices=1030
+    materials=CM_Cojin_teja
+BOUNDS Center: (2.80, 1.21, 2.00), Extents: (2.59, 1.21, 1.70)
+MODEL Assets/Original_assets/furniture\Cash_register.fbx root=(0.000, -0.850, 0.000) rot=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00)
+  Cash_register local=(0.000, -0.850, 0.000) world=(0.000, -0.850, 0.000) rot=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) bounds=Center: (1.30, 3.80, 1.30), Extents: (1.00, 0.80, 1.00) vertices=327
+    materials=CM_Metal_grafito,CM_Pantalla_apagada
+  Caja local=(0.000, 0.000, 0.000) world=(0.000, -0.850, 0.000) rot=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) bounds=Center: (1.30, 3.30, 1.35), Extents: (0.91, 0.22, 0.93) vertices=1329
+    materials=CM_Metal_grafito
+BOUNDS Center: (1.30, 3.80, 1.30), Extents: (1.00, 0.80, 1.00)
+MODEL Assets/Original_assets/furniture\Centrl_display_unit.fbx root=(0.000, 0.000, 0.000) rot=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00)
+  Centrl_display_unit local=(0.000, 0.000, 0.000) world=(0.000, 0.000, 0.000) rot=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) bounds=Center: (4.00, 1.35, 2.00), Extents: (3.70, 1.35, 1.65) vertices=754
+    materials=CM_Roble_miel
+BOUNDS Center: (4.00, 1.35, 2.00), Extents: (3.70, 1.35, 1.65)
+MODEL Assets/Original_assets/furniture\Chair.fbx root=(0.000, 0.000, 0.000) rot=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00)
+  Chair local=(0.000, 0.000, 0.000) world=(0.000, 0.000, 0.000) rot=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) bounds=Center: (2.00, 1.50, 2.05), Extents: (0.66, 1.50, 0.71) vertices=786
+    materials=CM_Roble_miel
+BOUNDS Center: (2.00, 1.50, 2.05), Extents: (0.66, 1.50, 0.71)
+MODEL Assets/Original_assets/furniture\Counter.fbx root=(0.000, 0.000, 0.000) rot=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00)
+  Counter local=(0.000, 0.000, 0.000) world=(0.000, 0.000, 0.000) rot=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) bounds=Center: (4.00, 1.08, 1.30), Extents: (3.70, 1.08, 1.00) vertices=518
+    materials=CM_Pantalla_lampara,CM_Roble_miel
+BOUNDS Center: (4.00, 1.08, 1.30), Extents: (3.70, 1.08, 1.00)
+MODEL Assets/Original_assets/furniture\Display_shelving_unit.fbx root=(0.000, 0.000, 0.000) rot=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00)
+  Display_shelving_unit local=(0.000, 0.000, 0.000) world=(0.000, 0.000, 0.000) rot=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) bounds=Center: (4.00, 3.17, 1.30), Extents: (3.70, 3.17, 1.00) vertices=738
+    materials=Madera_Miel
+BOUNDS Center: (4.00, 3.17, 1.30), Extents: (3.70, 3.17, 1.00)
+MODEL Assets/Original_assets/furniture\Floor_lamp.fbx root=(2.000, 0.100, 2.000) rot=(0.00, 0.00, 0.00) scale=(0.70, 0.10, 0.70)
+  Floor_lamp local=(2.000, 0.100, 2.000) world=(2.000, 0.100, 2.000) rot=(0.00, 0.00, 0.00) scale=(0.70, 0.10, 0.70) bounds=Center: (0.00, 23.64, 0.00), Extents: (1.00, 24.64, 1.00) vertices=1285
+    materials=CM_Lino_arena,Lamp_PaintedGraphite,Light,CM_Alfombra_crudo
+BOUNDS Center: (0.00, 2.36, 0.00), Extents: (0.70, 2.46, 0.70)
+MODEL Assets/Original_assets/furniture\Kitchen cabinet.fbx root=(0.000, 0.000, 0.000) rot=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00)
+  Kitchen cabinet local=(0.000, 0.000, 0.000) world=(0.000, 0.000, 0.000) rot=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) bounds=Center: (1.15, 0.97, 1.33), Extents: (0.85, 0.97, 1.03) vertices=111
+    materials=Lit
+  Puerta local=(1.980, 1.021, 2.300) world=(1.980, 1.021, 2.300) rot=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) bounds=Center: (-0.83, 0.00, 0.06), Extents: (0.83, 0.84, 0.07) vertices=349
+    materials=Lit
+BOUNDS Center: (1.15, 0.97, 1.37), Extents: (0.85, 0.97, 1.07)
+MODEL Assets/Original_assets/furniture\Kitchen_cabinet_1.5.fbx root=(0.000, 0.000, 0.000) rot=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00)
+  Kitchen_cabinet_1.5 local=(0.000, 0.000, 0.000) world=(0.000, 0.000, 0.000) rot=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) bounds=Center: (-0.75, 1.00, 0.75), Extents: (0.75, 1.00, 0.75) vertices=110
+    materials=Encimera,CM_Roble_canto,Plinto
+  Puerta local=(-0.012, 1.045, 1.453) world=(-0.012, 1.045, 1.453) rot=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) bounds=Center: (-0.74, 0.00, 0.05), Extents: (0.74, 0.84, 0.05) vertices=248
+    materials=CM_Roble_miel,Pomo
+BOUNDS Center: (-0.75, 1.00, 0.78), Extents: (0.75, 1.00, 0.78)
+MODEL Assets/Original_assets/furniture\Kitchen_cabinet_1.5_alto.fbx root=(0.000, 3.500, 0.000) rot=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00)
+  Kitchen_cabinet_1.5_alto local=(0.000, 3.500, 0.000) world=(0.000, 3.500, 0.000) rot=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) bounds=Center: (-0.75, 1.05, 0.73), Extents: (0.75, 0.86, 0.73) vertices=71
+    materials=CM_Roble_canto
+  Puerta_alta local=(-0.012, 1.045, 1.453) world=(-0.012, 4.545, 1.453) rot=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) bounds=Center: (-0.74, 0.00, 0.05), Extents: (0.74, 0.84, 0.05) vertices=246
+    materials=CM_Roble_miel,Pomo
+BOUNDS Center: (-0.75, 1.05, 0.78), Extents: (0.75, 0.86, 0.78)
+MODEL Assets/Original_assets/furniture\Kitchen_cabinet_1.fbx root=(0.000, 0.000, 0.000) rot=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00)
+  Kitchen_cabinet_1 local=(0.000, 0.000, 0.000) world=(0.000, 0.000, 0.000) rot=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) bounds=Center: (-0.50, 1.00, 0.75), Extents: (0.50, 1.00, 0.75) vertices=164
+    materials=Encimera,CM_Roble_canto,Plinto
+  Puerta.001 local=(-0.008, 1.045, 1.453) world=(-0.008, 1.045, 1.453) rot=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) bounds=Center: (-0.49, 0.00, 0.05), Extents: (0.49, 0.84, 0.05) vertices=256
+    materials=CM_Roble_miel,Pomo
+BOUNDS Center: (-0.50, 1.00, 0.78), Extents: (0.50, 1.00, 0.78)
+MODEL Assets/Original_assets/furniture\Kitchen_cabinet_1_alto.fbx root=(0.000, 3.500, 0.000) rot=(0.00, 0.00, 0.00) scale=(0.67, 1.00, 1.00)
+  Kitchen_cabinet_1_alto local=(0.000, 3.500, 0.000) world=(0.000, 3.500, 0.000) rot=(0.00, 0.00, 0.00) scale=(0.67, 1.00, 1.00) bounds=Center: (-0.75, 1.05, 0.73), Extents: (0.75, 0.86, 0.73) vertices=71
+    materials=CM_Roble_canto
+  Puerta_alta.001 local=(-0.012, 1.045, 1.453) world=(-0.008, 4.545, 1.453) rot=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) bounds=Center: (-0.74, 0.00, 0.05), Extents: (0.74, 0.84, 0.05) vertices=246
+    materials=CM_Roble_miel,Pomo
+BOUNDS Center: (-0.50, 1.05, 0.78), Extents: (0.50, 0.86, 0.78)
+MODEL Assets/Original_assets/furniture\Kitchen_cabinet_Corner.fbx root=(0.000, 0.000, 0.000) rot=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00)
+  Kitchen_cabinet_Corner local=(0.000, 0.000, 0.000) world=(0.000, 0.000, 0.000) rot=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) bounds=Center: (-1.25, 1.00, 1.25), Extents: (1.25, 1.00, 1.25) vertices=161
+    materials=Encimera,CM_Roble_canto,Plinto
+  Puerta_Esquina local=(-1.444, 1.045, 2.479) world=(-1.444, 1.045, 2.479) rot=(0.00, 0.00, 0.00) scale=(1.25, 1.00, 1.25) bounds=Center: (-0.41, 0.00, -0.41), Extents: (0.41, 0.84, 0.41) vertices=290
+    materials=CM_Roble_miel,Pomo
+BOUNDS Center: (-1.25, 1.00, 1.25), Extents: (1.25, 1.00, 1.25)
+MODEL Assets/Original_assets/furniture\Kitchen_cabinet_esquina_alto.fbx root=(0.000, 3.500, 0.000) rot=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00)
+  Kitchen_cabinet_esquina_alto local=(0.000, 3.500, 0.000) world=(0.000, 3.500, 0.000) rot=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) bounds=Center: (-1.25, 1.05, 1.25), Extents: (1.25, 0.86, 1.25) vertices=108
+    materials=CM_Roble_canto
+  Puerta_Esquina.001 local=(-1.444, 1.045, 2.479) world=(-1.444, 4.545, 2.479) rot=(0.00, 0.00, 0.00) scale=(1.25, 1.00, 1.25) bounds=Center: (-0.41, 0.00, -0.41), Extents: (0.41, 0.84, 0.41) vertices=290
+    materials=CM_Roble_miel,Pomo
+BOUNDS Center: (-1.25, 1.05, 1.25), Extents: (1.25, 0.86, 1.25)
+MODEL Assets/Original_assets/furniture\Light_point.fbx root=(0.000, 0.000, 0.000) rot=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00)
+  Light_point local=(0.000, 0.000, 0.000) world=(0.000, 0.000, 0.000) rot=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) bounds=Center: (2.00, 6.90, 2.00), Extents: (1.00, 0.10, 1.00) vertices=288
+    materials=Carcasa_Teja,Luz_Lampara_Calida
+BOUNDS Center: (2.00, 6.90, 2.00), Extents: (1.00, 0.10, 1.00)
+MODEL Assets/Original_assets/furniture\Shower.fbx root=(0.000, 0.000, 0.000) rot=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00)
+  Shower local=(0.000, 0.000, 0.000) world=(0.000, 0.000, 0.000) rot=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) bounds=Center: (2.07, 2.86, 2.00), Extents: (1.94, 2.86, 1.97) vertices=1966
+    materials=Glass,Metal,Metal.007,Metal.009
+BOUNDS Center: (2.07, 2.86, 2.00), Extents: (1.94, 2.86, 1.97)
+MODEL Assets/Original_assets/furniture\Sink.fbx root=(0.000, 0.000, 0.000) rot=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00)
+  Sink local=(0.000, 0.000, 0.000) world=(0.000, 0.000, 0.000) rot=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00)
+  Sink local=(0.000, 0.000, 0.000) world=(0.000, 0.000, 0.000) rot=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) bounds=Center: (2.01, 1.61, 1.40), Extents: (1.50, 1.24, 1.15) vertices=1384
+    materials=Metal.010,Material.011,Por.004
+  Drawer_1 local=(0.300, 0.000, 0.000) world=(0.300, 0.000, 0.000) rot=(89.98, 0.00, 0.00) scale=(0.01, 0.01, 0.01) bounds=Center: (200.00, 146.16, -154.55), Extents: (165.97, 109.45, 34.23) vertices=155
+    materials=Material.011
+  Drawer_2 local=(0.300, 0.000, 0.000) world=(0.300, 0.000, 0.000) rot=(89.98, 0.00, 0.00) scale=(0.01, 0.01, 0.01) bounds=Center: (200.00, 146.16, -78.55), Extents: (165.51, 109.45, 38.41) vertices=170
+    materials=Material.011
+  Sink_LOD local=(0.000, 0.000, 0.000) world=(0.000, 0.000, 0.000) rot=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) bounds=Center: (2.01, 1.61, 1.40), Extents: (1.50, 1.24, 1.15) vertices=328
+    materials=Metal.010,Material.011,Por.004
+BOUNDS Center: (2.01, 1.61, 1.40), Extents: (1.50, 1.24, 1.15)
+MODEL Assets/Original_assets/furniture\Sofa.fbx root=(0.000, 0.000, 0.000) rot=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00)
+  Sofa local=(0.000, 0.000, 0.000) world=(0.000, 0.000, 0.000) rot=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) bounds=Center: (4.00, 1.30, 1.70), Extents: (3.80, 1.30, 1.20) vertices=1744
+    materials=CM_Lino_arena,CM_Metal_grafito
+  Asiento local=(0.800, 1.295, 2.001) world=(0.800, 1.295, 2.001) rot=(0.00, 0.00, 0.00) scale=(3.22, 1.00, 1.00) bounds=Center: (0.99, 0.56, -0.06), Extents: (1.00, 0.86, 1.05) vertices=2113
+    materials=CM_Cojin_teja
+BOUNDS Center: (4.00, 1.36, 1.75), Extents: (3.80, 1.36, 1.25)
+MODEL Assets/Original_assets/furniture\Toilet.fbx root=(0.000, 0.000, 0.000) rot=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00)
+  Toilet local=(0.000, 0.000, 0.000) world=(0.000, 0.000, 0.000) rot=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) bounds=Center: (2.00, 1.34, 1.05), Extents: (0.79, 1.34, 0.79) vertices=760
+    materials=Water,Material
+  Tapa local=(2.000, 1.148, 0.665) world=(2.000, 1.148, 0.665) rot=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) bounds=Center: (0.00, 0.04, 0.59), Extents: (0.79, 0.04, 0.58) vertices=102
+    materials=Lit
+BOUNDS Center: (2.00, 1.34, 1.05), Extents: (0.79, 1.34, 0.79)
+MODEL Assets/Original_assets/furniture\Wardrobe.fbx root=(0.000, 0.000, 0.000) rot=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00)
+  Wardrobe local=(0.000, 0.000, 0.000) world=(0.000, 0.000, 0.000) rot=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00) bounds=Center: (4.00, 3.14, 2.00), Extents: (3.70, 3.14, 1.70) vertices=763
+    materials=CM_Roble_miel
+BOUNDS Center: (4.00, 3.14, 2.00), Extents: (3.70, 3.14, 1.70)
+ENTRY Bed id=d9a7cd68f6dd0364ab6cbed3bcf45121 prefab=Assets/Prefabs/Furniture/Bed.prefab bounds=Center: (4.00, 1.21, 2.00), Extents: (3.70, 1.21, 1.70) scale=(0.70, 1.00, 1.00)
+ENTRY Central_display_unit id=cbb405c88e00dc147b0e4456c3c0de2c prefab=Assets/Prefabs/Furniture/Central_display_unit.prefab bounds=Center: (4.00, 1.35, 2.00), Extents: (3.70, 1.35, 1.65) scale=(1.00, 1.00, 1.00)
+ENTRY Chair id=03a350de3a27ab2478a99b3ece457b58 prefab=Assets/Prefabs/Furniture/Chair.prefab bounds=Center: (2.00, 1.50, 2.05), Extents: (1.05, 1.50, 1.02) scale=(1.00, 1.00, 1.00)
+ENTRY Counter id=7b27343617cd5934cb5cf5a2c3de7459 prefab=Assets/Prefabs/Furniture/Counter.prefab bounds=Center: (4.00, 1.87, 1.30), Extents: (3.70, 1.87, 1.00) scale=(1.00, 1.00, 1.00)
+ENTRY Display_shelving_unit id=2b859df46f2fa5948854603f81521828 prefab=Assets/Prefabs/Furniture/Display_shelving_unit.prefab bounds=Center: (4.00, 3.17, 1.30), Extents: (3.70, 3.17, 1.00) scale=(1.00, 1.00, 1.00)
+ENTRY Floor_lamp id=1b38fb04332e3304fae9383e5dbdbca6 prefab=Assets/Prefabs/Furniture/Floor_lamp.prefab bounds=Center: (0.00, 2.36, 0.00), Extents: (0.70, 2.46, 0.70) scale=(0.70, 0.10, 0.70)
+ENTRY Kitchen cabinet id=90b86c97877483a4d9c9bce6e789f4ed prefab=Assets/Prefabs/Furniture/Kitchen cabinet.prefab bounds=Center: (1.15, 0.97, 1.36), Extents: (0.85, 0.97, 1.06) scale=(1.00, 1.00, 1.00)
+ENTRY Light_point id=aafc4fba92ebfa447a83a17f9da70fbc prefab=Assets/Prefabs/Furniture/Light_point.prefab bounds=Center: (2.00, 6.90, 2.00), Extents: (1.00, 0.10, 1.00) scale=(1.00, 1.00, 1.00)
+ENTRY Light_point_Cold id=aa90664cf445c9545843dd27d38e9bcc prefab=Assets/Prefabs/Furniture/Light_point_Cold.prefab bounds=Center: (2.00, 6.90, 2.00), Extents: (1.00, 0.10, 1.00) scale=(1.00, 1.00, 1.00)
+ENTRY Sofa id=6c0a14b8019d80946a0586b61a032ac1 prefab=Assets/Prefabs/Furniture/Sofa.prefab bounds=Center: (4.00, 1.36, 1.75), Extents: (3.80, 1.36, 1.25) scale=(1.00, 1.00, 1.00)
+ENTRY Table id=678941914fe4d21479a3808404f12b9d prefab= bounds=Center: (4.00, 0.94, 2.00), Extents: (3.70, 0.94, 1.70) scale=MISSING
+ENTRY Toilet id=a3cd32c6e62b6af4f9da7546452734dd prefab=Assets/Prefabs/Furniture/Toilet.prefab bounds=Center: (2.00, 1.32, 1.95), Extents: (0.79, 1.32, 0.79) scale=(1.00, 1.00, 1.00)
+ENTRY Sink id=79f5a19a3071f71468866210575f7410 prefab=Assets/Prefabs/Furniture/Sink.prefab bounds=Center: (2.00, 1.61, 1.40), Extents: (1.75, 1.24, 1.15) scale=(1.00, 1.00, 1.00)
+ENTRY Bathtub id=1ae48a29825a5f84485307b745b0bbdf prefab=Assets/Prefabs/Furniture/Bathtub.prefab bounds=Center: (4.00, 0.87, 2.00), Extents: (3.70, 0.88, 1.70) scale=(1.00, 1.00, 1.00)

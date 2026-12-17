@@ -10,6 +10,9 @@ namespace JuegoCriminal.Construction
     [DisallowMultipleComponent]
     public sealed class BuildDeletionLedger : MonoBehaviour
     {
+        public static long Revision {get;private set;}
+        public static void MarkChanged(){unchecked{Revision++;}}
+        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]static void ResetRevision()=>Revision=0;
         [SerializeField] private List<BuildRecord> records=new();
         public static BuildDeletionLedger For(BuildPlot plot)
             =>plot.GetComponent<BuildDeletionLedger>()??plot.gameObject.AddComponent<BuildDeletionLedger>();

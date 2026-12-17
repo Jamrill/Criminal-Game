@@ -258,7 +258,7 @@ namespace JuegoCriminal.Construction
                     if(surface && plot.Contains(hit.point))
                     {
                         var marker=surface.GetComponentInParent<PlacedBuildObject>();
-                        if(marker && marker.propertyId==plot.propertyId && ConstructionPermissions.CanEdit(marker,properties)) { surface.Apply(catalog.finishes[finish]); marker.finish=finish; }
+                        if(marker && marker.propertyId==plot.propertyId)ConstructionEconomy.Paint(catalog,marker,finish,economy);
                     }
                 }
                 return;
@@ -301,7 +301,9 @@ namespace JuegoCriminal.Construction
             var rotation=plot.Grid.rotation*Quaternion.Euler(0,rotationSteps*90,0);
             if(!StairConstruction.IsStairs(selected) && (BuildFootprint.Uses(selected) || FloorEditing.IsFloor(selected)))cellCenter=BuildFootprint.SnapAnchor(selected,plot,point,rotation);
             var position=BuildPlacement.Position(selected,cellCenter,rotation);
-            position=BuildPlacement.ClampToPlot(selected,plot,position,rotation);
+            if(selected.modular)position=BuildFootprint.SnapModule(selected,plot,position,rotation,point);
+            if(!selected.useAuthoredOrigin)position=BuildPlacement.ClampToPlot(selected,plot,position,rotation);
+            if(selected.useAuthoredOrigin)cellCenter=position;
             if(StairConstruction.IsStairs(selected))
             {
                 position=StairConstruction.SnapToStorey(plot,position);
@@ -461,6 +463,8 @@ namespace JuegoCriminal.Construction
             view.status.text=ConstructionText.Title(selected)+" | $"+catalog.Cost(selected)+"\n"+
                 (!affordable ? T("Insufficient funds","Saldo insuficiente") : valid ? T("Green: click to place","Verde: clic para colocar") : T("Red: occupied or outside the plot","Rojo: espacio ocupado o fuera del solar"))+
                 (selected.mount==BuildMount.Doorway ? T("\nR: flip door","\nR: invertir puerta") : T("\nR: rotate light","\nR: girar plafón"))+" | Alt: cursor";
+            if(selected.prefab.GetComponent<PropertyEntrance>())
+                view.status.text+=T("\nArrow: interior of the property","\nFlecha: interior de la propiedad");
             if(valid && affordable && Mouse.current.leftButton.wasPressedThisFrame && plot.CanBuild(properties))
                 ConstructionEconomy.Build(catalog,new BuildRecord{id=Guid.NewGuid().ToString("N"),definitionId=selected.id,
                     propertyId=plot.propertyId,position=pose.position,rotation=pose.rotation,scale=selected.prefab.transform.localScale,

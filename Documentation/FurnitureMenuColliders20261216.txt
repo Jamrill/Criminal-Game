@@ -1,0 +1,14 @@
+Muebles actualizados: menu, seleccion y colisiones (16/12/2026)
+Sink | Lavabo | Assets/Prefabs/Furniture/Sink.prefab | cajas=3 mallas=0 | menu/seleccion/origen OK
+Toilet | Inodoro | Assets/Prefabs/Furniture/Toilet.prefab | cajas=2 mallas=0 | menu/seleccion/origen OK
+Bathtub | Bañera | Assets/Prefabs/Furniture/Bathtub.prefab | cajas=1 mallas=0 | menu/seleccion/origen OK
+Chair | Silla | Assets/Prefabs/Furniture/Chair.prefab | cajas=1 mallas=0 | menu/seleccion/origen OK
+Bed | Cama | Assets/Prefabs/Furniture/Bed.prefab | cajas=3 mallas=0 | menu/seleccion/origen OK
+Shower | Ducha | Assets/Prefabs/Furniture/Shower.prefab | cajas=0 mallas=1 | menu/seleccion/origen OK
+Wardrobe | Armario | Assets/Prefabs/Furniture/Wardrobe.prefab | cajas=1 mallas=0 | menu/seleccion/origen OK
+Kitchen_cabinet_1 | Mueble de cocina 1 m | Assets/Prefabs/Furniture/Kitchen_cabinet_1.prefab | cajas=1 mallas=0 | menu/seleccion/origen OK
+Kitchen_cabinet_1.5 | Mueble de cocina 1,5 m | Assets/Prefabs/Furniture/Kitchen_cabinet_1.5.prefab | cajas=1 mallas=0 | menu/seleccion/origen OK
+Kitchen_cabinet_Corner | Mueble de cocina: esquina | Assets/Prefabs/Furniture/Kitchen_cabinet_Corner.prefab | cajas=2 mallas=0 | menu/seleccion/origen OK
+Kitchen_cabinet_1_alto | Mueble alto 1 m | Assets/Prefabs/Furniture/Kitchen_cabinet_1_alto.prefab | cajas=1 mallas=0 | menu/seleccion/origen OK
+Kitchen_cabinet_1.5_alto | Mueble alto 1,5 m | Assets/Prefabs/Furniture/Kitchen_cabinet_1.5_alto.prefab | cajas=1 mallas=0 | menu/seleccion/origen OK
+Kitchen_cabinet_esquina_alto | Mueble alto: esquina | Assets/Prefabs/Furniture/Kitchen_cabinet_esquina_alto.prefab | cajas=2 mallas=0 | menu/seleccion/origen OK
